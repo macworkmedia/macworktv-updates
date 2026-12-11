@@ -1,8 +1,8 @@
 {
-  "versionCode": 14800,
-  "versionName": "10.36",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.36/MacworkTV-Live-v10.36.apk",
+  "versionCode": 14900,
+  "versionName": "10.37",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.37/MacworkTV-Live-v10.37.apk",
   "apkSize": 90484006,
-  "notes": "The portrait layouts are removed from the layout picker in TV mode (Mobile mode keeps them), and the splash background now brightens and dims in sync with the neon logo's flickers.",
+  "notes": "The scores ticker and game picker now show NFL, NBA and MLB team nicknames and always list every game as Home VS Away.",
   "macstats_delay_sec": 60
 }

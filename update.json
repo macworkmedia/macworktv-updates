@@ -1,8 +1,8 @@
 {
-  "versionCode": 13700,
-  "versionName": "10.25",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.25/MacworkTV-Live-v10.25.apk",
-  "apkSize": 90265883,
-  "notes": "MacStats shows right away and stays after the game ends. Ticker on/off is in the game menu, and today's games stay until 5 AM.",
+  "versionCode": 13800,
+  "versionName": "10.26",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.26/MacworkTV-Live-v10.26.apk",
+  "apkSize": 90348242,
+  "notes": "New MacStats logo, separate MacStats and Ticker buttons, adjustable MacStats opacity and position, guide badge fix, and Back now leaves the stream properly on mobile.",
   "macstats_delay_sec": 60
 }

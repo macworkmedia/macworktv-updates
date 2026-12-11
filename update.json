@@ -1,8 +1,8 @@
 {
-  "versionCode": 14200,
-  "versionName": "10.30",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.30/MacworkTV-Live-v10.30.apk",
-  "apkSize": 90467106,
-  "notes": "The Game Tracker ticker now shows NHL team nicknames and full NCAA school names, while NFL, NBA and MLB stay abbreviated.",
+  "versionCode": 14300,
+  "versionName": "10.31",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.31/MacworkTV-Live-v10.31.apk",
+  "apkSize": 90496294,
+  "notes": "MacStats badges in the guide no longer flicker or vanish during refreshes, multiview gets MacStats and Ticker buttons (stats follow the screen with the audio), phones get new 2/3/4-stacked portrait multiscreen layouts, and the ticker ON/OFF toggle now sits in the game picker's header.",
   "macstats_delay_sec": 60
 }

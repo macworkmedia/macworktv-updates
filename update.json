@@ -1,8 +1,8 @@
 {
-  "versionCode": 14500,
-  "versionName": "10.33",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.33/MacworkTV-Live-v10.33.apk",
+  "versionCode": 14600,
+  "versionName": "10.34",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.34/MacworkTV-Live-v10.34.apk",
   "apkSize": 90484006,
-  "notes": "Multiview now shows the MacStats and TICKER toggle bar at the top whenever you open it or close the layout picker, and in Mobile mode the layout picker adds new portrait (9:16) layouts with 2, 3 or 4 stacked streams.",
+  "notes": "Multiview's layout picker now has MacStats and TICKER toggles at the top and new 9:16 portrait layouts (2, 3 or 4 stacked) in both TV and Mobile mode, the 1-over-3 layout has a taller top screen, and the gaps between screens are gone.",
   "macstats_delay_sec": 60
 }

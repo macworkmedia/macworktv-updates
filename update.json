@@ -1,8 +1,8 @@
 {
-  "versionCode": 14000,
-  "versionName": "10.28",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.28/MacworkTV-Live-v10.28.apk",
+  "versionCode": 14100,
+  "versionName": "10.29",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.29/MacworkTV-Live-v10.29.apk",
   "apkSize": 90463010,
-  "notes": "A new Size slider under MacStats opacity (TV and mobile), and the splash logo now lights up with a white TV.",
+  "notes": "New UPDATE AVAILABLE notice on the home screen, MacStats now only loads when a channel is playing full screen, and the guide's game matching refreshes at the 5 AM rollover and every 10 minutes.",
   "macstats_delay_sec": 60
 }

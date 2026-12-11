@@ -1,8 +1,8 @@
 {
-  "versionCode": 14100,
-  "versionName": "10.29",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.29/MacworkTV-Live-v10.29.apk",
-  "apkSize": 90463010,
-  "notes": "New UPDATE AVAILABLE notice on the home screen, MacStats now only loads when a channel is playing full screen, and the guide's game matching refreshes at the 5 AM rollover and every 10 minutes.",
+  "versionCode": 14200,
+  "versionName": "10.30",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.30/MacworkTV-Live-v10.30.apk",
+  "apkSize": 90467106,
+  "notes": "The Game Tracker ticker now shows NHL team nicknames and full NCAA school names, while NFL, NBA and MLB stay abbreviated.",
   "macstats_delay_sec": 60
 }

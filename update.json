@@ -1,8 +1,8 @@
 {
-  "versionCode": 13800,
-  "versionName": "10.26",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.26/MacworkTV-Live-v10.26.apk",
-  "apkSize": 90348242,
-  "notes": "New MacStats logo, separate MacStats and Ticker buttons, adjustable MacStats opacity and position, guide badge fix, and Back now leaves the stream properly on mobile.",
+  "versionCode": 13900,
+  "versionName": "10.27",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.27/MacworkTV-Live-v10.27.apk",
+  "apkSize": 90352338,
+  "notes": "MacStats color choices (black background with red letters by default), the MacStats logo in the channel lists, smaller MacStats and TICKER buttons, and no more previous/next channel buttons on TV.",
   "macstats_delay_sec": 60
 }

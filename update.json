@@ -1,8 +1,8 @@
 {
-  "versionCode": 15100,
-  "versionName": "10.39",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.39/MacworkTV-Live-v10.39.apk",
-  "apkSize": 90488102,
-  "notes": "The splash background image now darkens in time with the neon logo flicker and is fully bright when the logo is lit.",
+  "versionCode": 15200,
+  "versionName": "10.40",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.40/MacworkTV-Live-v10.40.apk",
+  "apkSize": 90496638,
+  "notes": "Added two 4:3 foldable multiview layouts, 1 + 3 (4 streams) and 2 stacked + 4 (6 streams), in TV and mobile modes, with their own 4:3 icon row in the layout picker.",
   "macstats_delay_sec": 60
 }

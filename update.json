@@ -1,8 +1,8 @@
 {
-  "versionCode": 14700,
-  "versionName": "10.35",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.35/MacworkTV-Live-v10.35.apk",
+  "versionCode": 14800,
+  "versionName": "10.36",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.36/MacworkTV-Live-v10.36.apk",
   "apkSize": 90484006,
-  "notes": "In a portrait multiview on mobile, the category chooser and channel list now show in a single full-width column that's easy to read.",
+  "notes": "The portrait layouts are removed from the layout picker in TV mode (Mobile mode keeps them), and the splash background now brightens and dims in sync with the neon logo's flickers.",
   "macstats_delay_sec": 60
 }

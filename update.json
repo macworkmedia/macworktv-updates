@@ -1,7 +1,7 @@
 {
-  "versionCode": 13000,
-  "versionName": "10.18",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.18/MacworkTV-Live-v10.18.apk",
-  "apkSize": 90040387,
-  "notes": "Category list scrolls to the edge then one at a time; app reopens after update with APP UPDATED prompt; splash holds solid red sign and runs 2s longer."
+  "versionCode": 13100,
+  "versionName": "10.19",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.19/MacworkTV-Live-v10.19.apk",
+  "apkSize": 90212484,
+  "notes": "Splash: neon hum when the sign lights solid red; playlist starts updating as soon as the splash opens."
 }

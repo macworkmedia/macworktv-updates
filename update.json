@@ -1,8 +1,8 @@
 {
-  "versionCode": 15600,
-  "versionName": "10.44",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.44/MacworkTV-Live-v10.44.apk",
-  "apkSize": 90517978,
-  "notes": "The foldable ticker now sits exactly on the crease, all 4:3 views fill their tiles, the Game Tracker DONE button needs only one tap, and MacStats shows a pre-game box you can move and resize.",
+  "versionCode": 15700,
+  "versionName": "10.45",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.45/MacworkTV-Live-v10.45.apk",
+  "apkSize": 90526170,
+  "notes": "Before a game starts, MacStats now shows odds, injuries, stat leaders, ranked team stats and NFL weather, then switches to live stats at tip-off or kickoff. In the foldable split view, the MacStats settings panel opens on the stream half.",
   "macstats_delay_sec": 60
 }

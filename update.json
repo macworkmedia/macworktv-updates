@@ -1,8 +1,8 @@
 {
-  "versionCode": 16200,
-  "versionName": "10.50",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.50/MacworkTV-Live-v10.50.apk",
-  "apkSize": 90271757,
-  "notes": "10.50: UPDATE AVAILABLE reachable with the d-pad on TV; Live TV categories scroll one row at a time",
+  "versionCode": 16300,
+  "versionName": "10.51",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.51/MacworkTV-Live-v10.51.apk",
+  "apkSize": 90279949,
+  "notes": "10.51: 3D animated hex wallpaper with raised and sunken hexes, growing towers, and traces locked to the hex lines",
   "macstats_delay_sec": 60
 }

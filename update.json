@@ -1,8 +1,8 @@
 {
-  "versionCode": 13400,
-  "versionName": "10.22",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.22/MacworkTV-Live-v10.22.apk",
-  "apkSize": 90257695,
-  "notes": "MacStats now shows full player stats in the bottom-left corner, MS tag in the TV guide for MacStats games, and closed captions stay off when CC is off.",
+  "versionCode": 13500,
+  "versionName": "10.23",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.23/MacworkTV-Live-v10.23.apk",
+  "apkSize": 90265883,
+  "notes": "Cleaner ticker font, hold the MS button to pick ticker games, and drag the MacStats box on mobile.",
   "macstats_delay_sec": 60
 }

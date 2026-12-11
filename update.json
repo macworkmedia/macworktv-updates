@@ -1,8 +1,8 @@
 {
-  "versionCode": 16000,
-  "versionName": "10.48",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.48/MacworkTV-Live-v10.48.apk",
-  "apkSize": 89059249,
-  "notes": "10.48: sharper hex wallpaper + subtle animated shimmer and circuit traces (pauses during full-screen playback)",
+  "versionCode": 16100,
+  "versionName": "10.49",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.49/MacworkTV-Live-v10.49.apk",
+  "apkSize": 90271757,
+  "notes": "10.49: crisp redrawn animated hex wallpaper on all screens, with a 4:3 version for foldables",
   "macstats_delay_sec": 60
 }

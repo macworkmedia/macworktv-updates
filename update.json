@@ -1,8 +1,8 @@
 {
-  "versionCode": 15200,
-  "versionName": "10.40",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.40/MacworkTV-Live-v10.40.apk",
-  "apkSize": 90496638,
-  "notes": "Added two 4:3 foldable multiview layouts, 1 + 3 (4 streams) and 2 stacked + 4 (6 streams), in TV and mobile modes, with their own 4:3 icon row in the layout picker.",
+  "versionCode": 15300,
+  "versionName": "10.41",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.41/MacworkTV-Live-v10.41.apk",
+  "apkSize": 90513882,
+  "notes": "The layout picker is now grouped into 16:9, 4:3 and portrait sections, the 4:3 group has 7 layouts, and the 4:3 layouts stretch to fill foldable screens.",
   "macstats_delay_sec": 60
 }

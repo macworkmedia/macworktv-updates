@@ -1,7 +1,8 @@
 {
-  "versionCode": 13100,
-  "versionName": "10.19",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.19/MacworkTV-Live-v10.19.apk",
-  "apkSize": 90212484,
-  "notes": "Splash: neon hum when the sign lights solid red; playlist starts updating as soon as the splash opens."
+  "versionCode": 13200,
+  "versionName": "10.20",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.20/MacworkTV-Live-v10.20.apk",
+  "apkSize": 90224772,
+  "notes": "New: MacStats live game stats overlay for football and basketball games. Toggle it in General Settings.",
+  "macstats_delay_sec": 60
 }

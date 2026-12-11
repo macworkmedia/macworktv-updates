@@ -1,8 +1,8 @@
 {
-  "versionCode": 13300,
-  "versionName": "10.21",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.21/MacworkTV-Live-v10.21.apk",
-  "apkSize": 90253599,
-  "notes": "MacStats: live NFL & NBA stats with an MS button in the player and an adjustable delay. New Game Tracker live scores ticker.",
+  "versionCode": 13400,
+  "versionName": "10.22",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.22/MacworkTV-Live-v10.22.apk",
+  "apkSize": 90257695,
+  "notes": "MacStats now shows full player stats in the bottom-left corner, MS tag in the TV guide for MacStats games, and closed captions stay off when CC is off.",
   "macstats_delay_sec": 60
 }

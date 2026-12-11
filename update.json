@@ -1,1 +1,7 @@
-{"versionCode": 12900, "versionName": "10.17", "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.17/MacworkTV-Live-v10.17.apk", "apkSize": 89991155, "notes": "10.17: fixes the TV PiP 'verifier rejected class' error (bad subtitle-font code from 10.12). PiP errors now show full details."}
+{
+  "versionCode": 13000,
+  "versionName": "10.18",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.18/MacworkTV-Live-v10.18.apk",
+  "apkSize": 90040387,
+  "notes": "Category list scrolls to the edge then one at a time; app reopens after update with APP UPDATED prompt; splash holds solid red sign and runs 2s longer."
+}

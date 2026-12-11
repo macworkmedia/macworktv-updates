@@ -1,8 +1,8 @@
 {
-  "versionCode": 13200,
-  "versionName": "10.20",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.20/MacworkTV-Live-v10.20.apk",
-  "apkSize": 90224772,
-  "notes": "New: MacStats live game stats overlay for football and basketball games. Toggle it in General Settings.",
+  "versionCode": 13300,
+  "versionName": "10.21",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.21/MacworkTV-Live-v10.21.apk",
+  "apkSize": 90253599,
+  "notes": "MacStats: live NFL & NBA stats with an MS button in the player and an adjustable delay. New Game Tracker live scores ticker.",
   "macstats_delay_sec": 60
 }

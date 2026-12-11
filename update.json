@@ -1,8 +1,8 @@
 {
-  "versionCode": 14400,
-  "versionName": "10.32",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.32/MacworkTV-Live-v10.32.apk",
-  "apkSize": 90496294,
-  "notes": "Fixes the crash when opening Multiview on TV and mobile, and adds safeguards so the new Multiview extras can never stop Multiview from opening.",
+  "versionCode": 14500,
+  "versionName": "10.33",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.33/MacworkTV-Live-v10.33.apk",
+  "apkSize": 90484006,
+  "notes": "Multiview now shows the MacStats and TICKER toggle bar at the top whenever you open it or close the layout picker, and in Mobile mode the layout picker adds new portrait (9:16) layouts with 2, 3 or 4 stacked streams.",
   "macstats_delay_sec": 60
 }

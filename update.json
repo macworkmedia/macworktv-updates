@@ -1,8 +1,8 @@
 {
-  "versionCode": 15400,
-  "versionName": "10.42",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.42/MacworkTV-Live-v10.42.apk",
+  "versionCode": 15500,
+  "versionName": "10.43",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.43/MacworkTV-Live-v10.43.apk",
   "apkSize": 90517978,
-  "notes": "The 4:3 one-stream layouts now split at the center for foldable hinges, with the ticker and MacStats on the empty half. MacStats has a new DraftKings fantasy points (FPTS) column.",
+  "notes": "The layout picker icons now line up on one clean grid, and MacStats badges recognize more team abbreviations (SAS, NYK, GSW and others).",
   "macstats_delay_sec": 60
 }

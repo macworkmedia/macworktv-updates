@@ -1,8 +1,8 @@
 {
-  "versionCode": 15900,
-  "versionName": "10.47",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.47/MacworkTV-Live-v10.47.apk",
-  "apkSize": 90526170,
-  "notes": "10.47: MacStats channel badge gets a darker black drop shadow, no outline (TV guide + mobile list)",
+  "versionCode": 16000,
+  "versionName": "10.48",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.48/MacworkTV-Live-v10.48.apk",
+  "apkSize": 89059249,
+  "notes": "10.48: sharper hex wallpaper + subtle animated shimmer and circuit traces (pauses during full-screen playback)",
   "macstats_delay_sec": 60
 }

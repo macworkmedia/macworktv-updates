@@ -1,8 +1,8 @@
 {
-  "versionCode": 13900,
-  "versionName": "10.27",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.27/MacworkTV-Live-v10.27.apk",
-  "apkSize": 90352338,
-  "notes": "MacStats color choices (black background with red letters by default), the MacStats logo in the channel lists, smaller MacStats and TICKER buttons, and no more previous/next channel buttons on TV.",
+  "versionCode": 14000,
+  "versionName": "10.28",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.28/MacworkTV-Live-v10.28.apk",
+  "apkSize": 90463010,
+  "notes": "A new Size slider under MacStats opacity (TV and mobile), and the splash logo now lights up with a white TV.",
   "macstats_delay_sec": 60
 }

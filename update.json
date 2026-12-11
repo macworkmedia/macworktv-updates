@@ -1,8 +1,8 @@
 {
-  "versionCode": 15700,
-  "versionName": "10.45",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.45/MacworkTV-Live-v10.45.apk",
+  "versionCode": 15800,
+  "versionName": "10.46",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.46/MacworkTV-Live-v10.46.apk",
   "apkSize": 90526170,
-  "notes": "Before a game starts, MacStats now shows odds, injuries, stat leaders, ranked team stats and NFL weather, then switches to live stats at tip-off or kickoff. In the foldable split view, the MacStats settings panel opens on the stream half.",
+  "notes": "In the foldable split view, the MacStats opacity and size sliders now open on the empty half next to the ticker.",
   "macstats_delay_sec": 60
 }

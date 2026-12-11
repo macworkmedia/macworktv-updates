@@ -1,8 +1,8 @@
 {
-  "versionCode": 14300,
-  "versionName": "10.31",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.31/MacworkTV-Live-v10.31.apk",
+  "versionCode": 14400,
+  "versionName": "10.32",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.32/MacworkTV-Live-v10.32.apk",
   "apkSize": 90496294,
-  "notes": "MacStats badges in the guide no longer flicker or vanish during refreshes, multiview gets MacStats and Ticker buttons (stats follow the screen with the audio), phones get new 2/3/4-stacked portrait multiscreen layouts, and the ticker ON/OFF toggle now sits in the game picker's header.",
+  "notes": "Fixes the crash when opening Multiview on TV and mobile, and adds safeguards so the new Multiview extras can never stop Multiview from opening.",
   "macstats_delay_sec": 60
 }

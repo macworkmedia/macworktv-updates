@@ -1,8 +1,8 @@
 {
-  "versionCode": 15800,
-  "versionName": "10.46",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.46/MacworkTV-Live-v10.46.apk",
+  "versionCode": 15900,
+  "versionName": "10.47",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.47/MacworkTV-Live-v10.47.apk",
   "apkSize": 90526170,
-  "notes": "In the foldable split view, the MacStats opacity and size sliders now open on the empty half next to the ticker.",
+  "notes": "10.47: MacStats channel badge gets a darker black drop shadow, no outline (TV guide + mobile list)",
   "macstats_delay_sec": 60
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 16300,
-  "versionName": "10.51",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.51/MacworkTV-Live-v10.51.apk",
-  "apkSize": 90279949,
-  "notes": "10.51: 3D animated hex wallpaper with raised and sunken hexes, growing towers, and traces locked to the hex lines",
+  "versionCode": 16400,
+  "versionName": "10.52",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.52/MacworkTV-Live-v10.52.apk",
+  "apkSize": 90292237,
+  "notes": "10.52: ticker settings popup (long-press / d-pad up; swatches w/ 2 alternating text colors, opacity, speed, top/bottom, choose games); MacStats MOVE button + free move mode, old drag/edge-move removed; UA v10.52",
   "macstats_delay_sec": 60
 }

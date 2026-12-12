@@ -1,8 +1,8 @@
 {
-  "versionCode": 17200,
-  "versionName": "10.60",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.60/MacworkTV-Live-v10.60.apk",
+  "versionCode": 17300,
+  "versionName": "10.61",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.61/MacworkTV-Live-v10.61.apk",
   "apkSize": 90321253,
-  "notes": "10.60: New 16x9 multiview layouts with a MacStats rail: A (25% rail + 2 stacked) and C (15% rail + 2x2). The rail shows the full HOME box score on top and the full AWAY box score below with team logos, FPTS last, no paging. Tap the rail (or OK on TV) for opacity and colors. The ticker in these layouts is selectable and opens the same ticker settings. New labeled layout picker sections.",
+  "notes": "10.61: The ticker gets its own full-width bar in the MacStats rail layouts, and the streams resize to fit. Full d-pad navigation in all multiview layouts between streams, MacStats and the ticker; OK on the ticker opens ticker settings. Picker header now reads '16x9 with' plus the MacStats logo.",
   "macstats_delay_sec": 25
 }

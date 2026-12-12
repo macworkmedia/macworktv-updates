@@ -1,8 +1,8 @@
 {
-  "versionCode": 17800,
-  "versionName": "10.66",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.66/MacworkTV-Live-v10.66.apk",
-  "apkSize": 90354021,
-  "notes": "10.66: In full screen, OK opens the control bar and the d-pad reaches every button, MacStats and the ticker. MacStats shows only on matched channels. A moved MacStats box stays where you put it. The ticker button shows ON/OFF in the layout picker. Category scrolling is simpler and moves one row at a time. Switching between LIVE TV and MULTIVIEW on the home screen is smoother.",
+  "versionCode": 17900,
+  "versionName": "10.67",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.67/MacworkTV-Live-v10.67.apk",
+  "apkSize": 90358117,
+  "notes": "10.67: Fixes crashes back to the home screen while browsing channels; the background playlist refresh now waits until you're on the home screen. The full-screen control bar stays up while you use it, and OK brings back every button. The home screen highlights the selected choice in green with no resizing. Check for Updates now sits on the settings grid. Category scrolling has been reworked again.",
   "macstats_delay_sec": 25
 }

@@ -1,8 +1,18 @@
 {
-  "versionCode": 18200,
-  "versionName": "10.70",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.70/MacworkTV-Live-v10.70.apk",
-  "apkSize": 90362213,
-  "notes": "10.70: UPDATE AVAILABLE now shows on both the home screen and the Live TV screen.",
-  "macstats_delay_sec": 25
+  "versionCode": 18300,
+  "versionName": "11.01",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v11.01/MacworkTV-Live-v11.01.apk",
+  "apkSize": 91247007,
+  "notes": "11.01: adds the ExoPlayer (Media3, Hardware Decoding) engine option for Live TV, multiview and PIP, a Device Monitor overlay (Settings > General Settings), and the version picker. VLC stays the default.",
+  "macstats_delay_sec": 25,
+  "choices": [
+    {
+      "label": "v11.01 - ExoPlayer (Media3) option",
+      "versionName": "11.01",
+      "versionCode": 18300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v11.01/MacworkTV-Live-v11.01.apk",
+      "apkSize": 91247007,
+      "notes": "11.01: adds the ExoPlayer (Media3, Hardware Decoding) engine option for Live TV, multiview and PIP, a Device Monitor overlay (Settings > General Settings), and the version picker. VLC stays the default."
+    }
+  ]
 }

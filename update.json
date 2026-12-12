@@ -1,18 +1,18 @@
 {
-  "versionCode": 19300,
-  "versionName": "10.76",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.76/MacworkTV-Live-v10.76.apk",
-  "apkSize": 90362213,
-  "notes": "10.76: college football games without ESPN player stats (Division II/III) are no longer part of MacStats. They still show in the ticker.",
+  "versionCode": 19400,
+  "versionName": "10.77",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.77/MacworkTV-Live-v10.77.apk",
+  "apkSize": 90366309,
+  "notes": "10.77: removed the empty ticker button in the stats-rail layouts. Tap the ticker to choose games; long-press it for a Ticker / MacStats ON-OFF popup with a settings gear.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.76 - Current release",
-      "versionName": "10.76",
-      "versionCode": 19300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.76/MacworkTV-Live-v10.76.apk",
-      "apkSize": 90362213,
-      "notes": "10.76: college football games without ESPN player stats (Division II/III) are no longer part of MacStats. They still show in the ticker."
+      "label": "v10.77 - Current release",
+      "versionName": "10.77",
+      "versionCode": 19400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.77/MacworkTV-Live-v10.77.apk",
+      "apkSize": 90366309,
+      "notes": "10.77: removed the empty ticker button in the stats-rail layouts. Tap the ticker to choose games; long-press it for a Ticker / MacStats ON-OFF popup with a settings gear."
     }
   ]
 }

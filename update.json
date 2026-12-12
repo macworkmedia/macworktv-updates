@@ -1,8 +1,8 @@
 {
-  "versionCode": 18100,
-  "versionName": "10.69",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.69/MacworkTV-Live-v10.69.apk",
+  "versionCode": 18200,
+  "versionName": "10.70",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.70/MacworkTV-Live-v10.70.apk",
   "apkSize": 90362213,
-  "notes": "10.69: Every control bar button now uses the same grey focus highlight. The program description sits under the title in larger text on a dark background. Guide panel programs expand in place to show the full description. Category scrolling is back to the original app behavior.",
+  "notes": "10.70: UPDATE AVAILABLE now shows on both the home screen and the Live TV screen.",
   "macstats_delay_sec": 25
 }

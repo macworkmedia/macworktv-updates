@@ -1,18 +1,18 @@
 {
-  "versionCode": 18900,
-  "versionName": "10.72",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.72/MacworkTV-Live-v10.72.apk",
+  "versionCode": 19000,
+  "versionName": "10.73",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.73/MacworkTV-Live-v10.73.apk",
   "apkSize": 90362213,
-  "notes": "10.72: all college football and basketball games now show in the ticker and get MacStats, and the MacStats button and popup now show on every matched college basketball game.",
+  "notes": "10.73: MacStats now works on Division II/III and FCS college football games.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.72 - Current release",
-      "versionName": "10.72",
-      "versionCode": 18900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.72/MacworkTV-Live-v10.72.apk",
+      "label": "v10.73 - Current release",
+      "versionName": "10.73",
+      "versionCode": 19000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.73/MacworkTV-Live-v10.73.apk",
       "apkSize": 90362213,
-      "notes": "10.72: all college football and basketball games now show in the ticker and get MacStats, and the MacStats button and popup now show on every matched college basketball game."
+      "notes": "10.73: MacStats now works on Division II/III and FCS college football games."
     }
   ]
 }

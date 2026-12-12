@@ -1,8 +1,8 @@
 {
-  "versionCode": 16800,
-  "versionName": "10.56",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.56/MacworkTV-Live-v10.56.apk",
+  "versionCode": 16900,
+  "versionName": "10.57",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.57/MacworkTV-Live-v10.57.apk",
   "apkSize": 90296333,
-  "notes": "10.56: MacStats delay / REAL TIME SYNC range extended to 5–120 s (steps of 5 s) in General Settings and the ticker slider; default now 25 s.",
+  "notes": "10.57: in mobile mode, long-pressing the MacStats box drags it directly (lift to drop, saved like MOVE); long-press and release without moving still opens the opacity/size panel; MOVE button removed from the mobile panel; TV mode unchanged.",
   "macstats_delay_sec": 25
 }

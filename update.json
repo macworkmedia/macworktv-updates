@@ -1,18 +1,18 @@
 {
-  "versionCode": 19500,
-  "versionName": "10.78",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.78/MacworkTV-Live-v10.78.apk",
-  "apkSize": 90366309,
-  "notes": "10.78: tapping the MacStats box opens its settings (never hides it); long press moves it (drag, or d-pad then OK), then the settings show for 3 s.",
+  "versionCode": 19600,
+  "versionName": "10.79",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.79/MacworkTV-Live-v10.79.apk",
+  "apkSize": 90370405,
+  "notes": "v10.79: MacStats settings now has a DISPLAY button: OVERLAY (default box) or SIDEBAR (full box-score rail, 30%). In Sidebar the stream(s) auto-resize to fit beside it (bottom rail in portrait). Works in full screen and multiview, TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.78 - Current release",
-      "versionName": "10.78",
-      "versionCode": 19500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.78/MacworkTV-Live-v10.78.apk",
-      "apkSize": 90366309,
-      "notes": "10.78: tapping the MacStats box opens its settings (never hides it); long press moves it (drag, or d-pad then OK), then the settings show for 3 s."
+      "label": "v10.79 - Current release",
+      "versionName": "10.79",
+      "versionCode": 19600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.79/MacworkTV-Live-v10.79.apk",
+      "apkSize": 90370405,
+      "notes": "v10.79: MacStats settings now has a DISPLAY button: OVERLAY (default box) or SIDEBAR (full box-score rail, 30%). In Sidebar the stream(s) auto-resize to fit beside it (bottom rail in portrait). Works in full screen and multiview, TV and mobile."
     }
   ]
 }

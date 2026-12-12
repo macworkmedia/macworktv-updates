@@ -1,18 +1,18 @@
 {
-  "versionCode": 18200,
-  "versionName": "10.70",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.70/MacworkTV-Live-v10.70.apk",
+  "versionCode": 18800,
+  "versionName": "10.71",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.71/MacworkTV-Live-v10.71.apk",
   "apkSize": 90362213,
-  "notes": "10.70: UPDATE AVAILABLE now shows on both the home screen and the Live TV screen.",
+  "notes": "10.71: login screen text is now white in the system font so you can see what you type.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.70 - Current release",
-      "versionName": "10.70",
-      "versionCode": 18200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.70/MacworkTV-Live-v10.70.apk",
+      "label": "v10.71 - Current release",
+      "versionName": "10.71",
+      "versionCode": 18800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.71/MacworkTV-Live-v10.71.apk",
       "apkSize": 90362213,
-      "notes": "10.70: UPDATE AVAILABLE now shows on both the home screen and the Live TV screen."
+      "notes": "10.71: login screen text is now white in the system font so you can see what you type."
     }
   ]
 }

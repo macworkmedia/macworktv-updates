@@ -1,18 +1,18 @@
 {
-  "versionCode": 19400,
-  "versionName": "10.77",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.77/MacworkTV-Live-v10.77.apk",
+  "versionCode": 19500,
+  "versionName": "10.78",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.78/MacworkTV-Live-v10.78.apk",
   "apkSize": 90366309,
-  "notes": "10.77: removed the empty ticker button in the stats-rail layouts. Tap the ticker to choose games; long-press it for a Ticker / MacStats ON-OFF popup with a settings gear.",
+  "notes": "10.78: tapping the MacStats box opens its settings (never hides it); long press moves it (drag, or d-pad then OK), then the settings show for 3 s.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.77 - Current release",
-      "versionName": "10.77",
-      "versionCode": 19400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.77/MacworkTV-Live-v10.77.apk",
+      "label": "v10.78 - Current release",
+      "versionName": "10.78",
+      "versionCode": 19500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.78/MacworkTV-Live-v10.78.apk",
       "apkSize": 90366309,
-      "notes": "10.77: removed the empty ticker button in the stats-rail layouts. Tap the ticker to choose games; long-press it for a Ticker / MacStats ON-OFF popup with a settings gear."
+      "notes": "10.78: tapping the MacStats box opens its settings (never hides it); long press moves it (drag, or d-pad then OK), then the settings show for 3 s."
     }
   ]
 }

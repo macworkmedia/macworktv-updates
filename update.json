@@ -1,8 +1,8 @@
 {
-  "versionCode": 17100,
-  "versionName": "10.59",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.59/MacworkTV-Live-v10.59.apk",
-  "apkSize": 90296333,
-  "notes": "10.59: long-press the MacStats button (player controls or multiview) to open the opacity/size panel (turns MacStats on if off); normal tap still toggles. Mobile: long-press the MacStats box to drag; on release the position saves and the opacity/size panel opens.",
+  "versionCode": 17200,
+  "versionName": "10.60",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.60/MacworkTV-Live-v10.60.apk",
+  "apkSize": 90321253,
+  "notes": "10.60: New 16x9 multiview layouts with a MacStats rail: A (25% rail + 2 stacked) and C (15% rail + 2x2). The rail shows the full HOME box score on top and the full AWAY box score below with team logos, FPTS last, no paging. Tap the rail (or OK on TV) for opacity and colors. The ticker in these layouts is selectable and opens the same ticker settings. New labeled layout picker sections.",
   "macstats_delay_sec": 25
 }

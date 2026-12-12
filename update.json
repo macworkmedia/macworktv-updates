@@ -1,8 +1,8 @@
 {
-  "versionCode": 16400,
-  "versionName": "10.52",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.52/MacworkTV-Live-v10.52.apk",
+  "versionCode": 16500,
+  "versionName": "10.53",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.53/MacworkTV-Live-v10.53.apk",
   "apkSize": 90292237,
-  "notes": "10.52: ticker settings popup (long-press / d-pad up; swatches w/ 2 alternating text colors, opacity, speed, top/bottom, choose games); MacStats MOVE button + free move mode, old drag/edge-move removed; UA v10.52",
+  "notes": "10.53: fix Live TV guide preview/full-screen video not filling or centering (VLC window now tracks real surface size on every surface/layout/video-size change); UA v10.53.",
   "macstats_delay_sec": 60
 }

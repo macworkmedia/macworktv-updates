@@ -1,8 +1,8 @@
 {
-  "versionCode": 18000,
-  "versionName": "10.68",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.68/MacworkTV-Live-v10.68.apk",
+  "versionCode": 18100,
+  "versionName": "10.69",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.69/MacworkTV-Live-v10.69.apk",
   "apkSize": 90362213,
-  "notes": "10.68: Cleaner focus look in the control bar, with a Sports Ticker button that matches the others. The control bar shows the full description of what's on now. Programs in the guide panel can be selected one at a time, and OK shows the full description. Category scrolling is reworked to move one row at a time.",
+  "notes": "10.69: Every control bar button now uses the same grey focus highlight. The program description sits under the title in larger text on a dark background. Guide panel programs expand in place to show the full description. Category scrolling is back to the original app behavior.",
   "macstats_delay_sec": 25
 }

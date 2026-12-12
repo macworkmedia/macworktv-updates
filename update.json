@@ -7,6 +7,14 @@
   "macstats_delay_sec": 25,
   "choices": [
     {
+      "label": "v11.02 - ExoPlayer fix",
+      "versionName": "11.02",
+      "versionCode": 18400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v11.02/MacworkTV-Live-v11.02.apk",
+      "apkSize": 91251103,
+      "notes": "11.02: fixes the ExoPlayer engine (fresh-player retry, clean switch to VLC with video when Exo can't play a channel) and logs the exact Exo error to macwork_exo.txt. VLC stays the default."
+    },
+    {
       "label": "v11.01 - ExoPlayer (Media3) option",
       "versionName": "11.01",
       "versionCode": 18300,

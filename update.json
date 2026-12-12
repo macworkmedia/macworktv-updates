@@ -1,8 +1,8 @@
 {
-  "versionCode": 17900,
-  "versionName": "10.67",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.67/MacworkTV-Live-v10.67.apk",
-  "apkSize": 90358117,
-  "notes": "10.67: Fixes crashes back to the home screen while browsing channels; the background playlist refresh now waits until you're on the home screen. The full-screen control bar stays up while you use it, and OK brings back every button. The home screen highlights the selected choice in green with no resizing. Check for Updates now sits on the settings grid. Category scrolling has been reworked again.",
+  "versionCode": 18000,
+  "versionName": "10.68",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.68/MacworkTV-Live-v10.68.apk",
+  "apkSize": 90362213,
+  "notes": "10.68: Cleaner focus look in the control bar, with a Sports Ticker button that matches the others. The control bar shows the full description of what's on now. Programs in the guide panel can be selected one at a time, and OK shows the full description. Category scrolling is reworked to move one row at a time.",
   "macstats_delay_sec": 25
 }

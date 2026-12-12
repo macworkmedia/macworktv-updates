@@ -1,8 +1,8 @@
 {
-  "versionCode": 17300,
-  "versionName": "10.61",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.61/MacworkTV-Live-v10.61.apk",
-  "apkSize": 90321253,
-  "notes": "10.61: The ticker gets its own full-width bar in the MacStats rail layouts, and the streams resize to fit. Full d-pad navigation in all multiview layouts between streams, MacStats and the ticker; OK on the ticker opens ticker settings. Picker header now reads '16x9 with' plus the MacStats logo.",
+  "versionCode": 17400,
+  "versionName": "10.62",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.62/MacworkTV-Live-v10.62.apk",
+  "apkSize": 90325349,
+  "notes": "10.62: The 2x2 MacStats rail layout is widened to 25%. Rail text is bigger and easier to read, with fewer columns (NBA: PTS REB AST plus 3PM STL BLK if they fit, then FPTS; NFL: key stats). In the rail layouts the MacStats toggle is removed and a TICKER on/off button sits bottom-left in the rail, reachable with the d-pad.",
   "macstats_delay_sec": 25
 }

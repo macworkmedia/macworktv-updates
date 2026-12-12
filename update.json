@@ -1,8 +1,8 @@
 {
-  "versionCode": 17400,
-  "versionName": "10.62",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.62/MacworkTV-Live-v10.62.apk",
-  "apkSize": 90325349,
-  "notes": "10.62: The 2x2 MacStats rail layout is widened to 25%. Rail text is bigger and easier to read, with fewer columns (NBA: PTS REB AST plus 3PM STL BLK if they fit, then FPTS; NFL: key stats). In the rail layouts the MacStats toggle is removed and a TICKER on/off button sits bottom-left in the rail, reachable with the d-pad.",
+  "versionCode": 17500,
+  "versionName": "10.63",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.63/MacworkTV-Live-v10.63.apk",
+  "apkSize": 90333541,
+  "notes": "10.63: MacStats now supports NHL. The MacStats and TICKER toggles are docked bottom-left in multiview and easy to reach with the d-pad. The MacStats badge now shows in the multiview channel selector. Clearer d-pad highlighting in the ticker settings.",
   "macstats_delay_sec": 25
 }

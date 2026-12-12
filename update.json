@@ -7,6 +7,14 @@
   "macstats_delay_sec": 25,
   "choices": [
     {
+      "label": "v11.04 - ExoPlayer own video surface",
+      "versionName": "11.04",
+      "versionCode": 18600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v11.04/MacworkTV-Live-v11.04.apk",
+      "apkSize": 91255199,
+      "notes": "11.04: ExoPlayer now draws into its own video surface (like the stock ExoPlayer screen), stock codec settings, no low-latency decoders, clearer on-screen error if it still switches to VLC. VLC stays the default."
+    },
+    {
       "label": "v11.03 - ExoPlayer decoder fix",
       "versionName": "11.03",
       "versionCode": 18500,

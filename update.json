@@ -7,6 +7,14 @@
   "macstats_delay_sec": 25,
   "choices": [
     {
+      "label": "v11.05 - ExoPlayer stutter fix",
+      "versionName": "11.05",
+      "versionCode": 18700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v11.05/MacworkTV-Live-v11.05.apk",
+      "apkSize": 91255199,
+      "notes": "MacworkTV Live v11.05 (versionCode 18700) - ExoPlayer stutter fix\n- ExoPlayer: fixed the stutter where video showed 1-2 frames then paused (with audio stalling too) on some live channels.\n- ExoPlayer: if a channel still stutters, it tries a second video parser automatically, then switches to VLC.\n- ExoPlayer: when the server drops a live stream, it reconnects quietly instead of stopping.\n- ExoPlayer: on-screen stats line for the first 15 seconds (always shown with Device Monitor on).\n- VLC is still the default player."
+    },
+    {
       "label": "v11.04 - ExoPlayer own video surface",
       "versionName": "11.04",
       "versionCode": 18600,

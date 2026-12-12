@@ -1,18 +1,18 @@
 {
-  "versionCode": 19200,
-  "versionName": "10.75",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.75/MacworkTV-Live-v10.75.apk",
+  "versionCode": 19300,
+  "versionName": "10.76",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.76/MacworkTV-Live-v10.76.apk",
   "apkSize": 90362213,
-  "notes": "10.75: college football games without ESPN player stats now say so clearly.",
+  "notes": "10.76: college football games without ESPN player stats (Division II/III) are no longer part of MacStats. They still show in the ticker.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.75 - Current release",
-      "versionName": "10.75",
-      "versionCode": 19200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.75/MacworkTV-Live-v10.75.apk",
+      "label": "v10.76 - Current release",
+      "versionName": "10.76",
+      "versionCode": 19300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.76/MacworkTV-Live-v10.76.apk",
       "apkSize": 90362213,
-      "notes": "10.75: college football games without ESPN player stats now say so clearly."
+      "notes": "10.76: college football games without ESPN player stats (Division II/III) are no longer part of MacStats. They still show in the ticker."
     }
   ]
 }

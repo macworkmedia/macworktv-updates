@@ -1,8 +1,8 @@
 {
-  "versionCode": 17000,
-  "versionName": "10.58",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.58/MacworkTV-Live-v10.58.apk",
+  "versionCode": 17100,
+  "versionName": "10.59",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.59/MacworkTV-Live-v10.59.apk",
   "apkSize": 90296333,
-  "notes": "10.58: fix mobile long-press drag of the MacStats box (10.57 touch hook broke touch handling); drag now works in full screen, fold half layouts and multiview; lift to drop/save, long-press+release opens panel.",
+  "notes": "10.59: long-press the MacStats button (player controls or multiview) to open the opacity/size panel (turns MacStats on if off); normal tap still toggles. Mobile: long-press the MacStats box to drag; on release the position saves and the opacity/size panel opens.",
   "macstats_delay_sec": 25
 }

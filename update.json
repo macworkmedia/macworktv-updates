@@ -1,18 +1,18 @@
 {
-  "versionCode": 19100,
-  "versionName": "10.74",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.74/MacworkTV-Live-v10.74.apk",
+  "versionCode": 19200,
+  "versionName": "10.75",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.75/MacworkTV-Live-v10.75.apk",
   "apkSize": 90362213,
-  "notes": "10.74: ticker real-time sync can now be set from 5 seconds to 2 minutes.",
+  "notes": "10.75: college football games without ESPN player stats now say so clearly.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.74 - Current release",
-      "versionName": "10.74",
-      "versionCode": 19100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.74/MacworkTV-Live-v10.74.apk",
+      "label": "v10.75 - Current release",
+      "versionName": "10.75",
+      "versionCode": 19200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.75/MacworkTV-Live-v10.75.apk",
       "apkSize": 90362213,
-      "notes": "10.74: ticker real-time sync can now be set from 5 seconds to 2 minutes."
+      "notes": "10.75: college football games without ESPN player stats now say so clearly."
     }
   ]
 }

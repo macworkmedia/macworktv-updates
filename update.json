@@ -1,8 +1,8 @@
 {
-  "versionCode": 17500,
-  "versionName": "10.63",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.63/MacworkTV-Live-v10.63.apk",
-  "apkSize": 90333541,
-  "notes": "10.63: MacStats now supports NHL. The MacStats and TICKER toggles are docked bottom-left in multiview and easy to reach with the d-pad. The MacStats badge now shows in the multiview channel selector. Clearer d-pad highlighting in the ticker settings.",
+  "versionCode": 17600,
+  "versionName": "10.64",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.64/MacworkTV-Live-v10.64.apk",
+  "apkSize": 90337637,
+  "notes": "10.64: Back in multiview now returns to the layout picker. The MacStats rail is widened to 30% with bigger text. A settings gear sits next to the ticker ON/OFF toggle. NHL MacStats matching is fixed.",
   "macstats_delay_sec": 25
 }

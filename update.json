@@ -1,18 +1,18 @@
 {
-  "versionCode": 18800,
-  "versionName": "10.71",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.71/MacworkTV-Live-v10.71.apk",
+  "versionCode": 18900,
+  "versionName": "10.72",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.72/MacworkTV-Live-v10.72.apk",
   "apkSize": 90362213,
-  "notes": "10.71: login screen text is now white in the system font so you can see what you type.",
+  "notes": "10.72: all college football and basketball games now show in the ticker and get MacStats, and the MacStats button and popup now show on every matched college basketball game.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.71 - Current release",
-      "versionName": "10.71",
-      "versionCode": 18800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.71/MacworkTV-Live-v10.71.apk",
+      "label": "v10.72 - Current release",
+      "versionName": "10.72",
+      "versionCode": 18900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.72/MacworkTV-Live-v10.72.apk",
       "apkSize": 90362213,
-      "notes": "10.71: login screen text is now white in the system font so you can see what you type."
+      "notes": "10.72: all college football and basketball games now show in the ticker and get MacStats, and the MacStats button and popup now show on every matched college basketball game."
     }
   ]
 }

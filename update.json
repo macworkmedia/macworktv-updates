@@ -1,8 +1,8 @@
 {
-  "versionCode": 16600,
-  "versionName": "10.54",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.54/MacworkTV-Live-v10.54.apk",
+  "versionCode": 16700,
+  "versionName": "10.55",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.55/MacworkTV-Live-v10.55.apk",
   "apkSize": 90296333,
-  "notes": "10.54: adds REAL TIME SYNC slider (shared MacStats delay) to ticker settings; MacStats shows LOADING/SYNCING right away and caches stats for instant re-enable; fixes MacStats missing in mobile 4:3 fold half-split layouts.",
+  "notes": "10.55: General Settings now identical in mobile and TV mode with all features shown in both, including AutoPlay Channel in Live and Picture-in-picture (now shown and toggleable in TV mode too); MacStats delay / REAL TIME SYNC default changed to 30 s.",
   "macstats_delay_sec": 30
 }

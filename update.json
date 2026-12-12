@@ -1,8 +1,8 @@
 {
-  "versionCode": 16500,
-  "versionName": "10.53",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.53/MacworkTV-Live-v10.53.apk",
-  "apkSize": 90292237,
-  "notes": "10.53: fix Live TV guide preview/full-screen video not filling or centering (VLC window now tracks real surface size on every surface/layout/video-size change); UA v10.53.",
-  "macstats_delay_sec": 60
+  "versionCode": 16600,
+  "versionName": "10.54",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.54/MacworkTV-Live-v10.54.apk",
+  "apkSize": 90296333,
+  "notes": "10.54: adds REAL TIME SYNC slider (shared MacStats delay) to ticker settings; MacStats shows LOADING/SYNCING right away and caches stats for instant re-enable; fixes MacStats missing in mobile 4:3 fold half-split layouts.",
+  "macstats_delay_sec": 30
 }

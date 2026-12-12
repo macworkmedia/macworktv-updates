@@ -1,8 +1,8 @@
 {
-  "versionCode": 16700,
-  "versionName": "10.55",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.55/MacworkTV-Live-v10.55.apk",
+  "versionCode": 16800,
+  "versionName": "10.56",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.56/MacworkTV-Live-v10.56.apk",
   "apkSize": 90296333,
-  "notes": "10.55: General Settings now identical in mobile and TV mode with all features shown in both, including AutoPlay Channel in Live and Picture-in-picture (now shown and toggleable in TV mode too); MacStats delay / REAL TIME SYNC default changed to 30 s.",
-  "macstats_delay_sec": 30
+  "notes": "10.56: MacStats delay / REAL TIME SYNC range extended to 5–120 s (steps of 5 s) in General Settings and the ticker slider; default now 25 s.",
+  "macstats_delay_sec": 25
 }

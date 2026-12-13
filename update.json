@@ -1,18 +1,18 @@
 {
-  "versionCode": 21000,
-  "versionName": "10.93",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.93/MacworkTV-Live-v10.93.apk",
-  "apkSize": 90382693,
-  "notes": "v10.93: Full-screen player bar now always shows the on-now program title with its start-end time, then the progress bar, then the description. Panel is sized so nothing is clipped. ON NEXT stays hidden.",
+  "versionCode": 21100,
+  "versionName": "10.94",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.94/MacworkTV-Live-v10.94.apk",
+  "apkSize": 90390885,
+  "notes": "v10.94: MacStats shows data after 10 s max (was the full 25 s delay buffer; DELAY setting unchanged, stays aligned afterwards). While syncing, the identified game shows under the MacStats logo (Home VS Away). New BETTING slide: spread, moneyline, total (DraftKings), ESPN win %, live odds and live win % during games, Kalshi win odds, NFL player props.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.93 - Current release",
-      "versionName": "10.93",
-      "versionCode": 21000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.93/MacworkTV-Live-v10.93.apk",
-      "apkSize": 90382693,
-      "notes": "v10.93: Full-screen player bar now always shows the on-now program title with its start-end time, then the progress bar, then the description. Panel is sized so nothing is clipped. ON NEXT stays hidden."
+      "label": "v10.94 - Current release",
+      "versionName": "10.94",
+      "versionCode": 21100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.94/MacworkTV-Live-v10.94.apk",
+      "apkSize": 90390885,
+      "notes": "v10.94: MacStats shows data after 10 s max (was the full 25 s delay buffer; DELAY setting unchanged, stays aligned afterwards). While syncing, the identified game shows under the MacStats logo (Home VS Away). New BETTING slide: spread, moneyline, total (DraftKings), ESPN win %, live odds and live win % during games, Kalshi win odds, NFL player props."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 19600,
-  "versionName": "10.79",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.79/MacworkTV-Live-v10.79.apk",
+  "versionCode": 19700,
+  "versionName": "10.80",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.80/MacworkTV-Live-v10.80.apk",
   "apkSize": 90370405,
-  "notes": "v10.79: MacStats settings now has a DISPLAY button: OVERLAY (default box) or SIDEBAR (full box-score rail, 30%). In Sidebar the stream(s) auto-resize to fit beside it (bottom rail in portrait). Works in full screen and multiview, TV and mobile.",
+  "notes": "v10.80: Fixes the MacStats SIDEBAR flicker/loop on toggle. The settings panel now stays on screen (on the DISPLAY button) when you switch OVERLAY/SIDEBAR.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.79 - Current release",
-      "versionName": "10.79",
-      "versionCode": 19600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.79/MacworkTV-Live-v10.79.apk",
+      "label": "v10.80 - Current release",
+      "versionName": "10.80",
+      "versionCode": 19700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.80/MacworkTV-Live-v10.80.apk",
       "apkSize": 90370405,
-      "notes": "v10.79: MacStats settings now has a DISPLAY button: OVERLAY (default box) or SIDEBAR (full box-score rail, 30%). In Sidebar the stream(s) auto-resize to fit beside it (bottom rail in portrait). Works in full screen and multiview, TV and mobile."
+      "notes": "v10.80: Fixes the MacStats SIDEBAR flicker/loop on toggle. The settings panel now stays on screen (on the DISPLAY button) when you switch OVERLAY/SIDEBAR."
     }
   ]
 }

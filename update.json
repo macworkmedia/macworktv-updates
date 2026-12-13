@@ -1,18 +1,18 @@
 {
-  "versionCode": 21700,
-  "versionName": "10.100",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.100/MacworkTV-Live-v10.100.apk",
+  "versionCode": 21800,
+  "versionName": "10.101",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.101/MacworkTV-Live-v10.101.apk",
   "apkSize": 90452400,
-  "notes": "v10.100: MacStats settings panel: wide logo with the ON/OFF switch beside it (the separate ON/OFF button is gone). DISPLAY now shows SIDEBAR and OVERLAY side by side, active one highlighted green. Sidebar BENCH stats fit on one page (smaller font and tighter rows when needed). Ticker game picker title is the wide MacStats logo + Ticker.",
+  "notes": "v10.101: DISPLAY in both MacStats settings panels is now three equal-width single-line options, SIDEBAR | OVERLAY | OFF, with the active one green. OFF turns MacStats off and closes the panel. The ON/OFF switch next to the logo in the sidebar settings panel is removed.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.100 - Current release",
-      "versionName": "10.100",
-      "versionCode": 21700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.100/MacworkTV-Live-v10.100.apk",
+      "label": "v10.101 - Current release",
+      "versionName": "10.101",
+      "versionCode": 21800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.101/MacworkTV-Live-v10.101.apk",
       "apkSize": 90452400,
-      "notes": "v10.100: MacStats settings panel: wide logo with the ON/OFF switch beside it (the separate ON/OFF button is gone). DISPLAY now shows SIDEBAR and OVERLAY side by side, active one highlighted green. Sidebar BENCH stats fit on one page (smaller font and tighter rows when needed). Ticker game picker title is the wide MacStats logo + Ticker."
+      "notes": "v10.101: DISPLAY in both MacStats settings panels is now three equal-width single-line options, SIDEBAR | OVERLAY | OFF, with the active one green. OFF turns MacStats off and closes the panel. The ON/OFF switch next to the logo in the sidebar settings panel is removed."
     }
   ]
 }

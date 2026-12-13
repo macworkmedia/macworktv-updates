@@ -1,18 +1,18 @@
 {
-  "versionCode": 23500,
-  "versionName": "10.118",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.118/MacworkTV-Live-v10.118.apk",
+  "versionCode": 23600,
+  "versionName": "10.119",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.119/MacworkTV-Live-v10.119.apk",
   "apkSize": 90505798,
-  "notes": "v10.118: MacStats overlay settings (TV): d-pad order fixed with a fixed row sequence, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13), SIDEBAR | OVERLAY | OFF, MOVE. UP goes in reverse. The cursor starts on OPACITY. LEFT/RIGHT still adjust the sliders and move within a row. DISPLAY pills: choosing SIDEBAR in the overlay settings panel closes it and opens the sidebar settings panel (top centre, focus on its DISPLAY row). Choosing OVERLAY in the sidebar settings panel closes it and opens the overlay settings panel. OFF just closes the panel. TV and mobile.",
+  "notes": "v10.119: MacStats settings: new FONT SIZE slider in both the sidebar and overlay panels, directly after the font chooser, styled like OPACITY (70%-150%, 5% steps, default 100%). The sidebar and overlay font sizes are saved separately. TV d-pad order in the overlay panel: OPACITY, SIZE, FONT, FONT SIZE, swatches, SIDEBAR | OVERLAY | OFF, MOVE. In the sidebar panel the d-pad goes FONT pills, FONT SIZE, swatches, and back. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.118 - Current release",
-      "versionName": "10.118",
-      "versionCode": 23500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.118/MacworkTV-Live-v10.118.apk",
+      "label": "v10.119 - Current release",
+      "versionName": "10.119",
+      "versionCode": 23600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.119/MacworkTV-Live-v10.119.apk",
       "apkSize": 90505798,
-      "notes": "v10.118: MacStats overlay settings (TV): d-pad order fixed with a fixed row sequence, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13), SIDEBAR | OVERLAY | OFF, MOVE. UP goes in reverse. The cursor starts on OPACITY. LEFT/RIGHT still adjust the sliders and move within a row. DISPLAY pills: choosing SIDEBAR in the overlay settings panel closes it and opens the sidebar settings panel (top centre, focus on its DISPLAY row). Choosing OVERLAY in the sidebar settings panel closes it and opens the overlay settings panel. OFF just closes the panel. TV and mobile."
+      "notes": "v10.119: MacStats settings: new FONT SIZE slider in both the sidebar and overlay panels, directly after the font chooser, styled like OPACITY (70%-150%, 5% steps, default 100%). The sidebar and overlay font sizes are saved separately. TV d-pad order in the overlay panel: OPACITY, SIZE, FONT, FONT SIZE, swatches, SIDEBAR | OVERLAY | OFF, MOVE. In the sidebar panel the d-pad goes FONT pills, FONT SIZE, swatches, and back. TV and mobile."
     }
   ]
 }

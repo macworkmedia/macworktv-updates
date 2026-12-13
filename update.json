@@ -1,18 +1,18 @@
 {
-  "versionCode": 23000,
-  "versionName": "10.113",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.113/MacworkTV-Live-v10.113.apk",
+  "versionCode": 23100,
+  "versionName": "10.114",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.114/MacworkTV-Live-v10.114.apk",
   "apkSize": 90493510,
-  "notes": "v10.113: ticker settings: the POSITION row is now TOP | BOTTOM | OFF, in the same pill style as SIDEBAR | OVERLAY | OFF. OFF turns the ticker off (saved); TOP or BOTTOM turns it back on at that position. On TV, LEFT/RIGHT moves between the pills and OK selects; touch works too. MacStats sidebar settings: restyled to match the ticker settings window: same background, red border and padding, wide logo + \"Sidebar\" header, same slider size, thickness and colours, label and value on either side of each slider in the ticker fonts, same row spacing, colour swatch size and focus highlight. The window sizes itself to its content and stays at the top centre. TV and mobile.",
+  "notes": "v10.114: Long-press ticker popup: a settings gear now sits to the right of Ticker ON/OFF (opens ticker settings) and to the right of MacStats ON/OFF (opens MacStats settings: the sidebar panel when DISPLAY is SIDEBAR, otherwise the overlay panel); the old separate settings button is gone. On TV, LEFT/RIGHT moves between a toggle and its gear. Fixed: ticker settings TOP / BOTTOM / OFF now apply immediately, and Back just closes the panel and keeps every setting (also for the MacStats overlay panel). MacStats sidebar settings: colour swatches now spread across the full window width, about 10 per row. MacStats overlay settings: wide logo + \"Overlay\" header; the panel no longer closes by itself, only on Back; on TV the MOVE button now sits directly under SIDEBAR | OVERLAY | OFF. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.113 - Current release",
-      "versionName": "10.113",
-      "versionCode": 23000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.113/MacworkTV-Live-v10.113.apk",
+      "label": "v10.114 - Current release",
+      "versionName": "10.114",
+      "versionCode": 23100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.114/MacworkTV-Live-v10.114.apk",
       "apkSize": 90493510,
-      "notes": "v10.113: ticker settings: the POSITION row is now TOP | BOTTOM | OFF, in the same pill style as SIDEBAR | OVERLAY | OFF. OFF turns the ticker off (saved); TOP or BOTTOM turns it back on at that position. On TV, LEFT/RIGHT moves between the pills and OK selects; touch works too. MacStats sidebar settings: restyled to match the ticker settings window: same background, red border and padding, wide logo + \"Sidebar\" header, same slider size, thickness and colours, label and value on either side of each slider in the ticker fonts, same row spacing, colour swatch size and focus highlight. The window sizes itself to its content and stays at the top centre. TV and mobile."
+      "notes": "v10.114: Long-press ticker popup: a settings gear now sits to the right of Ticker ON/OFF (opens ticker settings) and to the right of MacStats ON/OFF (opens MacStats settings: the sidebar panel when DISPLAY is SIDEBAR, otherwise the overlay panel); the old separate settings button is gone. On TV, LEFT/RIGHT moves between a toggle and its gear. Fixed: ticker settings TOP / BOTTOM / OFF now apply immediately, and Back just closes the panel and keeps every setting (also for the MacStats overlay panel). MacStats sidebar settings: colour swatches now spread across the full window width, about 10 per row. MacStats overlay settings: wide logo + \"Overlay\" header; the panel no longer closes by itself, only on Back; on TV the MOVE button now sits directly under SIDEBAR | OVERLAY | OFF. TV and mobile."
     }
   ]
 }

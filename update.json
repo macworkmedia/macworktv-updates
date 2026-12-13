@@ -1,18 +1,18 @@
 {
-  "versionCode": 24800,
-  "versionName": "10.131",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.131/MacworkTV-Live-v10.131.apk",
-  "apkSize": 90542662,
-  "notes": "v10.131: Multiview (TV): when multiview opens or a layout is built, the d-pad now starts on a tile, and the first OK press with no tile focused opens the categories + channels chooser for the first empty tile. TV and mobile.",
+  "versionCode": 24900,
+  "versionName": "10.132",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.132/MacworkTV-Live-v10.132.apk",
+  "apkSize": 90547102,
+  "notes": "v10.132: Layout picker: 16x9 '1 top + 2 bottom' now has a 15% taller top tile and '2 top + 1 bottom' a 15% taller bottom tile (icons updated). The '16x9 with MacStats' header now shows the wide MacStats logo. New MacStats-sidebar layouts: sidebar + 1 top / 2 bottom and sidebar + 2 top / 1 bottom (same 15% proportions). Streams now carry over into the tiles that are actually on screen when you change layout. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.131 - Current release",
-      "versionName": "10.131",
-      "versionCode": 24800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.131/MacworkTV-Live-v10.131.apk",
-      "apkSize": 90542662,
-      "notes": "v10.131: Multiview (TV): when multiview opens or a layout is built, the d-pad now starts on a tile, and the first OK press with no tile focused opens the categories + channels chooser for the first empty tile. TV and mobile."
+      "label": "v10.132 - Current release",
+      "versionName": "10.132",
+      "versionCode": 24900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.132/MacworkTV-Live-v10.132.apk",
+      "apkSize": 90547102,
+      "notes": "v10.132: Layout picker: 16x9 '1 top + 2 bottom' now has a 15% taller top tile and '2 top + 1 bottom' a 15% taller bottom tile (icons updated). The '16x9 with MacStats' header now shows the wide MacStats logo. New MacStats-sidebar layouts: sidebar + 1 top / 2 bottom and sidebar + 2 top / 1 bottom (same 15% proportions). Streams now carry over into the tiles that are actually on screen when you change layout. TV and mobile."
     }
   ]
 }

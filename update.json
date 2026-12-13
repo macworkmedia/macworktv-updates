@@ -1,18 +1,18 @@
 {
-  "versionCode": 22100,
-  "versionName": "10.104",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.104/MacworkTV-Live-v10.104.apk",
+  "versionCode": 22200,
+  "versionName": "10.105",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.105/MacworkTV-Live-v10.105.apk",
   "apkSize": 90456496,
-  "notes": "v10.104: mobile Back from full-screen playback is hardened: picture-in-picture entry is guarded against double entry and errors, the PiP window ratio now comes from the real video size (clamped), and if PiP can't start the player exits normally and shows a short 'PiP error' message. The sidebar width and rail hooks stay out of the way during the PiP transition. MacStats settings DISPLAY pills (SIDEBAR / OVERLAY / OFF) are now wide, equal and single-line in both the overlay and sidebar panels.",
+  "notes": "v10.105: the MOVE button is removed from the MacStats overlay settings popup in mobile mode (TV keeps it; long-press to move still works on mobile). The sidebar-mode settings popup now opens at the top centre of the screen, away from the sidebar, so you can watch the sidebar change while adjusting swatches, opacity and width.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.104 - Current release",
-      "versionName": "10.104",
-      "versionCode": 22100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.104/MacworkTV-Live-v10.104.apk",
+      "label": "v10.105 - Current release",
+      "versionName": "10.105",
+      "versionCode": 22200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.105/MacworkTV-Live-v10.105.apk",
       "apkSize": 90456496,
-      "notes": "v10.104: mobile Back from full-screen playback is hardened: picture-in-picture entry is guarded against double entry and errors, the PiP window ratio now comes from the real video size (clamped), and if PiP can't start the player exits normally and shows a short 'PiP error' message. The sidebar width and rail hooks stay out of the way during the PiP transition. MacStats settings DISPLAY pills (SIDEBAR / OVERLAY / OFF) are now wide, equal and single-line in both the overlay and sidebar panels."
+      "notes": "v10.105: the MOVE button is removed from the MacStats overlay settings popup in mobile mode (TV keeps it; long-press to move still works on mobile). The sidebar-mode settings popup now opens at the top centre of the screen, away from the sidebar, so you can watch the sidebar change while adjusting swatches, opacity and width."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 22600,
-  "versionName": "10.109",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.109/MacworkTV-Live-v10.109.apk",
-  "apkSize": 90460592,
-  "notes": "v10.109: live grid screen: tapping or pressing OK on a category in the left list now opens the normal live channel list / preview screen (category arrows, channel list, video preview and guide) for that category, instead of the old EPG screen. Long-press / hold OK on a category shows Customize again. Favorites and Recently Watched open the live list too; other special lists stay in the grid. Back returns to the grid. The MacStats overlay settings popup is narrower (about 58% of the screen width), has slightly smaller padding, and opens below the ticker bar so the ticker stays visible. TV and mobile.",
+  "versionCode": 22700,
+  "versionName": "10.110",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.110/MacworkTV-Live-v10.110.apk",
+  "apkSize": 90489414,
+  "notes": "v10.110: Customize: the BEBAS font option now uses the real Bebas Neue font file in all font sections; DEFAULT stays the app font. Live grid screen: the saved category font, size and colour are now applied to every category row and every channel tile as it is drawn, so the chosen font stays on all rows while scrolling (TV and mobile). The \"Font applied X of N\" message was removed.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.109 - Current release",
-      "versionName": "10.109",
-      "versionCode": 22600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.109/MacworkTV-Live-v10.109.apk",
-      "apkSize": 90460592,
-      "notes": "v10.109: live grid screen: tapping or pressing OK on a category in the left list now opens the normal live channel list / preview screen (category arrows, channel list, video preview and guide) for that category, instead of the old EPG screen. Long-press / hold OK on a category shows Customize again. Favorites and Recently Watched open the live list too; other special lists stay in the grid. Back returns to the grid. The MacStats overlay settings popup is narrower (about 58% of the screen width), has slightly smaller padding, and opens below the ticker bar so the ticker stays visible. TV and mobile."
+      "label": "v10.110 - Current release",
+      "versionName": "10.110",
+      "versionCode": 22700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.110/MacworkTV-Live-v10.110.apk",
+      "apkSize": 90489414,
+      "notes": "v10.110: Customize: the BEBAS font option now uses the real Bebas Neue font file in all font sections; DEFAULT stays the app font. Live grid screen: the saved category font, size and colour are now applied to every category row and every channel tile as it is drawn, so the chosen font stays on all rows while scrolling (TV and mobile). The \"Font applied X of N\" message was removed."
     }
   ]
 }

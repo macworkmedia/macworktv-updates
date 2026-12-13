@@ -1,18 +1,18 @@
 {
-  "versionCode": 20000,
-  "versionName": "10.83",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.83/MacworkTV-Live-v10.83.apk",
+  "versionCode": 20100,
+  "versionName": "10.84",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.84/MacworkTV-Live-v10.84.apk",
   "apkSize": 90374501,
-  "notes": "v10.83: Ticker now works together with the MacStats sidebar (full screen and multiview). Player control bar buttons stacked: icon above a thin-font label.",
+  "notes": "v10.84: The player control bar MacStats button now shows ON (green) or OFF (grey) above the MacStats logo, and the logo is about 20% bigger.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.83 - Current release",
-      "versionName": "10.83",
-      "versionCode": 20000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.83/MacworkTV-Live-v10.83.apk",
+      "label": "v10.84 - Current release",
+      "versionName": "10.84",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.84/MacworkTV-Live-v10.84.apk",
       "apkSize": 90374501,
-      "notes": "v10.83: Ticker now works together with the MacStats sidebar (full screen and multiview). Player control bar buttons stacked: icon above a thin-font label."
+      "notes": "v10.84: The player control bar MacStats button now shows ON (green) or OFF (grey) above the MacStats logo, and the logo is about 20% bigger."
     }
   ]
 }

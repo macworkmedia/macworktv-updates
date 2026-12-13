@@ -1,18 +1,18 @@
 {
-  "versionCode": 24100,
-  "versionName": "10.124",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.124/MacworkTV-Live-v10.124.apk",
+  "versionCode": 24200,
+  "versionName": "10.125",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.125/MacworkTV-Live-v10.125.apk",
   "apkSize": 90530374,
-  "notes": "v10.124: MacStats player names now show first initial + last name (extra letters when teammates match). NFL RedZone redesigned: full-box Fantasy Leaders cards (QB/RB and WR/TE/DST), a Live Scores card with logos, scores and game clock, and an Upcoming card with kickoff time and betting odds. TV and mobile.",
+  "notes": "v10.125: Multiview: the MacStats sidebar now follows the selected stream (it switches to that stream's live stats right away; it only keeps the last stats stream when the selected one has none). Sidebar: OK / tap / swipe left = next slide, swipe right = previous, long press = settings (auto-rotate timer resets). Multiview tiles: a press opens the tile menu (Edit channel, Remove channel, Aspect Ratio, Move, Full Screen, CHANGE LAYOUT) instead of going full screen; a long press starts MOVE. RedZone sidebar: more leaders (QB / RB / WR up to 15 each, TE and DST up to 10) split over cards and pages at 11sp minimum. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.124 - Current release",
-      "versionName": "10.124",
-      "versionCode": 24100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.124/MacworkTV-Live-v10.124.apk",
+      "label": "v10.125 - Current release",
+      "versionName": "10.125",
+      "versionCode": 24200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.125/MacworkTV-Live-v10.125.apk",
       "apkSize": 90530374,
-      "notes": "v10.124: MacStats player names now show first initial + last name everywhere (box scores, props, injuries, leaders, RedZone), suffixes like Jr./II kept; two players on the same team who would look alike get more letters (Ja. Williams / Jay. Williams). RedZone/Fantasy redesign: no more top/bottom halves, each slide uses the whole box (sidebar and overlay). FANTASY LEADERS is 2 cards (QB+RB, WR+TE+DST) with team logos, stat lines and FPTS; LIVE SCORES shows logos, scores and quarter/clock (live first, then finals); UPCOMING shows kickoff time (CT) with spread, total and moneyline. Also includes v10.123: Texans @ Commanders match fix, multiview sidebar hold, long-press CHANGE LAYOUT. TV and mobile."
+      "notes": "v10.125: Multiview: the MacStats sidebar now follows the selected stream (it switches to that stream's live stats right away; it only keeps the last stats stream when the selected one has none). Sidebar: OK / tap / swipe left = next slide, swipe right = previous, long press = settings (auto-rotate timer resets). Multiview tiles: a press opens the tile menu (Edit channel, Remove channel, Aspect Ratio, Move, Full Screen, CHANGE LAYOUT) instead of going full screen; a long press starts MOVE. RedZone sidebar: more leaders (QB / RB / WR up to 15 each, TE and DST up to 10) split over cards and pages at 11sp minimum. TV and mobile."
     }
   ]
 }

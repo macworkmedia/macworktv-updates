@@ -1,18 +1,18 @@
 {
-  "versionCode": 22200,
-  "versionName": "10.105",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.105/MacworkTV-Live-v10.105.apk",
+  "versionCode": 22300,
+  "versionName": "10.106",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.106/MacworkTV-Live-v10.106.apk",
   "apkSize": 90456496,
-  "notes": "v10.105: the MOVE button is removed from the MacStats overlay settings popup in mobile mode (TV keeps it; long-press to move still works on mobile). The sidebar-mode settings popup now opens at the top centre of the screen, away from the sidebar, so you can watch the sidebar change while adjusting swatches, opacity and width.",
+  "notes": "v10.106: Sidebar settings: the OPACITY and WIDTH sliders now sit to the right of their labels, the heading reads COLORS, and the WIDTH minimum is now 20% of the screen (max stays 28.75%). Overlay settings: the color swatches now sit below the opacity and size sliders, and the wide MacStats logo is shown at the top left.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.105 - Current release",
-      "versionName": "10.105",
-      "versionCode": 22200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.105/MacworkTV-Live-v10.105.apk",
+      "label": "v10.106 - Current release",
+      "versionName": "10.106",
+      "versionCode": 22300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.106/MacworkTV-Live-v10.106.apk",
       "apkSize": 90456496,
-      "notes": "v10.105: the MOVE button is removed from the MacStats overlay settings popup in mobile mode (TV keeps it; long-press to move still works on mobile). The sidebar-mode settings popup now opens at the top centre of the screen, away from the sidebar, so you can watch the sidebar change while adjusting swatches, opacity and width."
+      "notes": "v10.106: Sidebar settings: the OPACITY and WIDTH sliders now sit to the right of their labels, the heading reads COLORS, and the WIDTH minimum is now 20% of the screen (max stays 28.75%). Overlay settings: the color swatches now sit below the opacity and size sliders, and the wide MacStats logo is shown at the top left."
     }
   ]
 }

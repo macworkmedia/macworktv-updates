@@ -1,18 +1,18 @@
 {
-  "versionCode": 24200,
-  "versionName": "10.125",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.125/MacworkTV-Live-v10.125.apk",
+  "versionCode": 24300,
+  "versionName": "10.126",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.126/MacworkTV-Live-v10.126.apk",
   "apkSize": 90530374,
-  "notes": "v10.125: Multiview: the MacStats sidebar now follows the selected stream (it switches to that stream's live stats right away; it only keeps the last stats stream when the selected one has none). Sidebar: OK / tap / swipe left = next slide, swipe right = previous, long press = settings (auto-rotate timer resets). Multiview tiles: a press opens the tile menu (Edit channel, Remove channel, Aspect Ratio, Move, Full Screen, CHANGE LAYOUT) instead of going full screen; a long press starts MOVE. RedZone sidebar: more leaders (QB / RB / WR up to 15 each, TE and DST up to 10) split over cards and pages at 11sp minimum. TV and mobile.",
+  "notes": "v10.126: MacStats guide badges and the player-bar MacStats button hardened. The guide badge draw no longer depends on the sidebar (MvRail) class, a single bad title can no longer stop the guide badge worker from resolving the other channels, the badge and probe threads no longer run at the lowest CPU priority, and the player-bar MacStats button now also shows when the guide has the channel matched. RedZone detection unchanged. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.125 - Current release",
-      "versionName": "10.125",
-      "versionCode": 24200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.125/MacworkTV-Live-v10.125.apk",
+      "label": "v10.126 - Current release",
+      "versionName": "10.126",
+      "versionCode": 24300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.126/MacworkTV-Live-v10.126.apk",
       "apkSize": 90530374,
-      "notes": "v10.125: Multiview: the MacStats sidebar now follows the selected stream (it switches to that stream's live stats right away; it only keeps the last stats stream when the selected one has none). Sidebar: OK / tap / swipe left = next slide, swipe right = previous, long press = settings (auto-rotate timer resets). Multiview tiles: a press opens the tile menu (Edit channel, Remove channel, Aspect Ratio, Move, Full Screen, CHANGE LAYOUT) instead of going full screen; a long press starts MOVE. RedZone sidebar: more leaders (QB / RB / WR up to 15 each, TE and DST up to 10) split over cards and pages at 11sp minimum. TV and mobile."
+      "notes": "v10.126: MacStats guide badges and the player-bar MacStats button hardened. The guide badge draw no longer depends on the sidebar (MvRail) class, a single bad title can no longer stop the guide badge worker from resolving the other channels, the badge and probe threads no longer run at the lowest CPU priority, and the player-bar MacStats button now also shows when the guide has the channel matched. RedZone detection unchanged. TV and mobile."
     }
   ]
 }

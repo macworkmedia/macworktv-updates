@@ -1,18 +1,18 @@
 {
-  "versionCode": 24700,
-  "versionName": "10.130",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.130/MacworkTV-Live-v10.130.apk",
-  "apkSize": 90538566,
-  "notes": "v10.130: Multiview: after picking a layout with no streams, the first OK press or tap on an empty tile opens the categories + channels chooser again (10.129 showed the options menu instead). Tiles with a stream keep the 10.129 behaviour. TV and mobile.",
+  "versionCode": 24800,
+  "versionName": "10.131",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.131/MacworkTV-Live-v10.131.apk",
+  "apkSize": 90542662,
+  "notes": "v10.131: Multiview (TV): when multiview opens or a layout is built, the d-pad now starts on a tile, and the first OK press with no tile focused opens the categories + channels chooser for the first empty tile. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.130 - Current release",
-      "versionName": "10.130",
-      "versionCode": 24700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.130/MacworkTV-Live-v10.130.apk",
-      "apkSize": 90538566,
-      "notes": "v10.130: Multiview: after picking a layout with no streams, the first OK press or tap on an empty tile opens the categories + channels chooser again (10.129 showed the options menu instead). Tiles with a stream keep the 10.129 behaviour. TV and mobile."
+      "label": "v10.131 - Current release",
+      "versionName": "10.131",
+      "versionCode": 24800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.131/MacworkTV-Live-v10.131.apk",
+      "apkSize": 90542662,
+      "notes": "v10.131: Multiview (TV): when multiview opens or a layout is built, the d-pad now starts on a tile, and the first OK press with no tile focused opens the categories + channels chooser for the first empty tile. TV and mobile."
     }
   ]
 }

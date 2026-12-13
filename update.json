@@ -1,18 +1,18 @@
 {
-  "versionCode": 24300,
-  "versionName": "10.126",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.126/MacworkTV-Live-v10.126.apk",
-  "apkSize": 90530374,
-  "notes": "v10.126: MacStats guide badges and the player-bar MacStats button hardened. The guide badge draw no longer depends on the sidebar (MvRail) class, a single bad title can no longer stop the guide badge worker from resolving the other channels, the badge and probe threads no longer run at the lowest CPU priority, and the player-bar MacStats button now also shows when the guide has the channel matched. RedZone detection unchanged. TV and mobile.",
+  "versionCode": 24400,
+  "versionName": "10.127",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.127/MacworkTV-Live-v10.127.apk",
+  "apkSize": 90534470,
+  "notes": "v10.127: Multiview with the MacStats sidebar: BACK while the sidebar is focused moves the d-pad back to the selected game tile. BACK again opens the layouts popup with the layout currently in use highlighted/focused. Picking that same layout just closes the popup and returns to multiview exactly as it was (same streams, same selected tile, sidebar kept); picking a different layout works as before. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.126 - Current release",
-      "versionName": "10.126",
-      "versionCode": 24300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.126/MacworkTV-Live-v10.126.apk",
-      "apkSize": 90530374,
-      "notes": "v10.126: MacStats guide badges and the player-bar MacStats button hardened. The guide badge draw no longer depends on the sidebar (MvRail) class, a single bad title can no longer stop the guide badge worker from resolving the other channels, the badge and probe threads no longer run at the lowest CPU priority, and the player-bar MacStats button now also shows when the guide has the channel matched. RedZone detection unchanged. TV and mobile."
+      "label": "v10.127 - Current release",
+      "versionName": "10.127",
+      "versionCode": 24400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.127/MacworkTV-Live-v10.127.apk",
+      "apkSize": 90534470,
+      "notes": "v10.127: Multiview with the MacStats sidebar: BACK while the sidebar is focused moves the d-pad back to the selected game tile. BACK again opens the layouts popup with the layout currently in use highlighted/focused. Picking that same layout just closes the popup and returns to multiview exactly as it was (same streams, same selected tile, sidebar kept); picking a different layout works as before. TV and mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 22400,
-  "versionName": "10.107",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.107/MacworkTV-Live-v10.107.apk",
+  "versionCode": 22500,
+  "versionName": "10.108",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.108/MacworkTV-Live-v10.108.apk",
   "apkSize": 90456496,
-  "notes": "v10.107: in the MacStats overlay settings panel, the OPACITY and SIZE rows are now aligned: labels left-aligned in the same column, sliders start and end at the same position, and the percentage values right-aligned in the same column (TV and mobile).",
+  "notes": "v10.108: (1) Customize font buttons re-apply the chosen font to every on-screen text item of that section right after the tap and show a message if any item could not take it; (2) live grid screen: the category title at the top is smaller, one line, and shrinks to fit (never clipped); (3) live grid screen: tapping or pressing OK on a category in the left list opens the guide view (channel list + guide + video preview) for that category; long-press / long OK still shows it in the grid. Back returns to the grid. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.107 - Current release",
-      "versionName": "10.107",
-      "versionCode": 22400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.107/MacworkTV-Live-v10.107.apk",
+      "label": "v10.108 - Current release",
+      "versionName": "10.108",
+      "versionCode": 22500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.108/MacworkTV-Live-v10.108.apk",
       "apkSize": 90456496,
-      "notes": "v10.107: in the MacStats overlay settings panel, the OPACITY and SIZE rows are now aligned: labels left-aligned in the same column, sliders start and end at the same position, and the percentage values right-aligned in the same column (TV and mobile)."
+      "notes": "v10.108: (1) Customize font buttons re-apply the chosen font to every on-screen text item of that section right after the tap and show a message if any item could not take it; (2) live grid screen: the category title at the top is smaller, one line, and shrinks to fit (never clipped); (3) live grid screen: tapping or pressing OK on a category in the left list opens the guide view (channel list + guide + video preview) for that category; long-press / long OK still shows it in the grid. Back returns to the grid. TV and mobile."
     }
   ]
 }

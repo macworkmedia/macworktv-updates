@@ -1,18 +1,18 @@
 {
-  "versionCode": 21600,
-  "versionName": "10.99",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.99/MacworkTV-Live-v10.99.apk",
-  "apkSize": 90448304,
-  "notes": "v10.99: New wide MacStats logo without the white outline around stats and with a dark drop shadow, at the top of the sidebar (now half size) and on the top-left toggle of the multiview layouts screen. TV guide and channel list MacStats badges keep the regular stacked logo.",
+  "versionCode": 21700,
+  "versionName": "10.100",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.100/MacworkTV-Live-v10.100.apk",
+  "apkSize": 90452400,
+  "notes": "v10.100: MacStats settings panel: wide logo with the ON/OFF switch beside it (the separate ON/OFF button is gone). DISPLAY now shows SIDEBAR and OVERLAY side by side, active one highlighted green. Sidebar BENCH stats fit on one page (smaller font and tighter rows when needed). Ticker game picker title is the wide MacStats logo + Ticker.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.99 - Current release",
-      "versionName": "10.99",
-      "versionCode": 21600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.99/MacworkTV-Live-v10.99.apk",
-      "apkSize": 90448304,
-      "notes": "v10.99: New wide MacStats logo without the white outline around stats and with a dark drop shadow, at the top of the sidebar (now half size) and on the top-left toggle of the multiview layouts screen. TV guide and channel list MacStats badges keep the regular stacked logo."
+      "label": "v10.100 - Current release",
+      "versionName": "10.100",
+      "versionCode": 21700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.100/MacworkTV-Live-v10.100.apk",
+      "apkSize": 90452400,
+      "notes": "v10.100: MacStats settings panel: wide logo with the ON/OFF switch beside it (the separate ON/OFF button is gone). DISPLAY now shows SIDEBAR and OVERLAY side by side, active one highlighted green. Sidebar BENCH stats fit on one page (smaller font and tighter rows when needed). Ticker game picker title is the wide MacStats logo + Ticker."
     }
   ]
 }

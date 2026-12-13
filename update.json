@@ -1,18 +1,18 @@
 {
-  "versionCode": 20600,
-  "versionName": "10.89",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.89/MacworkTV-Live-v10.89.apk",
+  "versionCode": 20700,
+  "versionName": "10.90",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.90/MacworkTV-Live-v10.90.apk",
   "apkSize": 90382693,
-  "notes": "v10.89: Removes the floating MacStats / TICKER ON-OFF button in multiview. Toggle them from the ticker long-press popup, the player bar or MacStats settings.",
+  "notes": "v10.90: Fixes missing or wrong channel logos in the multiview channel chooser, makes that chooser full width, and removes the ON NEXT info from the full-screen player bar.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.89 - Current release",
-      "versionName": "10.89",
-      "versionCode": 20600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.89/MacworkTV-Live-v10.89.apk",
+      "label": "v10.90 - Current release",
+      "versionName": "10.90",
+      "versionCode": 20700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.90/MacworkTV-Live-v10.90.apk",
       "apkSize": 90382693,
-      "notes": "v10.89: Removes the floating MacStats / TICKER ON-OFF button in multiview. Toggle them from the ticker long-press popup, the player bar or MacStats settings."
+      "notes": "v10.90: Fixes missing or wrong channel logos in the multiview channel chooser, makes that chooser full width, and removes the ON NEXT info from the full-screen player bar."
     }
   ]
 }

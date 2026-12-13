@@ -1,18 +1,18 @@
 {
-  "versionCode": 24400,
-  "versionName": "10.127",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.127/MacworkTV-Live-v10.127.apk",
-  "apkSize": 90534470,
-  "notes": "v10.127: Multiview with the MacStats sidebar: BACK while the sidebar is focused moves the d-pad back to the selected game tile. BACK again opens the layouts popup with the layout currently in use highlighted/focused. Picking that same layout just closes the popup and returns to multiview exactly as it was (same streams, same selected tile, sidebar kept); picking a different layout works as before. TV and mobile.",
+  "versionCode": 24500,
+  "versionName": "10.128",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.128/MacworkTV-Live-v10.128.apk",
+  "apkSize": 90538566,
+  "notes": "v10.128: Multiview ticker now stays up when ON (pressing BACK in multiview no longer hides it). Live game stats slides (sidebar and overlay) now use the same card styling as the RedZone Fantasy slides: header with logo, section bars, banded rows. RedZone UPCOMING cards: games spaced out, team records (W-L) and key injury updates (OUT / DOUBTFUL / QUESTIONABLE) added. When a game is FINAL the winning team's score is shown in green on the stats slides and RedZone scores. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.127 - Current release",
-      "versionName": "10.127",
-      "versionCode": 24400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.127/MacworkTV-Live-v10.127.apk",
-      "apkSize": 90534470,
-      "notes": "v10.127: Multiview with the MacStats sidebar: BACK while the sidebar is focused moves the d-pad back to the selected game tile. BACK again opens the layouts popup with the layout currently in use highlighted/focused. Picking that same layout just closes the popup and returns to multiview exactly as it was (same streams, same selected tile, sidebar kept); picking a different layout works as before. TV and mobile."
+      "label": "v10.128 - Current release",
+      "versionName": "10.128",
+      "versionCode": 24500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.128/MacworkTV-Live-v10.128.apk",
+      "apkSize": 90538566,
+      "notes": "v10.128: Multiview ticker now stays up when ON (pressing BACK in multiview no longer hides it). Live game stats slides (sidebar and overlay) now use the same card styling as the RedZone Fantasy slides: header with logo, section bars, banded rows. RedZone UPCOMING cards: games spaced out, team records (W-L) and key injury updates (OUT / DOUBTFUL / QUESTIONABLE) added. When a game is FINAL the winning team's score is shown in green on the stats slides and RedZone scores. TV and mobile."
     }
   ]
 }

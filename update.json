@@ -1,18 +1,18 @@
 {
-  "versionCode": 22000,
-  "versionName": "10.103",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.103/MacworkTV-Live-v10.103.apk",
-  "apkSize": 90452400,
-  "notes": "v10.103: fixes MacStats not showing and its settings not opening (long press) after 10.102. Keeps the new colour swatches (red/white, red/black, green/white, green/black, green/red; black/black removed) and the sidebar WIDTH slider under OPACITY (+-15%).",
+  "versionCode": 22100,
+  "versionName": "10.104",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.104/MacworkTV-Live-v10.104.apk",
+  "apkSize": 90456496,
+  "notes": "v10.104: mobile Back from full-screen playback is hardened: picture-in-picture entry is guarded against double entry and errors, the PiP window ratio now comes from the real video size (clamped), and if PiP can't start the player exits normally and shows a short 'PiP error' message. The sidebar width and rail hooks stay out of the way during the PiP transition. MacStats settings DISPLAY pills (SIDEBAR / OVERLAY / OFF) are now wide, equal and single-line in both the overlay and sidebar panels.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.103 - Current release",
-      "versionName": "10.103",
-      "versionCode": 22000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.103/MacworkTV-Live-v10.103.apk",
-      "apkSize": 90452400,
-      "notes": "v10.103: fixes MacStats not showing and its settings not opening (long press) after 10.102. Keeps the new colour swatches (red/white, red/black, green/white, green/black, green/red; black/black removed) and the sidebar WIDTH slider under OPACITY (+-15%)."
+      "label": "v10.104 - Current release",
+      "versionName": "10.104",
+      "versionCode": 22100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.104/MacworkTV-Live-v10.104.apk",
+      "apkSize": 90456496,
+      "notes": "v10.104: mobile Back from full-screen playback is hardened: picture-in-picture entry is guarded against double entry and errors, the PiP window ratio now comes from the real video size (clamped), and if PiP can't start the player exits normally and shows a short 'PiP error' message. The sidebar width and rail hooks stay out of the way during the PiP transition. MacStats settings DISPLAY pills (SIDEBAR / OVERLAY / OFF) are now wide, equal and single-line in both the overlay and sidebar panels."
     }
   ]
 }

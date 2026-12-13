@@ -1,18 +1,18 @@
 {
-  "versionCode": 20300,
-  "versionName": "10.86",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.86/MacworkTV-Live-v10.86.apk",
+  "versionCode": 20400,
+  "versionName": "10.87",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.87/MacworkTV-Live-v10.87.apk",
   "apkSize": 90382693,
-  "notes": "v10.86: MacStats now works on network channels (Football, Basketball, NCAA, Hockey, MLB, Sports & Outdoors) when the TV guide shows a live game.",
+  "notes": "v10.87: Improves MacStats matching on network channels (ESPN, regional sports and other Sports & Outdoors channels): handles more guide formats and timing, and no longer skips live games.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.86 - Current release",
-      "versionName": "10.86",
-      "versionCode": 20300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.86/MacworkTV-Live-v10.86.apk",
+      "label": "v10.87 - Current release",
+      "versionName": "10.87",
+      "versionCode": 20400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.87/MacworkTV-Live-v10.87.apk",
       "apkSize": 90382693,
-      "notes": "v10.86: MacStats now works on network channels (Football, Basketball, NCAA, Hockey, MLB, Sports & Outdoors) when the TV guide shows a live game."
+      "notes": "v10.87: Improves MacStats matching on network channels (ESPN, regional sports and other Sports & Outdoors channels): handles more guide formats and timing, and no longer skips live games."
     }
   ]
 }

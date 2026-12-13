@@ -1,18 +1,18 @@
 {
-  "versionCode": 20500,
-  "versionName": "10.88",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.88/MacworkTV-Live-v10.88.apk",
+  "versionCode": 20600,
+  "versionName": "10.89",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.89/MacworkTV-Live-v10.89.apk",
   "apkSize": 90382693,
-  "notes": "v10.88: Fixes multiview closing to the home screen after picking a new layout from the Back menu. The 4:3 half layouts now show a full side-by-side box score (one team left, one team right) with the ticker.",
+  "notes": "v10.89: Removes the floating MacStats / TICKER ON-OFF button in multiview. Toggle them from the ticker long-press popup, the player bar or MacStats settings.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.88 - Current release",
-      "versionName": "10.88",
-      "versionCode": 20500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.88/MacworkTV-Live-v10.88.apk",
+      "label": "v10.89 - Current release",
+      "versionName": "10.89",
+      "versionCode": 20600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.89/MacworkTV-Live-v10.89.apk",
       "apkSize": 90382693,
-      "notes": "v10.88: Fixes multiview closing to the home screen after picking a new layout from the Back menu. The 4:3 half layouts now show a full side-by-side box score (one team left, one team right) with the ticker."
+      "notes": "v10.89: Removes the floating MacStats / TICKER ON-OFF button in multiview. Toggle them from the ticker long-press popup, the player bar or MacStats settings."
     }
   ]
 }

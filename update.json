@@ -1,18 +1,18 @@
 {
-  "versionCode": 22700,
-  "versionName": "10.110",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.110/MacworkTV-Live-v10.110.apk",
-  "apkSize": 90489414,
-  "notes": "v10.110: Customize: the BEBAS font option now uses the real Bebas Neue font file in all font sections; DEFAULT stays the app font. Live grid screen: the saved category font, size and colour are now applied to every category row and every channel tile as it is drawn, so the chosen font stays on all rows while scrolling (TV and mobile). The \"Font applied X of N\" message was removed.",
+  "versionCode": 22800,
+  "versionName": "10.111",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.111/MacworkTV-Live-v10.111.apk",
+  "apkSize": 90493510,
+  "notes": "v10.111: MacStats sidebar settings: the OPACITY and WIDTH sliders now look and work like the ticker settings sliders. On TV the slider you are adjusting with the d-pad is highlighted: its label turns white and the slider is bright red with a white thumb, while the other slider is dimmed grey. The overlay settings OPACITY and SIZE sliders use the same highlight. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.110 - Current release",
-      "versionName": "10.110",
-      "versionCode": 22700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.110/MacworkTV-Live-v10.110.apk",
-      "apkSize": 90489414,
-      "notes": "v10.110: Customize: the BEBAS font option now uses the real Bebas Neue font file in all font sections; DEFAULT stays the app font. Live grid screen: the saved category font, size and colour are now applied to every category row and every channel tile as it is drawn, so the chosen font stays on all rows while scrolling (TV and mobile). The \"Font applied X of N\" message was removed."
+      "label": "v10.111 - Current release",
+      "versionName": "10.111",
+      "versionCode": 22800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.111/MacworkTV-Live-v10.111.apk",
+      "apkSize": 90493510,
+      "notes": "v10.111: MacStats sidebar settings: the OPACITY and WIDTH sliders now look and work like the ticker settings sliders. On TV the slider you are adjusting with the d-pad is highlighted: its label turns white and the slider is bright red with a white thumb, while the other slider is dimmed grey. The overlay settings OPACITY and SIZE sliders use the same highlight. TV and mobile."
     }
   ]
 }

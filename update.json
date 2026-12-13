@@ -1,18 +1,18 @@
 {
-  "versionCode": 19900,
-  "versionName": "10.82",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.82/MacworkTV-Live-v10.82.apk",
+  "versionCode": 20000,
+  "versionName": "10.83",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.83/MacworkTV-Live-v10.83.apk",
   "apkSize": 90374501,
-  "notes": "v10.82: The sidebar rail settings now has a MACSTATS: ON/OFF toggle. The full-screen player control bar labels are stacked on two lines (Sports/Ticker, Multi/View, Channel/List, Aspect/Ratio).",
+  "notes": "v10.83: Ticker now works together with the MacStats sidebar (full screen and multiview). Player control bar buttons stacked: icon above a thin-font label.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.82 - Current release",
-      "versionName": "10.82",
-      "versionCode": 19900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.82/MacworkTV-Live-v10.82.apk",
+      "label": "v10.83 - Current release",
+      "versionName": "10.83",
+      "versionCode": 20000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.83/MacworkTV-Live-v10.83.apk",
       "apkSize": 90374501,
-      "notes": "v10.82: The sidebar rail settings now has a MACSTATS: ON/OFF toggle. The full-screen player control bar labels are stacked on two lines (Sports/Ticker, Multi/View, Channel/List, Aspect/Ratio)."
+      "notes": "v10.83: Ticker now works together with the MacStats sidebar (full screen and multiview). Player control bar buttons stacked: icon above a thin-font label."
     }
   ]
 }

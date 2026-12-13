@@ -1,18 +1,18 @@
 {
-  "versionCode": 24500,
-  "versionName": "10.128",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.128/MacworkTV-Live-v10.128.apk",
+  "versionCode": 24600,
+  "versionName": "10.129",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.129/MacworkTV-Live-v10.129.apk",
   "apkSize": 90538566,
-  "notes": "v10.128: Multiview ticker now stays up when ON (pressing BACK in multiview no longer hides it). Live game stats slides (sidebar and overlay) now use the same card styling as the RedZone Fantasy slides: header with logo, section bars, banded rows. RedZone UPCOMING cards: games spaced out, team records (W-L) and key injury updates (OUT / DOUBTFUL / QUESTIONABLE) added. When a game is FINAL the winning team's score is shown in green on the stats slides and RedZone scores. TV and mobile.",
+  "notes": "v10.129: Multiview tiles: a single tap/OK on any stream now always opens the options menu (Edit channel, Remove channel, Aspect Ratio, Move, CHANGE LAYOUT, Full Screen) and never goes full screen by itself; Full Screen is only in the menu. Long press / long OK starts MOVE directly (no menu); use the arrows (or tap the destination tile) to pick where it goes (green box) and press OK once to actually swap the stream there. Layout picker: the layout in use has a green box and focus; picking it returns to the same multiview unchanged (no more drop to the LIVE TV/MULTIVIEW screen). Picking a different layout carries your current streams over in order. Ticker: football (NFL/NCAAF) shows a small football next to the team with possession. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.128 - Current release",
-      "versionName": "10.128",
-      "versionCode": 24500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.128/MacworkTV-Live-v10.128.apk",
+      "label": "v10.129 - Current release",
+      "versionName": "10.129",
+      "versionCode": 24600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.129/MacworkTV-Live-v10.129.apk",
       "apkSize": 90538566,
-      "notes": "v10.128: Multiview ticker now stays up when ON (pressing BACK in multiview no longer hides it). Live game stats slides (sidebar and overlay) now use the same card styling as the RedZone Fantasy slides: header with logo, section bars, banded rows. RedZone UPCOMING cards: games spaced out, team records (W-L) and key injury updates (OUT / DOUBTFUL / QUESTIONABLE) added. When a game is FINAL the winning team's score is shown in green on the stats slides and RedZone scores. TV and mobile."
+      "notes": "v10.129: Multiview tiles: a single tap/OK on any stream now always opens the options menu (Edit channel, Remove channel, Aspect Ratio, Move, CHANGE LAYOUT, Full Screen) and never goes full screen by itself; Full Screen is only in the menu. Long press / long OK starts MOVE directly (no menu); use the arrows (or tap the destination tile) to pick where it goes (green box) and press OK once to actually swap the stream there. Layout picker: the layout in use has a green box and focus; picking it returns to the same multiview unchanged (no more drop to the LIVE TV/MULTIVIEW screen). Picking a different layout carries your current streams over in order. Ticker: football (NFL/NCAAF) shows a small football next to the team with possession. TV and mobile."
     }
   ]
 }

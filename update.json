@@ -1,18 +1,18 @@
 {
-  "versionCode": 23900,
-  "versionName": "10.122",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.122/MacworkTV-Live-v10.122.apk",
-  "apkSize": 90518086,
-  "notes": "v10.122: Fix: MacStats matching/badges work again on all game channels (10.121 RedZone guide check broke the matched check for every other channel); matching code restored to v10.120 behavior. Fix: NFL RedZone MacStats now shows right away in the overlay and the sidebar, with a loading slide if data isn't ready. Touchdown alert and multiview pill removal kept. TV and mobile.",
+  "versionCode": 24000,
+  "versionName": "10.123",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.123/MacworkTV-Live-v10.123.apk",
+  "apkSize": 90522182,
+  "notes": "v10.123: Fix: \"Texans @ Commanders\" listings now match (the word Commanders contains \"mma\", which the matcher treated as an excluded sport); existing matches unchanged. Multiview: the MacStats sidebar stays on while any stream in the multiview has stats, even when you select a stream without stats. New: long-press a multiview tile (or long-press OK on the TV remote) for CHANGE LAYOUT; your current streams carry over in order to the new layout. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.122 - Current release",
-      "versionName": "10.122",
-      "versionCode": 23900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.122/MacworkTV-Live-v10.122.apk",
-      "apkSize": 90518086,
-      "notes": "v10.122: Fix: MacStats matching/badges work again on all game channels (10.121 RedZone guide check broke the matched check for every other channel); matching code restored to v10.120 behavior. Fix: NFL RedZone MacStats now shows right away in the overlay and the sidebar, with a loading slide if data isn't ready. Touchdown alert and multiview pill removal kept. TV and mobile."
+      "label": "v10.123 - Current release",
+      "versionName": "10.123",
+      "versionCode": 24000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.123/MacworkTV-Live-v10.123.apk",
+      "apkSize": 90522182,
+      "notes": "v10.123: Fix: \"Texans @ Commanders\" listings now match (the word Commanders contains \"mma\", which the matcher treated as an excluded sport); existing matches unchanged. Multiview: the MacStats sidebar stays on while any stream in the multiview has stats, even when you select a stream without stats. New: long-press a multiview tile (or long-press OK on the TV remote) for CHANGE LAYOUT; your current streams carry over in order to the new layout. TV and mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 20100,
-  "versionName": "10.84",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.84/MacworkTV-Live-v10.84.apk",
+  "versionCode": 20200,
+  "versionName": "10.85",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.85/MacworkTV-Live-v10.85.apk",
   "apkSize": 90374501,
-  "notes": "v10.84: The player control bar MacStats button now shows ON (green) or OFF (grey) above the MacStats logo, and the logo is about 20% bigger.",
+  "notes": "v10.85: Fixes the sidebar/rail pregame LEADERS section showing only the stat labels: player names and season values now show.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.84 - Current release",
-      "versionName": "10.84",
-      "versionCode": 20100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.84/MacworkTV-Live-v10.84.apk",
+      "label": "v10.85 - Current release",
+      "versionName": "10.85",
+      "versionCode": 20200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.85/MacworkTV-Live-v10.85.apk",
       "apkSize": 90374501,
-      "notes": "v10.84: The player control bar MacStats button now shows ON (green) or OFF (grey) above the MacStats logo, and the logo is about 20% bigger."
+      "notes": "v10.85: Fixes the sidebar/rail pregame LEADERS section showing only the stat labels: player names and season values now show."
     }
   ]
 }

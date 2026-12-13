@@ -1,18 +1,18 @@
 {
-  "versionCode": 23700,
-  "versionName": "10.120",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.120/MacworkTV-Live-v10.120.apk",
-  "apkSize": 90505798,
-  "notes": "v10.120: MacStats OVERLAY settings rebuilt with the same code as the SIDEBAR settings: OPACITY, SIZE, FONT, FONT SIZE, COLORS (all 13 swatches reachable with the d-pad), SIDEBAR | OVERLAY | OFF. Normal focus navigation, MOVE button removed (long-press the box to move it). Same placement as before. Fix: team logos in the sidebar rail are now keyed by league + team, so NFL games no longer show NBA logos (76ers/Cavaliers) or another team's logo. TV and mobile.",
+  "versionCode": 23800,
+  "versionName": "10.121",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.121/MacworkTV-Live-v10.121.apk",
+  "apkSize": 90518086,
+  "notes": "v10.121: Fix: game matching no longer depends on team order or separator (away @ home, home @ away, vs, v, at, dash all match; home/away come from the scoreboard, sync text and ticker show home first). New: ticker TOUCHDOWN alert for selected NFL games (e.g. TOUCHDOWN TEXANS (Nico Collins)), shown once per TD for about 12 s. New: NFL RedZone channels get MacStats with today's fantasy leaders by position (QB/RB/WR/TE/K/DST) and a SCORES slide, header shows the MacStats logo + Fantasy. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.120 - Current release",
-      "versionName": "10.120",
-      "versionCode": 23700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.120/MacworkTV-Live-v10.120.apk",
-      "apkSize": 90505798,
-      "notes": "v10.120: MacStats OVERLAY settings rebuilt with the same code as the SIDEBAR settings: OPACITY, SIZE, FONT, FONT SIZE, COLORS (all 13 swatches reachable with the d-pad), SIDEBAR | OVERLAY | OFF. Normal focus navigation, MOVE button removed (long-press the box to move it). Same placement as before. Fix: team logos in the sidebar rail are now keyed by league + team, so NFL games no longer show NBA logos (76ers/Cavaliers) or another team's logo. TV and mobile."
+      "label": "v10.121 - Current release",
+      "versionName": "10.121",
+      "versionCode": 23800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.121/MacworkTV-Live-v10.121.apk",
+      "apkSize": 90518086,
+      "notes": "v10.121: Fix: game matching no longer depends on team order or separator (away @ home, home @ away, vs, v, at, dash all match; home/away come from the scoreboard, sync text and ticker show home first). New: ticker TOUCHDOWN alert for selected NFL games (e.g. TOUCHDOWN TEXANS (Nico Collins)), shown once per TD for about 12 s. New: NFL RedZone channels get MacStats with today's fantasy leaders by position (QB/RB/WR/TE/K/DST) and a SCORES slide, header shows the MacStats logo + Fantasy. TV and mobile."
     }
   ]
 }

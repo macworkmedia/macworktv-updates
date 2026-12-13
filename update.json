@@ -1,18 +1,18 @@
 {
-  "versionCode": 19800,
-  "versionName": "10.81",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.81/MacworkTV-Live-v10.81.apk",
-  "apkSize": 90370405,
-  "notes": "v10.81: Fixes SIDEBAR MacStats showing only FPTS for basketball (and football): full box-score columns again, FPTS last. Sidebar rail is now 25% (25% height in portrait); layouts A/C stay 30%.",
+  "versionCode": 19900,
+  "versionName": "10.82",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.82/MacworkTV-Live-v10.82.apk",
+  "apkSize": 90374501,
+  "notes": "v10.82: The sidebar rail settings now has a MACSTATS: ON/OFF toggle. The full-screen player control bar labels are stacked on two lines (Sports/Ticker, Multi/View, Channel/List, Aspect/Ratio).",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.81 - Current release",
-      "versionName": "10.81",
-      "versionCode": 19800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.81/MacworkTV-Live-v10.81.apk",
-      "apkSize": 90370405,
-      "notes": "v10.81: Fixes SIDEBAR MacStats showing only FPTS for basketball (and football): full box-score columns again, FPTS last. Sidebar rail is now 25% (25% height in portrait); layouts A/C stay 30%."
+      "label": "v10.82 - Current release",
+      "versionName": "10.82",
+      "versionCode": 19900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.82/MacworkTV-Live-v10.82.apk",
+      "apkSize": 90374501,
+      "notes": "v10.82: The sidebar rail settings now has a MACSTATS: ON/OFF toggle. The full-screen player control bar labels are stacked on two lines (Sports/Ticker, Multi/View, Channel/List, Aspect/Ratio)."
     }
   ]
 }

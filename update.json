@@ -1,18 +1,18 @@
 {
-  "versionCode": 20200,
-  "versionName": "10.85",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.85/MacworkTV-Live-v10.85.apk",
-  "apkSize": 90374501,
-  "notes": "v10.85: Fixes the sidebar/rail pregame LEADERS section showing only the stat labels: player names and season values now show.",
+  "versionCode": 20300,
+  "versionName": "10.86",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.86/MacworkTV-Live-v10.86.apk",
+  "apkSize": 90382693,
+  "notes": "v10.86: MacStats now works on network channels (Football, Basketball, NCAA, Hockey, MLB, Sports & Outdoors) when the TV guide shows a live game.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.85 - Current release",
-      "versionName": "10.85",
-      "versionCode": 20200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.85/MacworkTV-Live-v10.85.apk",
-      "apkSize": 90374501,
-      "notes": "v10.85: Fixes the sidebar/rail pregame LEADERS section showing only the stat labels: player names and season values now show."
+      "label": "v10.86 - Current release",
+      "versionName": "10.86",
+      "versionCode": 20300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.86/MacworkTV-Live-v10.86.apk",
+      "apkSize": 90382693,
+      "notes": "v10.86: MacStats now works on network channels (Football, Basketball, NCAA, Hockey, MLB, Sports & Outdoors) when the TV guide shows a live game."
     }
   ]
 }

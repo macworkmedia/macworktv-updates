@@ -1,18 +1,18 @@
 {
-  "versionCode": 20700,
-  "versionName": "10.90",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.90/MacworkTV-Live-v10.90.apk",
+  "versionCode": 20800,
+  "versionName": "10.91",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.91/MacworkTV-Live-v10.91.apk",
   "apkSize": 90382693,
-  "notes": "v10.90: Fixes missing or wrong channel logos in the multiview channel chooser, makes that chooser full width, and removes the ON NEXT info from the full-screen player bar.",
+  "notes": "v10.91: In the full-screen player bar, the program progress bar and its start/end time now sit directly under the program description.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.90 - Current release",
-      "versionName": "10.90",
-      "versionCode": 20700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.90/MacworkTV-Live-v10.90.apk",
+      "label": "v10.91 - Current release",
+      "versionName": "10.91",
+      "versionCode": 20800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.91/MacworkTV-Live-v10.91.apk",
       "apkSize": 90382693,
-      "notes": "v10.90: Fixes missing or wrong channel logos in the multiview channel chooser, makes that chooser full width, and removes the ON NEXT info from the full-screen player bar."
+      "notes": "v10.91: In the full-screen player bar, the program progress bar and its start/end time now sit directly under the program description."
     }
   ]
 }

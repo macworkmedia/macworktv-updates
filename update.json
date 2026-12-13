@@ -1,18 +1,18 @@
 {
-  "versionCode": 24000,
-  "versionName": "10.123",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.123/MacworkTV-Live-v10.123.apk",
-  "apkSize": 90522182,
-  "notes": "v10.123: Fix: \"Texans @ Commanders\" listings now match (the word Commanders contains \"mma\", which the matcher treated as an excluded sport); existing matches unchanged. Multiview: the MacStats sidebar stays on while any stream in the multiview has stats, even when you select a stream without stats. New: long-press a multiview tile (or long-press OK on the TV remote) for CHANGE LAYOUT; your current streams carry over in order to the new layout. TV and mobile.",
+  "versionCode": 24100,
+  "versionName": "10.124",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.124/MacworkTV-Live-v10.124.apk",
+  "apkSize": 90530374,
+  "notes": "v10.124: MacStats player names now show first initial + last name (extra letters when teammates match). NFL RedZone redesigned: full-box Fantasy Leaders cards (QB/RB and WR/TE/DST), a Live Scores card with logos, scores and game clock, and an Upcoming card with kickoff time and betting odds. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.123 - Current release",
-      "versionName": "10.123",
-      "versionCode": 24000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.123/MacworkTV-Live-v10.123.apk",
-      "apkSize": 90522182,
-      "notes": "v10.123: Fix: \"Texans @ Commanders\" listings now match (the word Commanders contains \"mma\", which the matcher treated as an excluded sport); existing matches unchanged. Multiview: the MacStats sidebar stays on while any stream in the multiview has stats, even when you select a stream without stats. New: long-press a multiview tile (or long-press OK on the TV remote) for CHANGE LAYOUT; your current streams carry over in order to the new layout. TV and mobile."
+      "label": "v10.124 - Current release",
+      "versionName": "10.124",
+      "versionCode": 24100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.124/MacworkTV-Live-v10.124.apk",
+      "apkSize": 90530374,
+      "notes": "v10.124: MacStats player names now show first initial + last name everywhere (box scores, props, injuries, leaders, RedZone), suffixes like Jr./II kept; two players on the same team who would look alike get more letters (Ja. Williams / Jay. Williams). RedZone/Fantasy redesign: no more top/bottom halves, each slide uses the whole box (sidebar and overlay). FANTASY LEADERS is 2 cards (QB+RB, WR+TE+DST) with team logos, stat lines and FPTS; LIVE SCORES shows logos, scores and quarter/clock (live first, then finals); UPCOMING shows kickoff time (CT) with spread, total and moneyline. Also includes v10.123: Texans @ Commanders match fix, multiview sidebar hold, long-press CHANGE LAYOUT. TV and mobile."
     }
   ]
 }

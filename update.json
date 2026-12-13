@@ -1,18 +1,18 @@
 {
-  "versionCode": 24900,
-  "versionName": "10.132",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.132/MacworkTV-Live-v10.132.apk",
-  "apkSize": 90547102,
-  "notes": "v10.132: Layout picker: 16x9 '1 top + 2 bottom' now has a 15% taller top tile and '2 top + 1 bottom' a 15% taller bottom tile (icons updated). The '16x9 with MacStats' header now shows the wide MacStats logo. New MacStats-sidebar layouts: sidebar + 1 top / 2 bottom and sidebar + 2 top / 1 bottom (same 15% proportions). Streams now carry over into the tiles that are actually on screen when you change layout. TV and mobile.",
+  "versionCode": 25000,
+  "versionName": "10.133",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.133/MacworkTV-Live-v10.133.apk",
+  "apkSize": 90551198,
+  "notes": "v10.133: MacStats settings: the DISPLAY pills (SIDEBAR | OVERLAY | OFF) are now only as wide as their text, and the overlay settings window shrinks to fit. Mobile overlay settings popup: long-press empty space to drag it (stays where dropped for the session), a touch outside closes it, and it closes itself after 4 s without a touch. Sidebar FONT SIZE can now go down to 20% (max 150%, 5% steps). TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.132 - Current release",
-      "versionName": "10.132",
-      "versionCode": 24900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.132/MacworkTV-Live-v10.132.apk",
-      "apkSize": 90547102,
-      "notes": "v10.132: Layout picker: 16x9 '1 top + 2 bottom' now has a 15% taller top tile and '2 top + 1 bottom' a 15% taller bottom tile (icons updated). The '16x9 with MacStats' header now shows the wide MacStats logo. New MacStats-sidebar layouts: sidebar + 1 top / 2 bottom and sidebar + 2 top / 1 bottom (same 15% proportions). Streams now carry over into the tiles that are actually on screen when you change layout. TV and mobile."
+      "label": "v10.133 - Current release",
+      "versionName": "10.133",
+      "versionCode": 25000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.133/MacworkTV-Live-v10.133.apk",
+      "apkSize": 90551198,
+      "notes": "v10.133: MacStats settings: the DISPLAY pills (SIDEBAR | OVERLAY | OFF) are now only as wide as their text, and the overlay settings window shrinks to fit. Mobile overlay settings popup: long-press empty space to drag it (stays where dropped for the session), a touch outside closes it, and it closes itself after 4 s without a touch. Sidebar FONT SIZE can now go down to 20% (max 150%, 5% steps). TV and mobile."
     }
   ]
 }

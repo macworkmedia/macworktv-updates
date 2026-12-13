@@ -1,18 +1,18 @@
 {
-  "versionCode": 21900,
-  "versionName": "10.102",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.102/MacworkTV-Live-v10.102.apk",
+  "versionCode": 22000,
+  "versionName": "10.103",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.103/MacworkTV-Live-v10.103.apk",
   "apkSize": 90452400,
-  "notes": "v10.102: MacStats colour swatches: the black-on-black option is removed (anyone who had it picked goes back to the default) and five new ones are added: red/white, red/black, green/white, green/black, green/red (background/text). The swatch rows wrap neatly. New WIDTH slider under OPACITY in the sidebar settings: the sidebar can be 15% narrower or wider than its default and the video screens (single stream and multiview) resize live as you move it. The setting is saved.",
+  "notes": "v10.103: fixes MacStats not showing and its settings not opening (long press) after 10.102. Keeps the new colour swatches (red/white, red/black, green/white, green/black, green/red; black/black removed) and the sidebar WIDTH slider under OPACITY (+-15%).",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.102 - Current release",
-      "versionName": "10.102",
-      "versionCode": 21900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.102/MacworkTV-Live-v10.102.apk",
+      "label": "v10.103 - Current release",
+      "versionName": "10.103",
+      "versionCode": 22000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.103/MacworkTV-Live-v10.103.apk",
       "apkSize": 90452400,
-      "notes": "v10.102: MacStats colour swatches: the black-on-black option is removed (anyone who had it picked goes back to the default) and five new ones are added: red/white, red/black, green/white, green/black, green/red (background/text). The swatch rows wrap neatly. New WIDTH slider under OPACITY in the sidebar settings: the sidebar can be 15% narrower or wider than its default and the video screens (single stream and multiview) resize live as you move it. The setting is saved."
+      "notes": "v10.103: fixes MacStats not showing and its settings not opening (long press) after 10.102. Keeps the new colour swatches (red/white, red/black, green/white, green/black, green/red; black/black removed) and the sidebar WIDTH slider under OPACITY (+-15%)."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 24600,
-  "versionName": "10.129",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.129/MacworkTV-Live-v10.129.apk",
+  "versionCode": 24700,
+  "versionName": "10.130",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.130/MacworkTV-Live-v10.130.apk",
   "apkSize": 90538566,
-  "notes": "v10.129: Multiview tiles: a single tap/OK on any stream now always opens the options menu (Edit channel, Remove channel, Aspect Ratio, Move, CHANGE LAYOUT, Full Screen) and never goes full screen by itself; Full Screen is only in the menu. Long press / long OK starts MOVE directly (no menu); use the arrows (or tap the destination tile) to pick where it goes (green box) and press OK once to actually swap the stream there. Layout picker: the layout in use has a green box and focus; picking it returns to the same multiview unchanged (no more drop to the LIVE TV/MULTIVIEW screen). Picking a different layout carries your current streams over in order. Ticker: football (NFL/NCAAF) shows a small football next to the team with possession. TV and mobile.",
+  "notes": "v10.130: Multiview: after picking a layout with no streams, the first OK press or tap on an empty tile opens the categories + channels chooser again (10.129 showed the options menu instead). Tiles with a stream keep the 10.129 behaviour. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.129 - Current release",
-      "versionName": "10.129",
-      "versionCode": 24600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.129/MacworkTV-Live-v10.129.apk",
+      "label": "v10.130 - Current release",
+      "versionName": "10.130",
+      "versionCode": 24700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.130/MacworkTV-Live-v10.130.apk",
       "apkSize": 90538566,
-      "notes": "v10.129: Multiview tiles: a single tap/OK on any stream now always opens the options menu (Edit channel, Remove channel, Aspect Ratio, Move, CHANGE LAYOUT, Full Screen) and never goes full screen by itself; Full Screen is only in the menu. Long press / long OK starts MOVE directly (no menu); use the arrows (or tap the destination tile) to pick where it goes (green box) and press OK once to actually swap the stream there. Layout picker: the layout in use has a green box and focus; picking it returns to the same multiview unchanged (no more drop to the LIVE TV/MULTIVIEW screen). Picking a different layout carries your current streams over in order. Ticker: football (NFL/NCAAF) shows a small football next to the team with possession. TV and mobile."
+      "notes": "v10.130: Multiview: after picking a layout with no streams, the first OK press or tap on an empty tile opens the categories + channels chooser again (10.129 showed the options menu instead). Tiles with a stream keep the 10.129 behaviour. TV and mobile."
     }
   ]
 }

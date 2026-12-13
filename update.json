@@ -1,18 +1,18 @@
 {
-  "versionCode": 19700,
-  "versionName": "10.80",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.80/MacworkTV-Live-v10.80.apk",
+  "versionCode": 19800,
+  "versionName": "10.81",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.81/MacworkTV-Live-v10.81.apk",
   "apkSize": 90370405,
-  "notes": "v10.80: Fixes the MacStats SIDEBAR flicker/loop on toggle. The settings panel now stays on screen (on the DISPLAY button) when you switch OVERLAY/SIDEBAR.",
+  "notes": "v10.81: Fixes SIDEBAR MacStats showing only FPTS for basketball (and football): full box-score columns again, FPTS last. Sidebar rail is now 25% (25% height in portrait); layouts A/C stay 30%.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.80 - Current release",
-      "versionName": "10.80",
-      "versionCode": 19700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.80/MacworkTV-Live-v10.80.apk",
+      "label": "v10.81 - Current release",
+      "versionName": "10.81",
+      "versionCode": 19800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.81/MacworkTV-Live-v10.81.apk",
       "apkSize": 90370405,
-      "notes": "v10.80: Fixes the MacStats SIDEBAR flicker/loop on toggle. The settings panel now stays on screen (on the DISPLAY button) when you switch OVERLAY/SIDEBAR."
+      "notes": "v10.81: Fixes SIDEBAR MacStats showing only FPTS for basketball (and football): full box-score columns again, FPTS last. Sidebar rail is now 25% (25% height in portrait); layouts A/C stay 30%."
     }
   ]
 }

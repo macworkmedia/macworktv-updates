@@ -1,18 +1,18 @@
 {
-  "versionCode": 22800,
-  "versionName": "10.111",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.111/MacworkTV-Live-v10.111.apk",
+  "versionCode": 22900,
+  "versionName": "10.112",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.112/MacworkTV-Live-v10.112.apk",
   "apkSize": 90493510,
-  "notes": "v10.111: MacStats sidebar settings: the OPACITY and WIDTH sliders now look and work like the ticker settings sliders. On TV the slider you are adjusting with the d-pad is highlighted: its label turns white and the slider is bright red with a white thumb, while the other slider is dimmed grey. The overlay settings OPACITY and SIZE sliders use the same highlight. TV and mobile.",
+  "notes": "v10.112: the ticker settings panel (OPACITY, SPEED, REAL TIME SYNC, etc.) now has a header at the very top left: the MacStats wide logo with the word \"Ticker\" next to it, in the same style as the ticker game picker title. All the settings are below the header. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.111 - Current release",
-      "versionName": "10.111",
-      "versionCode": 22800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.111/MacworkTV-Live-v10.111.apk",
+      "label": "v10.112 - Current release",
+      "versionName": "10.112",
+      "versionCode": 22900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.112/MacworkTV-Live-v10.112.apk",
       "apkSize": 90493510,
-      "notes": "v10.111: MacStats sidebar settings: the OPACITY and WIDTH sliders now look and work like the ticker settings sliders. On TV the slider you are adjusting with the d-pad is highlighted: its label turns white and the slider is bright red with a white thumb, while the other slider is dimmed grey. The overlay settings OPACITY and SIZE sliders use the same highlight. TV and mobile."
+      "notes": "v10.112: the ticker settings panel (OPACITY, SPEED, REAL TIME SYNC, etc.) now has a header at the very top left: the MacStats wide logo with the word \"Ticker\" next to it, in the same style as the ticker game picker title. All the settings are below the header. TV and mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 23300,
-  "versionName": "10.116",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.116/MacworkTV-Live-v10.116.apk",
+  "versionCode": 23400,
+  "versionName": "10.117",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.117/MacworkTV-Live-v10.117.apk",
   "apkSize": 90501702,
-  "notes": "v10.116: MacStats FONT chooser (sidebar and overlay settings) fixed: the focused pill is bright red with white text, the selected font is green #00E676 with a check mark before its name, the others are grey. Each pill is drawn in its own font, and a \"FONT: <name>\" line at the top of the FONT section shows the current font in that font. D-pad: UP from COLORS goes to the font pills and DOWN from the last font row goes back to COLORS in one press; focus links keep every pill reachable. A tap selects right away. The pills use one row if all six fit, otherwise a 3 x 2 grid. TV and mobile.",
+  "notes": "v10.117: MacStats overlay settings (TV): d-pad navigation rebuilt from the panel's real layout, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13 reachable), SIDEBAR | OVERLAY | OFF, MOVE. DOWN/UP move one row at a time in visual order and keep the nearest column; LEFT/RIGHT move within a row, and adjust the sliders. MacStats sidebar settings: the colour swatches are now the same as the overlay panel's (same list, order and look), and d-pad links between the swatch rows and the DISPLAY pills keep every swatch reachable. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.116 - Current release",
-      "versionName": "10.116",
-      "versionCode": 23300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.116/MacworkTV-Live-v10.116.apk",
+      "label": "v10.117 - Current release",
+      "versionName": "10.117",
+      "versionCode": 23400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.117/MacworkTV-Live-v10.117.apk",
       "apkSize": 90501702,
-      "notes": "v10.116: MacStats FONT chooser (sidebar and overlay settings) fixed: the focused pill is bright red with white text, the selected font is green #00E676 with a check mark before its name, the others are grey. Each pill is drawn in its own font, and a \"FONT: <name>\" line at the top of the FONT section shows the current font in that font. D-pad: UP from COLORS goes to the font pills and DOWN from the last font row goes back to COLORS in one press; focus links keep every pill reachable. A tap selects right away. The pills use one row if all six fit, otherwise a 3 x 2 grid. TV and mobile."
+      "notes": "v10.117: MacStats overlay settings (TV): d-pad navigation rebuilt from the panel's real layout, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13 reachable), SIDEBAR | OVERLAY | OFF, MOVE. DOWN/UP move one row at a time in visual order and keep the nearest column; LEFT/RIGHT move within a row, and adjust the sliders. MacStats sidebar settings: the colour swatches are now the same as the overlay panel's (same list, order and look), and d-pad links between the swatch rows and the DISPLAY pills keep every swatch reachable. TV and mobile."
     }
   ]
 }

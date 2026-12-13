@@ -1,18 +1,18 @@
 {
-  "versionCode": 22900,
-  "versionName": "10.112",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.112/MacworkTV-Live-v10.112.apk",
+  "versionCode": 23000,
+  "versionName": "10.113",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.113/MacworkTV-Live-v10.113.apk",
   "apkSize": 90493510,
-  "notes": "v10.112: the ticker settings panel (OPACITY, SPEED, REAL TIME SYNC, etc.) now has a header at the very top left: the MacStats wide logo with the word \"Ticker\" next to it, in the same style as the ticker game picker title. All the settings are below the header. TV and mobile.",
+  "notes": "v10.113: ticker settings: the POSITION row is now TOP | BOTTOM | OFF, in the same pill style as SIDEBAR | OVERLAY | OFF. OFF turns the ticker off (saved); TOP or BOTTOM turns it back on at that position. On TV, LEFT/RIGHT moves between the pills and OK selects; touch works too. MacStats sidebar settings: restyled to match the ticker settings window: same background, red border and padding, wide logo + \"Sidebar\" header, same slider size, thickness and colours, label and value on either side of each slider in the ticker fonts, same row spacing, colour swatch size and focus highlight. The window sizes itself to its content and stays at the top centre. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.112 - Current release",
-      "versionName": "10.112",
-      "versionCode": 22900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.112/MacworkTV-Live-v10.112.apk",
+      "label": "v10.113 - Current release",
+      "versionName": "10.113",
+      "versionCode": 23000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.113/MacworkTV-Live-v10.113.apk",
       "apkSize": 90493510,
-      "notes": "v10.112: the ticker settings panel (OPACITY, SPEED, REAL TIME SYNC, etc.) now has a header at the very top left: the MacStats wide logo with the word \"Ticker\" next to it, in the same style as the ticker game picker title. All the settings are below the header. TV and mobile."
+      "notes": "v10.113: ticker settings: the POSITION row is now TOP | BOTTOM | OFF, in the same pill style as SIDEBAR | OVERLAY | OFF. OFF turns the ticker off (saved); TOP or BOTTOM turns it back on at that position. On TV, LEFT/RIGHT moves between the pills and OK selects; touch works too. MacStats sidebar settings: restyled to match the ticker settings window: same background, red border and padding, wide logo + \"Sidebar\" header, same slider size, thickness and colours, label and value on either side of each slider in the ticker fonts, same row spacing, colour swatch size and focus highlight. The window sizes itself to its content and stays at the top centre. TV and mobile."
     }
   ]
 }

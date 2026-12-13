@@ -1,18 +1,18 @@
 {
-  "versionCode": 21800,
-  "versionName": "10.101",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.101/MacworkTV-Live-v10.101.apk",
+  "versionCode": 21900,
+  "versionName": "10.102",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.102/MacworkTV-Live-v10.102.apk",
   "apkSize": 90452400,
-  "notes": "v10.101: DISPLAY in both MacStats settings panels is now three equal-width single-line options, SIDEBAR | OVERLAY | OFF, with the active one green. OFF turns MacStats off and closes the panel. The ON/OFF switch next to the logo in the sidebar settings panel is removed.",
+  "notes": "v10.102: MacStats colour swatches: the black-on-black option is removed (anyone who had it picked goes back to the default) and five new ones are added: red/white, red/black, green/white, green/black, green/red (background/text). The swatch rows wrap neatly. New WIDTH slider under OPACITY in the sidebar settings: the sidebar can be 15% narrower or wider than its default and the video screens (single stream and multiview) resize live as you move it. The setting is saved.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.101 - Current release",
-      "versionName": "10.101",
-      "versionCode": 21800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.101/MacworkTV-Live-v10.101.apk",
+      "label": "v10.102 - Current release",
+      "versionName": "10.102",
+      "versionCode": 21900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.102/MacworkTV-Live-v10.102.apk",
       "apkSize": 90452400,
-      "notes": "v10.101: DISPLAY in both MacStats settings panels is now three equal-width single-line options, SIDEBAR | OVERLAY | OFF, with the active one green. OFF turns MacStats off and closes the panel. The ON/OFF switch next to the logo in the sidebar settings panel is removed."
+      "notes": "v10.102: MacStats colour swatches: the black-on-black option is removed (anyone who had it picked goes back to the default) and five new ones are added: red/white, red/black, green/white, green/black, green/red (background/text). The swatch rows wrap neatly. New WIDTH slider under OPACITY in the sidebar settings: the sidebar can be 15% narrower or wider than its default and the video screens (single stream and multiview) resize live as you move it. The setting is saved."
     }
   ]
 }

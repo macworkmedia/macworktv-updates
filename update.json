@@ -1,18 +1,18 @@
 {
-  "versionCode": 22300,
-  "versionName": "10.106",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.106/MacworkTV-Live-v10.106.apk",
+  "versionCode": 22400,
+  "versionName": "10.107",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.107/MacworkTV-Live-v10.107.apk",
   "apkSize": 90456496,
-  "notes": "v10.106: Sidebar settings: the OPACITY and WIDTH sliders now sit to the right of their labels, the heading reads COLORS, and the WIDTH minimum is now 20% of the screen (max stays 28.75%). Overlay settings: the color swatches now sit below the opacity and size sliders, and the wide MacStats logo is shown at the top left.",
+  "notes": "v10.107: in the MacStats overlay settings panel, the OPACITY and SIZE rows are now aligned: labels left-aligned in the same column, sliders start and end at the same position, and the percentage values right-aligned in the same column (TV and mobile).",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.106 - Current release",
-      "versionName": "10.106",
-      "versionCode": 22300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.106/MacworkTV-Live-v10.106.apk",
+      "label": "v10.107 - Current release",
+      "versionName": "10.107",
+      "versionCode": 22400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.107/MacworkTV-Live-v10.107.apk",
       "apkSize": 90456496,
-      "notes": "v10.106: Sidebar settings: the OPACITY and WIDTH sliders now sit to the right of their labels, the heading reads COLORS, and the WIDTH minimum is now 20% of the screen (max stays 28.75%). Overlay settings: the color swatches now sit below the opacity and size sliders, and the wide MacStats logo is shown at the top left."
+      "notes": "v10.107: in the MacStats overlay settings panel, the OPACITY and SIZE rows are now aligned: labels left-aligned in the same column, sliders start and end at the same position, and the percentage values right-aligned in the same column (TV and mobile)."
     }
   ]
 }

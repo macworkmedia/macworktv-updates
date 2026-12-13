@@ -1,18 +1,18 @@
 {
-  "versionCode": 23100,
-  "versionName": "10.114",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.114/MacworkTV-Live-v10.114.apk",
-  "apkSize": 90493510,
-  "notes": "v10.114: Long-press ticker popup: a settings gear now sits to the right of Ticker ON/OFF (opens ticker settings) and to the right of MacStats ON/OFF (opens MacStats settings: the sidebar panel when DISPLAY is SIDEBAR, otherwise the overlay panel); the old separate settings button is gone. On TV, LEFT/RIGHT moves between a toggle and its gear. Fixed: ticker settings TOP / BOTTOM / OFF now apply immediately, and Back just closes the panel and keeps every setting (also for the MacStats overlay panel). MacStats sidebar settings: colour swatches now spread across the full window width, about 10 per row. MacStats overlay settings: wide logo + \"Overlay\" header; the panel no longer closes by itself, only on Back; on TV the MOVE button now sits directly under SIDEBAR | OVERLAY | OFF. TV and mobile.",
+  "versionCode": 23200,
+  "versionName": "10.115",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.115/MacworkTV-Live-v10.115.apk",
+  "apkSize": 90497606,
+  "notes": "v10.115: MacStats sidebar and overlay settings: new FONT chooser directly above the colour swatches, with the same fonts as the guide Customize font buttons (DEFAULT, System (sans-serif), BEBAS, Michroma, Serif, Monospace), shown as pills each in its own font. DEFAULT keeps the current font. The font applies live to all MacStats sidebar and overlay text, is saved, and survives restarts. FONT, OPACITY and COLORS are shared between the overlay and sidebar, so a change in either panel applies to both. Width (sidebar) and size (overlay) stay separate. Both panels offer the same colour swatches. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.114 - Current release",
-      "versionName": "10.114",
-      "versionCode": 23100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.114/MacworkTV-Live-v10.114.apk",
-      "apkSize": 90493510,
-      "notes": "v10.114: Long-press ticker popup: a settings gear now sits to the right of Ticker ON/OFF (opens ticker settings) and to the right of MacStats ON/OFF (opens MacStats settings: the sidebar panel when DISPLAY is SIDEBAR, otherwise the overlay panel); the old separate settings button is gone. On TV, LEFT/RIGHT moves between a toggle and its gear. Fixed: ticker settings TOP / BOTTOM / OFF now apply immediately, and Back just closes the panel and keeps every setting (also for the MacStats overlay panel). MacStats sidebar settings: colour swatches now spread across the full window width, about 10 per row. MacStats overlay settings: wide logo + \"Overlay\" header; the panel no longer closes by itself, only on Back; on TV the MOVE button now sits directly under SIDEBAR | OVERLAY | OFF. TV and mobile."
+      "label": "v10.115 - Current release",
+      "versionName": "10.115",
+      "versionCode": 23200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.115/MacworkTV-Live-v10.115.apk",
+      "apkSize": 90497606,
+      "notes": "v10.115: MacStats sidebar and overlay settings: new FONT chooser directly above the colour swatches, with the same fonts as the guide Customize font buttons (DEFAULT, System (sans-serif), BEBAS, Michroma, Serif, Monospace), shown as pills each in its own font. DEFAULT keeps the current font. The font applies live to all MacStats sidebar and overlay text, is saved, and survives restarts. FONT, OPACITY and COLORS are shared between the overlay and sidebar, so a change in either panel applies to both. Width (sidebar) and size (overlay) stay separate. Both panels offer the same colour swatches. TV and mobile."
     }
   ]
 }

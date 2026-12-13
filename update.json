@@ -1,18 +1,18 @@
 {
-  "versionCode": 23200,
-  "versionName": "10.115",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.115/MacworkTV-Live-v10.115.apk",
-  "apkSize": 90497606,
-  "notes": "v10.115: MacStats sidebar and overlay settings: new FONT chooser directly above the colour swatches, with the same fonts as the guide Customize font buttons (DEFAULT, System (sans-serif), BEBAS, Michroma, Serif, Monospace), shown as pills each in its own font. DEFAULT keeps the current font. The font applies live to all MacStats sidebar and overlay text, is saved, and survives restarts. FONT, OPACITY and COLORS are shared between the overlay and sidebar, so a change in either panel applies to both. Width (sidebar) and size (overlay) stay separate. Both panels offer the same colour swatches. TV and mobile.",
+  "versionCode": 23300,
+  "versionName": "10.116",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.116/MacworkTV-Live-v10.116.apk",
+  "apkSize": 90501702,
+  "notes": "v10.116: MacStats FONT chooser (sidebar and overlay settings) fixed: the focused pill is bright red with white text, the selected font is green #00E676 with a check mark before its name, the others are grey. Each pill is drawn in its own font, and a \"FONT: <name>\" line at the top of the FONT section shows the current font in that font. D-pad: UP from COLORS goes to the font pills and DOWN from the last font row goes back to COLORS in one press; focus links keep every pill reachable. A tap selects right away. The pills use one row if all six fit, otherwise a 3 x 2 grid. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.115 - Current release",
-      "versionName": "10.115",
-      "versionCode": 23200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.115/MacworkTV-Live-v10.115.apk",
-      "apkSize": 90497606,
-      "notes": "v10.115: MacStats sidebar and overlay settings: new FONT chooser directly above the colour swatches, with the same fonts as the guide Customize font buttons (DEFAULT, System (sans-serif), BEBAS, Michroma, Serif, Monospace), shown as pills each in its own font. DEFAULT keeps the current font. The font applies live to all MacStats sidebar and overlay text, is saved, and survives restarts. FONT, OPACITY and COLORS are shared between the overlay and sidebar, so a change in either panel applies to both. Width (sidebar) and size (overlay) stay separate. Both panels offer the same colour swatches. TV and mobile."
+      "label": "v10.116 - Current release",
+      "versionName": "10.116",
+      "versionCode": 23300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.116/MacworkTV-Live-v10.116.apk",
+      "apkSize": 90501702,
+      "notes": "v10.116: MacStats FONT chooser (sidebar and overlay settings) fixed: the focused pill is bright red with white text, the selected font is green #00E676 with a check mark before its name, the others are grey. Each pill is drawn in its own font, and a \"FONT: <name>\" line at the top of the FONT section shows the current font in that font. D-pad: UP from COLORS goes to the font pills and DOWN from the last font row goes back to COLORS in one press; focus links keep every pill reachable. A tap selects right away. The pills use one row if all six fit, otherwise a 3 x 2 grid. TV and mobile."
     }
   ]
 }

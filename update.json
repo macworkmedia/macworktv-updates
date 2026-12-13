@@ -1,18 +1,18 @@
 {
-  "versionCode": 23400,
-  "versionName": "10.117",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.117/MacworkTV-Live-v10.117.apk",
-  "apkSize": 90501702,
-  "notes": "v10.117: MacStats overlay settings (TV): d-pad navigation rebuilt from the panel's real layout, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13 reachable), SIDEBAR | OVERLAY | OFF, MOVE. DOWN/UP move one row at a time in visual order and keep the nearest column; LEFT/RIGHT move within a row, and adjust the sliders. MacStats sidebar settings: the colour swatches are now the same as the overlay panel's (same list, order and look), and d-pad links between the swatch rows and the DISPLAY pills keep every swatch reachable. TV and mobile.",
+  "versionCode": 23500,
+  "versionName": "10.118",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.118/MacworkTV-Live-v10.118.apk",
+  "apkSize": 90505798,
+  "notes": "v10.118: MacStats overlay settings (TV): d-pad order fixed with a fixed row sequence, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13), SIDEBAR | OVERLAY | OFF, MOVE. UP goes in reverse. The cursor starts on OPACITY. LEFT/RIGHT still adjust the sliders and move within a row. DISPLAY pills: choosing SIDEBAR in the overlay settings panel closes it and opens the sidebar settings panel (top centre, focus on its DISPLAY row). Choosing OVERLAY in the sidebar settings panel closes it and opens the overlay settings panel. OFF just closes the panel. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.117 - Current release",
-      "versionName": "10.117",
-      "versionCode": 23400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.117/MacworkTV-Live-v10.117.apk",
-      "apkSize": 90501702,
-      "notes": "v10.117: MacStats overlay settings (TV): d-pad navigation rebuilt from the panel's real layout, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13 reachable), SIDEBAR | OVERLAY | OFF, MOVE. DOWN/UP move one row at a time in visual order and keep the nearest column; LEFT/RIGHT move within a row, and adjust the sliders. MacStats sidebar settings: the colour swatches are now the same as the overlay panel's (same list, order and look), and d-pad links between the swatch rows and the DISPLAY pills keep every swatch reachable. TV and mobile."
+      "label": "v10.118 - Current release",
+      "versionName": "10.118",
+      "versionCode": 23500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.118/MacworkTV-Live-v10.118.apk",
+      "apkSize": 90505798,
+      "notes": "v10.118: MacStats overlay settings (TV): d-pad order fixed with a fixed row sequence, top to bottom: OPACITY, SIZE, FONT rows, every colour swatch row (all 13), SIDEBAR | OVERLAY | OFF, MOVE. UP goes in reverse. The cursor starts on OPACITY. LEFT/RIGHT still adjust the sliders and move within a row. DISPLAY pills: choosing SIDEBAR in the overlay settings panel closes it and opens the sidebar settings panel (top centre, focus on its DISPLAY row). Choosing OVERLAY in the sidebar settings panel closes it and opens the overlay settings panel. OFF just closes the panel. TV and mobile."
     }
   ]
 }

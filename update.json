@@ -1,18 +1,18 @@
 {
-  "versionCode": 21400,
-  "versionName": "10.97",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.97/MacworkTV-Live-v10.97.apk",
+  "versionCode": 21500,
+  "versionName": "10.98",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.98/MacworkTV-Live-v10.98.apk",
   "apkSize": 90444208,
-  "notes": "v10.97: New wide MacStats logo at the top of the MacStats sidebar, on the TV guide / channel list MacStats badge, and on the MacStats toggle at the top left of the multiview layouts screen. All earlier fixes kept.",
+  "notes": "v10.98: TV guide and channel list MacStats badges go back to the regular stacked MacStats logo. The wide MacStats logo stays at the top of the sidebar and on the top-left toggle of the multiview layouts screen.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.97 - Current release",
-      "versionName": "10.97",
-      "versionCode": 21400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.97/MacworkTV-Live-v10.97.apk",
+      "label": "v10.98 - Current release",
+      "versionName": "10.98",
+      "versionCode": 21500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.98/MacworkTV-Live-v10.98.apk",
       "apkSize": 90444208,
-      "notes": "v10.97: New wide MacStats logo at the top of the MacStats sidebar, on the TV guide / channel list MacStats badge, and on the MacStats toggle at the top left of the multiview layouts screen. All earlier fixes kept."
+      "notes": "v10.98: TV guide and channel list MacStats badges go back to the regular stacked MacStats logo. The wide MacStats logo stays at the top of the sidebar and on the top-left toggle of the multiview layouts screen."
     }
   ]
 }

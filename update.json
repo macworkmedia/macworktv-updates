@@ -1,18 +1,18 @@
 {
-  "versionCode": 20800,
-  "versionName": "10.91",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.91/MacworkTV-Live-v10.91.apk",
+  "versionCode": 20900,
+  "versionName": "10.92",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.92/MacworkTV-Live-v10.92.apk",
   "apkSize": 90382693,
-  "notes": "v10.91: In the full-screen player bar, the program progress bar and its start/end time now sit directly under the program description.",
+  "notes": "v10.92: Restores the on-now program title and its start-end time in the full-screen player bar. Order: on-now title, description, start-end time, progress bar. ON NEXT stays hidden.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.91 - Current release",
-      "versionName": "10.91",
-      "versionCode": 20800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.91/MacworkTV-Live-v10.91.apk",
+      "label": "v10.92 - Current release",
+      "versionName": "10.92",
+      "versionCode": 20900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.92/MacworkTV-Live-v10.92.apk",
       "apkSize": 90382693,
-      "notes": "v10.91: In the full-screen player bar, the program progress bar and its start/end time now sit directly under the program description."
+      "notes": "v10.92: Restores the on-now program title and its start-end time in the full-screen player bar. Order: on-now title, description, start-end time, progress bar. ON NEXT stays hidden."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 21200,
-  "versionName": "10.95",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.95/MacworkTV-Live-v10.95.apk",
+  "versionCode": 21300,
+  "versionName": "10.96",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.96/MacworkTV-Live-v10.96.apk",
   "apkSize": 90394981,
-  "notes": "v10.95: BETTING ODDS slide now rotates in the sidebar, A/C rail and fold board (each half shows its team's side of the lines, plus per-team NFL PLAYER PROPS). Every slide has the MacStats logo on top and a header line below (STANDINGS / SEASON STATS / LIVE STATS / BETTING ODDS / PLAYER PROPS / INJURIES). Entering PiP (Back, Home, leave hint) removes the sidebar and switches DISPLAY back to OVERLAY.",
+  "notes": "v10.96: BETTING ODDS slide now also shows for finished games (closing DraftKings spread, moneyline and total, plus ATS and over/under result) in the overlay, sidebar, A/C rail and fold board. If a matched game can't build a betting slide, a small grey BET: diagnostic line shows at the bottom of the sidebar.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.95 - Current release",
-      "versionName": "10.95",
-      "versionCode": 21200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.95/MacworkTV-Live-v10.95.apk",
+      "label": "v10.96 - Current release",
+      "versionName": "10.96",
+      "versionCode": 21300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.96/MacworkTV-Live-v10.96.apk",
       "apkSize": 90394981,
-      "notes": "v10.95: BETTING ODDS slide now rotates in the sidebar, A/C rail and fold board (each half shows its team's side of the lines, plus per-team NFL PLAYER PROPS). Every slide has the MacStats logo on top and a header line below (STANDINGS / SEASON STATS / LIVE STATS / BETTING ODDS / PLAYER PROPS / INJURIES). Entering PiP (Back, Home, leave hint) removes the sidebar and switches DISPLAY back to OVERLAY."
+      "notes": "v10.96: BETTING ODDS slide now also shows for finished games (closing DraftKings spread, moneyline and total, plus ATS and over/under result) in the overlay, sidebar, A/C rail and fold board. If a matched game can't build a betting slide, a small grey BET: diagnostic line shows at the bottom of the sidebar."
     }
   ]
 }

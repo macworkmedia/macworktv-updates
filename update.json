@@ -1,18 +1,18 @@
 {
-  "versionCode": 25200,
-  "versionName": "10.135",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.135/MacworkTV-Live-v10.135.apk",
-  "apkSize": 90559390,
-  "notes": "v10.135: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Starters and bench are no longer split: each half is a TEAM card with that team's full box score, shrunk as needed so every player fits, and that team's standings below it. The separate basketball standings slide is removed. Standings rows now have clear space between the rank number and the team name.",
+  "versionCode": 25300,
+  "versionName": "10.136",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.136/MacworkTV-Live-v10.136.apk",
+  "apkSize": 90563486,
+  "notes": "v10.136: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Two full-height team slides, HOME first then AWAY, one team each: full box score (all players), standings, team season stats with league ranks (PPG, points allowed, FG%, 3P%, FT%, REB, AST, STL, BLK, TO), and betting odds (pregame spread, live spread, pregame total, live total; unavailable = dash), separated by blank lines. The separate basketball betting-odds slide is removed; player props and other slides stay. Rank spacing and shrink-to-fit kept.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.135 - Current release",
-      "versionName": "10.135",
-      "versionCode": 25200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.135/MacworkTV-Live-v10.135.apk",
-      "apkSize": 90559390,
-      "notes": "v10.135: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Starters and bench are no longer split: each half is a TEAM card with that team's full box score, shrunk as needed so every player fits, and that team's standings below it. The separate basketball standings slide is removed. Standings rows now have clear space between the rank number and the team name."
+      "label": "v10.136 - Current release",
+      "versionName": "10.136",
+      "versionCode": 25300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.136/MacworkTV-Live-v10.136.apk",
+      "apkSize": 90563486,
+      "notes": "v10.136: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Two full-height team slides, HOME first then AWAY, one team each: full box score (all players), standings, team season stats with league ranks (PPG, points allowed, FG%, 3P%, FT%, REB, AST, STL, BLK, TO), and betting odds (pregame spread, live spread, pregame total, live total; unavailable = dash), separated by blank lines. The separate basketball betting-odds slide is removed; player props and other slides stay. Rank spacing and shrink-to-fit kept."
     }
   ]
 }

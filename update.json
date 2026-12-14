@@ -1,18 +1,18 @@
 {
-  "versionCode": 26900,
-  "versionName": "10.152",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.152/MacworkTV-Live-v10.152.apk",
-  "apkSize": 90612638,
-  "notes": "v10.152: shorter first-column headers on the stats cards (for example \"PIT Leaders\"), with SEASON STATS / LIVE STATS / INJURIES on their own title line above. Pregame INJURIES and LEADERS in the sidebar and overlay: full player names, injury notes on a small second line under the player, PASS/RUSH/REC/SACKS/TKL shown in full, stat lines wrapped or shrunk so nothing runs past the right edge, and the title in the same top-right spot for both teams. The new game slides use short section labels. TV and mobile.",
+  "versionCode": 27000,
+  "versionName": "10.153",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.153/MacworkTV-Live-v10.153.apk",
+  "apkSize": 90616734,
+  "notes": "v10.153: every MacStats overlay card (older cards and the new game slides) now uses the RedZone Fantasy leaders layout: MACstats logo and big title on the left, short context on the right, a rounded section bar, and one item per row with team logo, big name, small dim detail and one big key value. Charts stay charts inside the same header card. RedZone's own cards and the sidebar are unchanged. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.152 - Current release",
-      "versionName": "10.152",
-      "versionCode": 26900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.152/MacworkTV-Live-v10.152.apk",
-      "apkSize": 90612638,
-      "notes": "v10.152: shorter first-column headers on the stats cards (for example \"PIT Leaders\"), with SEASON STATS / LIVE STATS / INJURIES on their own title line above. Pregame INJURIES and LEADERS in the sidebar and overlay: full player names, injury notes on a small second line under the player, PASS/RUSH/REC/SACKS/TKL shown in full, stat lines wrapped or shrunk so nothing runs past the right edge, and the title in the same top-right spot for both teams. The new game slides use short section labels. TV and mobile."
+      "label": "v10.153 - Current release",
+      "versionName": "10.153",
+      "versionCode": 27000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.153/MacworkTV-Live-v10.153.apk",
+      "apkSize": 90616734,
+      "notes": "v10.153: every MacStats overlay card (older cards and the new game slides) now uses the RedZone Fantasy leaders layout: MACstats logo and big title on the left, short context on the right, a rounded section bar, and one item per row with team logo, big name, small dim detail and one big key value. Charts stay charts inside the same header card. RedZone's own cards and the sidebar are unchanged. TV and mobile."
     }
   ]
 }

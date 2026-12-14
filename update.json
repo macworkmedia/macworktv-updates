@@ -1,18 +1,18 @@
 {
-  "versionCode": 26300,
-  "versionName": "10.146",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.146/MacworkTV-Live-v10.146.apk",
+  "versionCode": 26400,
+  "versionName": "10.147",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.147/MacworkTV-Live-v10.147.apk",
   "apkSize": 90579870,
-  "notes": "v10.146: MacStats overlay. Single-game NFL stat tables: columns are packed with a small fixed gap (0.5 x text) and the box is only as wide as its content; up to 12 players per card (receiving, rushing and passing no longer split into many pages; beyond 12 each team gets its own page); the name column header shows the team name. The betting odds card is placed in its final spot before it is drawn (no snap to the side). RedZone leaders cards: every position card keeps the same text size, name column and gap (8 players per card, taller box). Sidebar unchanged. TV and mobile.",
+  "notes": "v10.147: MacStats overlay polish + performance pass. NFL single-game stat tables: the name column is sized to the longest name shown (+0.3 x text), the team header and title no longer widen the box. The betting-odds card is placed directly at its right-aligned spot. Back from full screen with the MacStats sidebar: the sidebar closes first, then the guide opens with its preview player. Performance: our background fetch threads run at low priority; the update-notice check runs only on the home screen, once a minute. Player, playback and buffering untouched. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.146 - Current release",
-      "versionName": "10.146",
-      "versionCode": 26300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.146/MacworkTV-Live-v10.146.apk",
+      "label": "v10.147 - Current release",
+      "versionName": "10.147",
+      "versionCode": 26400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.147/MacworkTV-Live-v10.147.apk",
       "apkSize": 90579870,
-      "notes": "v10.146: MacStats overlay. Single-game NFL stat tables: columns are packed with a small fixed gap (0.5 x text) and the box is only as wide as its content; up to 12 players per card (receiving, rushing and passing no longer split into many pages; beyond 12 each team gets its own page); the name column header shows the team name. The betting odds card is placed in its final spot before it is drawn (no snap to the side). RedZone leaders cards: every position card keeps the same text size, name column and gap (8 players per card, taller box). Sidebar unchanged. TV and mobile."
+      "notes": "v10.147: MacStats overlay polish + performance pass. NFL single-game stat tables: the name column is sized to the longest name shown (+0.3 x text), the team header and title no longer widen the box. The betting-odds card is placed directly at its right-aligned spot. Back from full screen with the MacStats sidebar: the sidebar closes first, then the guide opens with its preview player. Performance: our background fetch threads run at low priority; the update-notice check runs only on the home screen, once a minute. Player, playback and buffering untouched. TV and mobile."
     }
   ]
 }

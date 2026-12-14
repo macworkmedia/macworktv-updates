@@ -1,18 +1,18 @@
 {
-  "versionCode": 25400,
-  "versionName": "10.137",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.137/MacworkTV-Live-v10.137.apk",
+  "versionCode": 25500,
+  "versionName": "10.138",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.138/MacworkTV-Live-v10.138.apk",
   "apkSize": 90567582,
-  "notes": "v10.137: MacStats sidebar for NFL/NCAAF games, TV + mobile. Full-height cards in order HOME team, AWAY team, DEFENSE: team cards show the score header with both logos plus quarter and clock, that team's passing, rushing, receiving (all positions), kicking, standings, and live betting odds (pregame/live spread, ML, live win %, pregame/live total; unavailable = dash), separated by blank lines. The DEFENSE card holds both teams' defenses (home, then away), with no FPTS column and zeros greyed. Live betting odds slide removed. Multiview: Back now ends in an Exit Multiview? Yes/No prompt that returns to the main screen (TV + mobile).",
+  "notes": "v10.138: NFL/NCAAF sidebar team cards (TV + mobile) now show that team's punting table directly under kicking, same style (no FPTS column, zeros greyed); punting is removed from the later split slide, which now shows only kick/punt returns. Shrink-to-fit accounts for the added rows.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.137 - Current release",
-      "versionName": "10.137",
-      "versionCode": 25400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.137/MacworkTV-Live-v10.137.apk",
+      "label": "v10.138 - Current release",
+      "versionName": "10.138",
+      "versionCode": 25500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.138/MacworkTV-Live-v10.138.apk",
       "apkSize": 90567582,
-      "notes": "v10.137: MacStats sidebar for NFL/NCAAF games, TV + mobile. Full-height cards in order HOME team, AWAY team, DEFENSE: team cards show the score header with both logos plus quarter and clock, that team's passing, rushing, receiving (all positions), kicking, standings, and live betting odds (pregame/live spread, ML, live win %, pregame/live total; unavailable = dash), separated by blank lines. The DEFENSE card holds both teams' defenses (home, then away), with no FPTS column and zeros greyed. Live betting odds slide removed. Multiview: Back now ends in an Exit Multiview? Yes/No prompt that returns to the main screen (TV + mobile)."
+      "notes": "v10.138: NFL/NCAAF sidebar team cards (TV + mobile) now show that team's punting table directly under kicking, same style (no FPTS column, zeros greyed); punting is removed from the later split slide, which now shows only kick/punt returns. Shrink-to-fit accounts for the added rows."
     }
   ]
 }

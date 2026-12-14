@@ -1,18 +1,18 @@
 {
-  "versionCode": 25800,
-  "versionName": "10.141",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.141/MacworkTV-Live-v10.141.apk",
+  "versionCode": 25900,
+  "versionName": "10.142",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.142/MacworkTV-Live-v10.142.apk",
   "apkSize": 90571678,
-  "notes": "v10.141: MacStats sidebar text is easier to read (TV + mobile, all sports). The FONT SIZE slider now scales all sidebar text (rows, names, stats, standings, odds, section titles), not just the logos. Text no longer shrinks to fit: when a table does not fit it continues on the next slide as \"PASSING (2)\" etc., with the score header and team label repeated. Readable minimum of 11sp TV / 10sp mobile at 100% (never below 9 / 8sp at any slider setting). Player names and stat values are bold bright white, zeros stay grey. Michroma is now the default sidebar font (tighter letter spacing, taller rows); you can still pick another font in settings.",
+  "notes": "v10.142: MacStats sidebar fixes. Slides cycle again with OK / left / right, swipe and auto-rotation (10.141's pagination had made the two halves disagree on the slide count, which stuck the sidebar on the last slide, DEFENSE). Football sidebar is consolidated: one HOME, one AWAY and one DEFENSE slide when they fit - fumble recoveries are now an FR column in DEFENSE (no separate FUMBLES), PUNTING sits directly under KICKING, live betting odds are a compact PRE/LIVE table on the team slide, standings show a few rows around the team, tighter spacing. Pagination (PASSING (2) etc.) only when a slide truly cannot fit. MacStats overlay: compact rows, one RECEIVING card for both teams, text reduced only as needed to fit in 2 pages. Keeps the 10.141 font scaling, bold white text and Michroma default.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.141 - Current release",
-      "versionName": "10.141",
-      "versionCode": 25800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.141/MacworkTV-Live-v10.141.apk",
+      "label": "v10.142 - Current release",
+      "versionName": "10.142",
+      "versionCode": 25900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.142/MacworkTV-Live-v10.142.apk",
       "apkSize": 90571678,
-      "notes": "v10.141: MacStats sidebar text is easier to read (TV + mobile, all sports). The FONT SIZE slider now scales all sidebar text (rows, names, stats, standings, odds, section titles), not just the logos. Text no longer shrinks to fit: when a table does not fit it continues on the next slide as \"PASSING (2)\" etc., with the score header and team label repeated. Readable minimum of 11sp TV / 10sp mobile at 100% (never below 9 / 8sp at any slider setting). Player names and stat values are bold bright white, zeros stay grey. Michroma is now the default sidebar font (tighter letter spacing, taller rows); you can still pick another font in settings."
+      "notes": "v10.142: MacStats sidebar fixes. Slides cycle again with OK / left / right, swipe and auto-rotation (10.141's pagination had made the two halves disagree on the slide count, which stuck the sidebar on the last slide, DEFENSE). Football sidebar is consolidated: one HOME, one AWAY and one DEFENSE slide when they fit - fumble recoveries are now an FR column in DEFENSE (no separate FUMBLES), PUNTING sits directly under KICKING, live betting odds are a compact PRE/LIVE table on the team slide, standings show a few rows around the team, tighter spacing. Pagination (PASSING (2) etc.) only when a slide truly cannot fit. MacStats overlay: compact rows, one RECEIVING card for both teams, text reduced only as needed to fit in 2 pages. Keeps the 10.141 font scaling, bold white text and Michroma default."
     }
   ]
 }

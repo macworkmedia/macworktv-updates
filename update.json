@@ -1,18 +1,18 @@
 {
-  "versionCode": 25900,
-  "versionName": "10.142",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.142/MacworkTV-Live-v10.142.apk",
-  "apkSize": 90571678,
-  "notes": "v10.142: MacStats sidebar fixes. Slides cycle again with OK / left / right, swipe and auto-rotation (10.141's pagination had made the two halves disagree on the slide count, which stuck the sidebar on the last slide, DEFENSE). Football sidebar is consolidated: one HOME, one AWAY and one DEFENSE slide when they fit - fumble recoveries are now an FR column in DEFENSE (no separate FUMBLES), PUNTING sits directly under KICKING, live betting odds are a compact PRE/LIVE table on the team slide, standings show a few rows around the team, tighter spacing. Pagination (PASSING (2) etc.) only when a slide truly cannot fit. MacStats overlay: compact rows, one RECEIVING card for both teams, text reduced only as needed to fit in 2 pages. Keeps the 10.141 font scaling, bold white text and Michroma default.",
+  "versionCode": 26000,
+  "versionName": "10.143",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.143/MacworkTV-Live-v10.143.apk",
+  "apkSize": 90575774,
+  "notes": "v10.143: MacStats colors are now three-color swatches (background / header text / body text), 46 of them, shared by the sidebar and the overlay (TV and mobile). Backgrounds: black, white, red or green; header and body text from white, red, green, navy, orange, teal, purple, yellow, black - only legible pairs. #1 and the default is Black / Red / White (everyone starts on it). The COLORS label shows the name of the swatch you are on. Greyed zeros and the winner's green adjust on light/green backgrounds. Background opacity still follows the OPACITY slider. Nothing else changed.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.142 - Current release",
-      "versionName": "10.142",
-      "versionCode": 25900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.142/MacworkTV-Live-v10.142.apk",
-      "apkSize": 90571678,
-      "notes": "v10.142: MacStats sidebar fixes. Slides cycle again with OK / left / right, swipe and auto-rotation (10.141's pagination had made the two halves disagree on the slide count, which stuck the sidebar on the last slide, DEFENSE). Football sidebar is consolidated: one HOME, one AWAY and one DEFENSE slide when they fit - fumble recoveries are now an FR column in DEFENSE (no separate FUMBLES), PUNTING sits directly under KICKING, live betting odds are a compact PRE/LIVE table on the team slide, standings show a few rows around the team, tighter spacing. Pagination (PASSING (2) etc.) only when a slide truly cannot fit. MacStats overlay: compact rows, one RECEIVING card for both teams, text reduced only as needed to fit in 2 pages. Keeps the 10.141 font scaling, bold white text and Michroma default."
+      "label": "v10.143 - Current release",
+      "versionName": "10.143",
+      "versionCode": 26000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.143/MacworkTV-Live-v10.143.apk",
+      "apkSize": 90575774,
+      "notes": "v10.143: MacStats colors are now three-color swatches (background / header text / body text), 46 of them, shared by the sidebar and the overlay (TV and mobile). Backgrounds: black, white, red or green; header and body text from white, red, green, navy, orange, teal, purple, yellow, black - only legible pairs. #1 and the default is Black / Red / White (everyone starts on it). The COLORS label shows the name of the swatch you are on. Greyed zeros and the winner's green adjust on light/green backgrounds. Background opacity still follows the OPACITY slider. Nothing else changed."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 26000,
-  "versionName": "10.143",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.143/MacworkTV-Live-v10.143.apk",
+  "versionCode": 26100,
+  "versionName": "10.144",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.144/MacworkTV-Live-v10.144.apk",
   "apkSize": 90575774,
-  "notes": "v10.143: MacStats colors are now three-color swatches (background / header text / body text), 46 of them, shared by the sidebar and the overlay (TV and mobile). Backgrounds: black, white, red or green; header and body text from white, red, green, navy, orange, teal, purple, yellow, black - only legible pairs. #1 and the default is Black / Red / White (everyone starts on it). The COLORS label shows the name of the swatch you are on. Greyed zeros and the winner's green adjust on light/green backgrounds. Background opacity still follows the OPACITY slider. Nothing else changed.",
+  "notes": "v10.144: MacStats colors: the white-background and green-background swatches are removed; 26 remain (24 black, 2 red), and everyone starts again on #1 Black / Red / White. RedZone overlay leaders cards are 25% wider and show up to 8 players per card. Single-game football overlay: the player stat tables use the betting odds card's text styling (same text size, row height, column spacing and header band), one line per player, and the box is 2.5x the old width (clamped to the screen). TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.143 - Current release",
-      "versionName": "10.143",
-      "versionCode": 26000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.143/MacworkTV-Live-v10.143.apk",
+      "label": "v10.144 - Current release",
+      "versionName": "10.144",
+      "versionCode": 26100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.144/MacworkTV-Live-v10.144.apk",
       "apkSize": 90575774,
-      "notes": "v10.143: MacStats colors are now three-color swatches (background / header text / body text), 46 of them, shared by the sidebar and the overlay (TV and mobile). Backgrounds: black, white, red or green; header and body text from white, red, green, navy, orange, teal, purple, yellow, black - only legible pairs. #1 and the default is Black / Red / White (everyone starts on it). The COLORS label shows the name of the swatch you are on. Greyed zeros and the winner's green adjust on light/green backgrounds. Background opacity still follows the OPACITY slider. Nothing else changed."
+      "notes": "v10.144: MacStats colors: the white-background and green-background swatches are removed; 26 remain (24 black, 2 red), and everyone starts again on #1 Black / Red / White. RedZone overlay leaders cards are 25% wider and show up to 8 players per card. Single-game football overlay: the player stat tables use the betting odds card's text styling (same text size, row height, column spacing and header band), one line per player, and the box is 2.5x the old width (clamped to the screen). TV and mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 25500,
-  "versionName": "10.138",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.138/MacworkTV-Live-v10.138.apk",
-  "apkSize": 90567582,
-  "notes": "v10.138: NFL/NCAAF sidebar team cards (TV + mobile) now show that team's punting table directly under kicking, same style (no FPTS column, zeros greyed); punting is removed from the later split slide, which now shows only kick/punt returns. Shrink-to-fit accounts for the added rows.",
+  "versionCode": 25600,
+  "versionName": "10.139",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.139/MacworkTV-Live-v10.139.apk",
+  "apkSize": 90571678,
+  "notes": "v10.139: NFL/NCAAF MacStats sidebar (TV + mobile). Bigger team logos in the score header, and the score header now sits at the top of every NFL game slide (once, at the very top, on split slides), under the MacStats logo header. DEFENSE slide: team-name labels centred over their tables. Section titles (PASSING, RUSHING, RECEIVING, KICKING, PUNTING, DEFENSE, STANDINGS, BETTING ODDS, etc.) centred and about 18% larger. Shrink-to-fit accounts for the bigger header.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.138 - Current release",
-      "versionName": "10.138",
-      "versionCode": 25500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.138/MacworkTV-Live-v10.138.apk",
-      "apkSize": 90567582,
-      "notes": "v10.138: NFL/NCAAF sidebar team cards (TV + mobile) now show that team's punting table directly under kicking, same style (no FPTS column, zeros greyed); punting is removed from the later split slide, which now shows only kick/punt returns. Shrink-to-fit accounts for the added rows."
+      "label": "v10.139 - Current release",
+      "versionName": "10.139",
+      "versionCode": 25600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.139/MacworkTV-Live-v10.139.apk",
+      "apkSize": 90571678,
+      "notes": "v10.139: NFL/NCAAF MacStats sidebar (TV + mobile). Bigger team logos in the score header, and the score header now sits at the top of every NFL game slide (once, at the very top, on split slides), under the MacStats logo header. DEFENSE slide: team-name labels centred over their tables. Section titles (PASSING, RUSHING, RECEIVING, KICKING, PUNTING, DEFENSE, STANDINGS, BETTING ODDS, etc.) centred and about 18% larger. Shrink-to-fit accounts for the bigger header."
     }
   ]
 }

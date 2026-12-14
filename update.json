@@ -1,18 +1,18 @@
 {
-  "versionCode": 25700,
-  "versionName": "10.140",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.140/MacworkTV-Live-v10.140.apk",
+  "versionCode": 25800,
+  "versionName": "10.141",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.141/MacworkTV-Live-v10.141.apk",
   "apkSize": 90571678,
-  "notes": "v10.140: NFL/NCAAF MacStats sidebar (TV + mobile). Fixed the DEFENSE card, which showed the home team's defense twice: it now uses the full sidebar height and shows home defense, then away defense. DEFENSE card: the separate INTERCEPTIONS section is gone; INT is now a column in each team's DEFENSE table (0 greyed), and players with only an interception are added to it. FUMBLES unchanged. Section titles are left-aligned again as in 10.138, keeping the larger 10.139 size. The quarter/game-clock line is removed from the sidebar score header. Bigger logos, the score header on every slide, and centred DEFENSE team-name labels stay.",
+  "notes": "v10.141: MacStats sidebar text is easier to read (TV + mobile, all sports). The FONT SIZE slider now scales all sidebar text (rows, names, stats, standings, odds, section titles), not just the logos. Text no longer shrinks to fit: when a table does not fit it continues on the next slide as \"PASSING (2)\" etc., with the score header and team label repeated. Readable minimum of 11sp TV / 10sp mobile at 100% (never below 9 / 8sp at any slider setting). Player names and stat values are bold bright white, zeros stay grey. Michroma is now the default sidebar font (tighter letter spacing, taller rows); you can still pick another font in settings.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.140 - Current release",
-      "versionName": "10.140",
-      "versionCode": 25700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.140/MacworkTV-Live-v10.140.apk",
+      "label": "v10.141 - Current release",
+      "versionName": "10.141",
+      "versionCode": 25800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.141/MacworkTV-Live-v10.141.apk",
       "apkSize": 90571678,
-      "notes": "v10.140: NFL/NCAAF MacStats sidebar (TV + mobile). Fixed the DEFENSE card, which showed the home team's defense twice: it now uses the full sidebar height and shows home defense, then away defense. DEFENSE card: the separate INTERCEPTIONS section is gone; INT is now a column in each team's DEFENSE table (0 greyed), and players with only an interception are added to it. FUMBLES unchanged. Section titles are left-aligned again as in 10.138, keeping the larger 10.139 size. The quarter/game-clock line is removed from the sidebar score header. Bigger logos, the score header on every slide, and centred DEFENSE team-name labels stay."
+      "notes": "v10.141: MacStats sidebar text is easier to read (TV + mobile, all sports). The FONT SIZE slider now scales all sidebar text (rows, names, stats, standings, odds, section titles), not just the logos. Text no longer shrinks to fit: when a table does not fit it continues on the next slide as \"PASSING (2)\" etc., with the score header and team label repeated. Readable minimum of 11sp TV / 10sp mobile at 100% (never below 9 / 8sp at any slider setting). Player names and stat values are bold bright white, zeros stay grey. Michroma is now the default sidebar font (tighter letter spacing, taller rows); you can still pick another font in settings."
     }
   ]
 }

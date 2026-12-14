@@ -1,18 +1,18 @@
 {
-  "versionCode": 27200,
-  "versionName": "10.155",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.155/MacworkTV-Live-v10.155.apk",
-  "apkSize": 90624926,
-  "notes": "v10.155: MacStats sidebar (TV and mobile). Team bars show the team name (e.g. Steelers, Jaguars) instead of the abbreviation, and each team bar is drawn in that team's colors with readable text. Fixed the team bar overlapping the table under it and the logo. The repeated slide title above the second team is removed. Sidebar pages now stick to one subject: both teams' Injuries, then both teams' Leaders, then Betting Odds for both, then Player Props for both, and so on; paging uses the real row heights so nothing is cut off at the bottom.",
+  "versionCode": 27300,
+  "versionName": "10.156",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.156/MacworkTV-Live-v10.156.apk",
+  "apkSize": 90633118,
+  "notes": "v10.156: MacStats sidebar team bars now use each team's real colors. Fixed the team colors not loading before the game starts, which made bars fall back to the swatch color (e.g. a red Steelers bar). Added built-in colors for every NFL, NBA, MLB, NHL, WNBA and college team. Teams with a near-black primary color (Steelers, Raiders, Spurs, Nets and others) get a black bar with their secondary color as the name text and accent, e.g. Pittsburgh black and gold.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.155 - Current release",
-      "versionName": "10.155",
-      "versionCode": 27200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.155/MacworkTV-Live-v10.155.apk",
-      "apkSize": 90624926,
-      "notes": "v10.155: MacStats sidebar (TV and mobile). Team bars show the team name (e.g. Steelers, Jaguars) instead of the abbreviation, and each team bar is drawn in that team's colors with readable text. Fixed the team bar overlapping the table under it and the logo. The repeated slide title above the second team is removed. Sidebar pages now stick to one subject: both teams' Injuries, then both teams' Leaders, then Betting Odds for both, then Player Props for both, and so on; paging uses the real row heights so nothing is cut off at the bottom."
+      "label": "v10.156 - Current release",
+      "versionName": "10.156",
+      "versionCode": 27300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.156/MacworkTV-Live-v10.156.apk",
+      "apkSize": 90633118,
+      "notes": "v10.156: MacStats sidebar team bars now use each team's real colors. Fixed the team colors not loading before the game starts, which made bars fall back to the swatch color (e.g. a red Steelers bar). Added built-in colors for every NFL, NBA, MLB, NHL, WNBA and college team. Teams with a near-black primary color (Steelers, Raiders, Spurs, Nets and others) get a black bar with their secondary color as the name text and accent, e.g. Pittsburgh black and gold."
     }
   ]
 }

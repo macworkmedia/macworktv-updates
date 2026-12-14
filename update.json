@@ -1,18 +1,18 @@
 {
-  "versionCode": 25100,
-  "versionName": "10.134",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.134/MacworkTV-Live-v10.134.apk",
-  "apkSize": 90555294,
-  "notes": "v10.134: MacStats overlay only (TV + mobile). RedZone Fantasy LEADERS: one card per position (QB/RB/WR/TE/DST), 10 players per card, next 10 on a 2nd card (header repeated, e.g. QUARTERBACKS (2)); cards grow taller, not wider. NFL/NCAAF live stats: narrower, taller overlay with a compact header and content-driven width; four cards: PASSING (both teams), RUSHING (both teams), RECEIVING (team A), RECEIVING (team B) - name (TEAM) on line 1, stats + FPTS on line 2, paginated by height; winner score stays green on finals. Sidebar unchanged.",
+  "versionCode": 25200,
+  "versionName": "10.135",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.135/MacworkTV-Live-v10.135.apk",
+  "apkSize": 90559390,
+  "notes": "v10.135: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Starters and bench are no longer split: each half is a TEAM card with that team's full box score, shrunk as needed so every player fits, and that team's standings below it. The separate basketball standings slide is removed. Standings rows now have clear space between the rank number and the team name.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.134 - Current release",
-      "versionName": "10.134",
-      "versionCode": 25100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.134/MacworkTV-Live-v10.134.apk",
-      "apkSize": 90555294,
-      "notes": "v10.134: MacStats overlay only (TV + mobile). RedZone Fantasy LEADERS: one card per position (QB/RB/WR/TE/DST), 10 players per card, next 10 on a 2nd card (header repeated, e.g. QUARTERBACKS (2)); cards grow taller, not wider. NFL/NCAAF live stats: narrower, taller overlay with a compact header and content-driven width; four cards: PASSING (both teams), RUSHING (both teams), RECEIVING (team A), RECEIVING (team B) - name (TEAM) on line 1, stats + FPTS on line 2, paginated by height; winner score stays green on finals. Sidebar unchanged."
+      "label": "v10.135 - Current release",
+      "versionName": "10.135",
+      "versionCode": 25200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.135/MacworkTV-Live-v10.135.apk",
+      "apkSize": 90559390,
+      "notes": "v10.135: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Starters and bench are no longer split: each half is a TEAM card with that team's full box score, shrunk as needed so every player fits, and that team's standings below it. The separate basketball standings slide is removed. Standings rows now have clear space between the rank number and the team name."
     }
   ]
 }

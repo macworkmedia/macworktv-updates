@@ -1,18 +1,18 @@
 {
-  "versionCode": 26400,
-  "versionName": "10.147",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.147/MacworkTV-Live-v10.147.apk",
+  "versionCode": 26500,
+  "versionName": "10.148",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.148/MacworkTV-Live-v10.148.apk",
   "apkSize": 90579870,
-  "notes": "v10.147: MacStats overlay polish + performance pass. NFL single-game stat tables: the name column is sized to the longest name shown (+0.3 x text), the team header and title no longer widen the box. The betting-odds card is placed directly at its right-aligned spot. Back from full screen with the MacStats sidebar: the sidebar closes first, then the guide opens with its preview player. Performance: our background fetch threads run at low priority; the update-notice check runs only on the home screen, once a minute. Player, playback and buffering untouched. TV and mobile.",
+  "notes": "v10.148: NBA sidebar and overlay. Sidebar team slides: the empty SEASON STATS section is removed; the standings show the team's own conference (all 15 teams, ranked, the team's row highlighted in the swatch colour); the box-score stat columns are condensed so last names fit. Overlay: LIVE STATS has its own title row and the box is only as wide as its content. Ticker game picker: RIGHT moves to Done, LEFT returns. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.147 - Current release",
-      "versionName": "10.147",
-      "versionCode": 26400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.147/MacworkTV-Live-v10.147.apk",
+      "label": "v10.148 - Current release",
+      "versionName": "10.148",
+      "versionCode": 26500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.148/MacworkTV-Live-v10.148.apk",
       "apkSize": 90579870,
-      "notes": "v10.147: MacStats overlay polish + performance pass. NFL single-game stat tables: the name column is sized to the longest name shown (+0.3 x text), the team header and title no longer widen the box. The betting-odds card is placed directly at its right-aligned spot. Back from full screen with the MacStats sidebar: the sidebar closes first, then the guide opens with its preview player. Performance: our background fetch threads run at low priority; the update-notice check runs only on the home screen, once a minute. Player, playback and buffering untouched. TV and mobile."
+      "notes": "v10.148: NBA sidebar and overlay. Sidebar team slides: the empty SEASON STATS section is removed; the standings show the team's own conference (all 15 teams, ranked, the team's row highlighted in the swatch colour); the box-score stat columns are condensed so last names fit. Overlay: LIVE STATS has its own title row and the box is only as wide as its content. Ticker game picker: RIGHT moves to Done, LEFT returns. TV and mobile."
     }
   ]
 }

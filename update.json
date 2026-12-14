@@ -1,18 +1,18 @@
 {
-  "versionCode": 25000,
-  "versionName": "10.133",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.133/MacworkTV-Live-v10.133.apk",
-  "apkSize": 90551198,
-  "notes": "v10.133: MacStats settings: the DISPLAY pills (SIDEBAR | OVERLAY | OFF) are now only as wide as their text, and the overlay settings window shrinks to fit. Mobile overlay settings popup: long-press empty space to drag it (stays where dropped for the session), a touch outside closes it, and it closes itself after 4 s without a touch. Sidebar FONT SIZE can now go down to 20% (max 150%, 5% steps). TV and mobile.",
+  "versionCode": 25100,
+  "versionName": "10.134",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.134/MacworkTV-Live-v10.134.apk",
+  "apkSize": 90555294,
+  "notes": "v10.134: MacStats overlay only (TV + mobile). RedZone Fantasy LEADERS: one card per position (QB/RB/WR/TE/DST), 10 players per card, next 10 on a 2nd card (header repeated, e.g. QUARTERBACKS (2)); cards grow taller, not wider. NFL/NCAAF live stats: narrower, taller overlay with a compact header and content-driven width; four cards: PASSING (both teams), RUSHING (both teams), RECEIVING (team A), RECEIVING (team B) - name (TEAM) on line 1, stats + FPTS on line 2, paginated by height; winner score stays green on finals. Sidebar unchanged.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.133 - Current release",
-      "versionName": "10.133",
-      "versionCode": 25000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.133/MacworkTV-Live-v10.133.apk",
-      "apkSize": 90551198,
-      "notes": "v10.133: MacStats settings: the DISPLAY pills (SIDEBAR | OVERLAY | OFF) are now only as wide as their text, and the overlay settings window shrinks to fit. Mobile overlay settings popup: long-press empty space to drag it (stays where dropped for the session), a touch outside closes it, and it closes itself after 4 s without a touch. Sidebar FONT SIZE can now go down to 20% (max 150%, 5% steps). TV and mobile."
+      "label": "v10.134 - Current release",
+      "versionName": "10.134",
+      "versionCode": 25100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.134/MacworkTV-Live-v10.134.apk",
+      "apkSize": 90555294,
+      "notes": "v10.134: MacStats overlay only (TV + mobile). RedZone Fantasy LEADERS: one card per position (QB/RB/WR/TE/DST), 10 players per card, next 10 on a 2nd card (header repeated, e.g. QUARTERBACKS (2)); cards grow taller, not wider. NFL/NCAAF live stats: narrower, taller overlay with a compact header and content-driven width; four cards: PASSING (both teams), RUSHING (both teams), RECEIVING (team A), RECEIVING (team B) - name (TEAM) on line 1, stats + FPTS on line 2, paginated by height; winner score stays green on finals. Sidebar unchanged."
     }
   ]
 }

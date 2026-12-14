@@ -1,18 +1,18 @@
 {
-  "versionCode": 27100,
-  "versionName": "10.154",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.154/MacworkTV-Live-v10.154.apk",
-  "apkSize": 90620830,
-  "notes": "v10.154: MacStats overlay cards. Two-team cards (Season Stats team stats, Betting Odds, efficiency and others) now give each team its own fixed column with right-aligned values; the Kalshi row drops the team-name prefixes. Season Stats values are smaller so labels are not cut. Ranks in parentheses are colored from green (1st) through white to red (last). Leaders values use one consistent size in the swatch's secondary color. Injuries: slightly smaller status, colored red (OUT, PUP, IR, Doubtful), orange (Questionable) or green PROB (Probable); a listed player who is playing shows green HEALTHY once box-score data exists. TV and mobile.",
+  "versionCode": 27200,
+  "versionName": "10.155",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.155/MacworkTV-Live-v10.155.apk",
+  "apkSize": 90624926,
+  "notes": "v10.155: MacStats sidebar (TV and mobile). Team bars show the team name (e.g. Steelers, Jaguars) instead of the abbreviation, and each team bar is drawn in that team's colors with readable text. Fixed the team bar overlapping the table under it and the logo. The repeated slide title above the second team is removed. Sidebar pages now stick to one subject: both teams' Injuries, then both teams' Leaders, then Betting Odds for both, then Player Props for both, and so on; paging uses the real row heights so nothing is cut off at the bottom.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.154 - Current release",
-      "versionName": "10.154",
-      "versionCode": 27100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.154/MacworkTV-Live-v10.154.apk",
-      "apkSize": 90620830,
-      "notes": "v10.154: MacStats overlay cards. Two-team cards (Season Stats team stats, Betting Odds, efficiency and others) now give each team its own fixed column with right-aligned values; the Kalshi row drops the team-name prefixes. Season Stats values are smaller so labels are not cut. Ranks in parentheses are colored from green (1st) through white to red (last). Leaders values use one consistent size in the swatch's secondary color. Injuries: slightly smaller status, colored red (OUT, PUP, IR, Doubtful), orange (Questionable) or green PROB (Probable); a listed player who is playing shows green HEALTHY once box-score data exists. TV and mobile."
+      "label": "v10.155 - Current release",
+      "versionName": "10.155",
+      "versionCode": 27200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.155/MacworkTV-Live-v10.155.apk",
+      "apkSize": 90624926,
+      "notes": "v10.155: MacStats sidebar (TV and mobile). Team bars show the team name (e.g. Steelers, Jaguars) instead of the abbreviation, and each team bar is drawn in that team's colors with readable text. Fixed the team bar overlapping the table under it and the logo. The repeated slide title above the second team is removed. Sidebar pages now stick to one subject: both teams' Injuries, then both teams' Leaders, then Betting Odds for both, then Player Props for both, and so on; paging uses the real row heights so nothing is cut off at the bottom."
     }
   ]
 }

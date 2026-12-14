@@ -1,18 +1,18 @@
 {
-  "versionCode": 26500,
-  "versionName": "10.148",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.148/MacworkTV-Live-v10.148.apk",
-  "apkSize": 90579870,
-  "notes": "v10.148: NBA sidebar and overlay. Sidebar team slides: the empty SEASON STATS section is removed; the standings show the team's own conference (all 15 teams, ranked, the team's row highlighted in the swatch colour); the box-score stat columns are condensed so last names fit. Overlay: LIVE STATS has its own title row and the box is only as wide as its content. Ticker game picker: RIGHT moves to Done, LEFT returns. TV and mobile.",
+  "versionCode": 26600,
+  "versionName": "10.149",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.149/MacworkTV-Live-v10.149.apk",
+  "apkSize": 90588062,
+  "notes": "v10.149: NFL touchdown alert in the ticker is now a neon glow + shimmer alert in the scoring team's colours (glowing outline, light shimmer along the strip, big TOUCHDOWN, team name and score, the team logo as a raised neon badge, then the scoring play). About 5 s (6.8 s with the play line), then the ticker scrolls as normal. Nothing else changed. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.148 - Current release",
-      "versionName": "10.148",
-      "versionCode": 26500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.148/MacworkTV-Live-v10.148.apk",
-      "apkSize": 90579870,
-      "notes": "v10.148: NBA sidebar and overlay. Sidebar team slides: the empty SEASON STATS section is removed; the standings show the team's own conference (all 15 teams, ranked, the team's row highlighted in the swatch colour); the box-score stat columns are condensed so last names fit. Overlay: LIVE STATS has its own title row and the box is only as wide as its content. Ticker game picker: RIGHT moves to Done, LEFT returns. TV and mobile."
+      "label": "v10.149 - Current release",
+      "versionName": "10.149",
+      "versionCode": 26600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.149/MacworkTV-Live-v10.149.apk",
+      "apkSize": 90588062,
+      "notes": "v10.149: NFL touchdown alert in the ticker is now a neon glow + shimmer alert in the scoring team's colours (glowing outline, light shimmer along the strip, big TOUCHDOWN, team name and score, the team logo as a raised neon badge, then the scoring play). About 5 s (6.8 s with the play line), then the ticker scrolls as normal. Nothing else changed. TV and mobile."
     }
   ]
 }

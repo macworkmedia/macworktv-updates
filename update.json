@@ -1,18 +1,18 @@
 {
-  "versionCode": 26200,
-  "versionName": "10.145",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.145/MacworkTV-Live-v10.145.apk",
-  "apkSize": 90575774,
-  "notes": "v10.145: Home-screen UPDATE AVAILABLE notice hardened (fetches fresh like the manual check, retries a failed check every 20 s, re-checks every minute while the home or live TV screen is showing, and puts the notice back if the screen removes it). RedZone overlay leaders cards always show 8 players per position (taller box) and are another 10% wider. Sidebar: FPTS numbers use the swatch header color. NFL single-game sidebar: standings removed from the team cards, live betting odds moved to the bottom of each team card, and a new STANDINGS slide after DEFENSE shows AFC (top half) and NFC (bottom half) with both game teams highlighted. TV and mobile.",
+  "versionCode": 26300,
+  "versionName": "10.146",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.146/MacworkTV-Live-v10.146.apk",
+  "apkSize": 90579870,
+  "notes": "v10.146: MacStats overlay. Single-game NFL stat tables: columns are packed with a small fixed gap (0.5 x text) and the box is only as wide as its content; up to 12 players per card (receiving, rushing and passing no longer split into many pages; beyond 12 each team gets its own page); the name column header shows the team name. The betting odds card is placed in its final spot before it is drawn (no snap to the side). RedZone leaders cards: every position card keeps the same text size, name column and gap (8 players per card, taller box). Sidebar unchanged. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.145 - Current release",
-      "versionName": "10.145",
-      "versionCode": 26200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.145/MacworkTV-Live-v10.145.apk",
-      "apkSize": 90575774,
-      "notes": "v10.145: Home-screen UPDATE AVAILABLE notice hardened (fetches fresh like the manual check, retries a failed check every 20 s, re-checks every minute while the home or live TV screen is showing, and puts the notice back if the screen removes it). RedZone overlay leaders cards always show 8 players per position (taller box) and are another 10% wider. Sidebar: FPTS numbers use the swatch header color. NFL single-game sidebar: standings removed from the team cards, live betting odds moved to the bottom of each team card, and a new STANDINGS slide after DEFENSE shows AFC (top half) and NFC (bottom half) with both game teams highlighted. TV and mobile."
+      "label": "v10.146 - Current release",
+      "versionName": "10.146",
+      "versionCode": 26300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.146/MacworkTV-Live-v10.146.apk",
+      "apkSize": 90579870,
+      "notes": "v10.146: MacStats overlay. Single-game NFL stat tables: columns are packed with a small fixed gap (0.5 x text) and the box is only as wide as its content; up to 12 players per card (receiving, rushing and passing no longer split into many pages; beyond 12 each team gets its own page); the name column header shows the team name. The betting odds card is placed in its final spot before it is drawn (no snap to the side). RedZone leaders cards: every position card keeps the same text size, name column and gap (8 players per card, taller box). Sidebar unchanged. TV and mobile."
     }
   ]
 }

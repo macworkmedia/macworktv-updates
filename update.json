@@ -1,18 +1,18 @@
 {
-  "versionCode": 26100,
-  "versionName": "10.144",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.144/MacworkTV-Live-v10.144.apk",
+  "versionCode": 26200,
+  "versionName": "10.145",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.145/MacworkTV-Live-v10.145.apk",
   "apkSize": 90575774,
-  "notes": "v10.144: MacStats colors: the white-background and green-background swatches are removed; 26 remain (24 black, 2 red), and everyone starts again on #1 Black / Red / White. RedZone overlay leaders cards are 25% wider and show up to 8 players per card. Single-game football overlay: the player stat tables use the betting odds card's text styling (same text size, row height, column spacing and header band), one line per player, and the box is 2.5x the old width (clamped to the screen). TV and mobile.",
+  "notes": "v10.145: Home-screen UPDATE AVAILABLE notice hardened (fetches fresh like the manual check, retries a failed check every 20 s, re-checks every minute while the home or live TV screen is showing, and puts the notice back if the screen removes it). RedZone overlay leaders cards always show 8 players per position (taller box) and are another 10% wider. Sidebar: FPTS numbers use the swatch header color. NFL single-game sidebar: standings removed from the team cards, live betting odds moved to the bottom of each team card, and a new STANDINGS slide after DEFENSE shows AFC (top half) and NFC (bottom half) with both game teams highlighted. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.144 - Current release",
-      "versionName": "10.144",
-      "versionCode": 26100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.144/MacworkTV-Live-v10.144.apk",
+      "label": "v10.145 - Current release",
+      "versionName": "10.145",
+      "versionCode": 26200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.145/MacworkTV-Live-v10.145.apk",
       "apkSize": 90575774,
-      "notes": "v10.144: MacStats colors: the white-background and green-background swatches are removed; 26 remain (24 black, 2 red), and everyone starts again on #1 Black / Red / White. RedZone overlay leaders cards are 25% wider and show up to 8 players per card. Single-game football overlay: the player stat tables use the betting odds card's text styling (same text size, row height, column spacing and header band), one line per player, and the box is 2.5x the old width (clamped to the screen). TV and mobile."
+      "notes": "v10.145: Home-screen UPDATE AVAILABLE notice hardened (fetches fresh like the manual check, retries a failed check every 20 s, re-checks every minute while the home or live TV screen is showing, and puts the notice back if the screen removes it). RedZone overlay leaders cards always show 8 players per position (taller box) and are another 10% wider. Sidebar: FPTS numbers use the swatch header color. NFL single-game sidebar: standings removed from the team cards, live betting odds moved to the bottom of each team card, and a new STANDINGS slide after DEFENSE shows AFC (top half) and NFC (bottom half) with both game teams highlighted. TV and mobile."
     }
   ]
 }

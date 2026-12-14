@@ -1,18 +1,18 @@
 {
-  "versionCode": 25300,
-  "versionName": "10.136",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.136/MacworkTV-Live-v10.136.apk",
-  "apkSize": 90563486,
-  "notes": "v10.136: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Two full-height team slides, HOME first then AWAY, one team each: full box score (all players), standings, team season stats with league ranks (PPG, points allowed, FG%, 3P%, FT%, REB, AST, STL, BLK, TO), and betting odds (pregame spread, live spread, pregame total, live total; unavailable = dash), separated by blank lines. The separate basketball betting-odds slide is removed; player props and other slides stay. Rank spacing and shrink-to-fit kept.",
+  "versionCode": 25400,
+  "versionName": "10.137",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.137/MacworkTV-Live-v10.137.apk",
+  "apkSize": 90567582,
+  "notes": "v10.137: MacStats sidebar for NFL/NCAAF games, TV + mobile. Full-height cards in order HOME team, AWAY team, DEFENSE: team cards show the score header with both logos plus quarter and clock, that team's passing, rushing, receiving (all positions), kicking, standings, and live betting odds (pregame/live spread, ML, live win %, pregame/live total; unavailable = dash), separated by blank lines. The DEFENSE card holds both teams' defenses (home, then away), with no FPTS column and zeros greyed. Live betting odds slide removed. Multiview: Back now ends in an Exit Multiview? Yes/No prompt that returns to the main screen (TV + mobile).",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.136 - Current release",
-      "versionName": "10.136",
-      "versionCode": 25300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.136/MacworkTV-Live-v10.136.apk",
-      "apkSize": 90563486,
-      "notes": "v10.136: MacStats sidebar for basketball (NBA/NCAAM), TV + mobile. Two full-height team slides, HOME first then AWAY, one team each: full box score (all players), standings, team season stats with league ranks (PPG, points allowed, FG%, 3P%, FT%, REB, AST, STL, BLK, TO), and betting odds (pregame spread, live spread, pregame total, live total; unavailable = dash), separated by blank lines. The separate basketball betting-odds slide is removed; player props and other slides stay. Rank spacing and shrink-to-fit kept."
+      "label": "v10.137 - Current release",
+      "versionName": "10.137",
+      "versionCode": 25400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.137/MacworkTV-Live-v10.137.apk",
+      "apkSize": 90567582,
+      "notes": "v10.137: MacStats sidebar for NFL/NCAAF games, TV + mobile. Full-height cards in order HOME team, AWAY team, DEFENSE: team cards show the score header with both logos plus quarter and clock, that team's passing, rushing, receiving (all positions), kicking, standings, and live betting odds (pregame/live spread, ML, live win %, pregame/live total; unavailable = dash), separated by blank lines. The DEFENSE card holds both teams' defenses (home, then away), with no FPTS column and zeros greyed. Live betting odds slide removed. Multiview: Back now ends in an Exit Multiview? Yes/No prompt that returns to the main screen (TV + mobile)."
     }
   ]
 }

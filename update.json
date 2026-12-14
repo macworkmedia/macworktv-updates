@@ -1,18 +1,18 @@
 {
-  "versionCode": 27300,
-  "versionName": "10.156",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.156/MacworkTV-Live-v10.156.apk",
-  "apkSize": 90633118,
-  "notes": "v10.156: MacStats sidebar team bars now use each team's real colors. Fixed the team colors not loading before the game starts, which made bars fall back to the swatch color (e.g. a red Steelers bar). Added built-in colors for every NFL, NBA, MLB, NHL, WNBA and college team. Teams with a near-black primary color (Steelers, Raiders, Spurs, Nets and others) get a black bar with their secondary color as the name text and accent, e.g. Pittsburgh black and gold.",
+  "versionCode": 27400,
+  "versionName": "10.157",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.157/MacworkTV-Live-v10.157.apk",
+  "apkSize": 90645406,
+  "notes": "v10.157: MacStats sidebar (TV and mobile). Betting Odds and Player Props are merged into one BETTING slide: opening and current spread and total, moneylines, ESPN and Kalshi win %, each team's player props by position (QB, RB, WR, TE), then Anytime TD for both teams. The pregame Season Stats slide adds Defense Ranks for each team (points, passing and rushing allowed, sacks, INT, FF) with ranks colored green (1, best) through white to red (32). Missing data shows a dash.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.156 - Current release",
-      "versionName": "10.156",
-      "versionCode": 27300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.156/MacworkTV-Live-v10.156.apk",
-      "apkSize": 90633118,
-      "notes": "v10.156: MacStats sidebar team bars now use each team's real colors. Fixed the team colors not loading before the game starts, which made bars fall back to the swatch color (e.g. a red Steelers bar). Added built-in colors for every NFL, NBA, MLB, NHL, WNBA and college team. Teams with a near-black primary color (Steelers, Raiders, Spurs, Nets and others) get a black bar with their secondary color as the name text and accent, e.g. Pittsburgh black and gold."
+      "label": "v10.157 - Current release",
+      "versionName": "10.157",
+      "versionCode": 27400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.157/MacworkTV-Live-v10.157.apk",
+      "apkSize": 90645406,
+      "notes": "v10.157: MacStats sidebar (TV and mobile). Betting Odds and Player Props are merged into one BETTING slide: opening and current spread and total, moneylines, ESPN and Kalshi win %, each team's player props by position (QB, RB, WR, TE), then Anytime TD for both teams. The pregame Season Stats slide adds Defense Ranks for each team (points, passing and rushing allowed, sacks, INT, FF) with ranks colored green (1, best) through white to red (32). Missing data shows a dash."
     }
   ]
 }

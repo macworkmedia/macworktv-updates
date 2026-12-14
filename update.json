@@ -1,18 +1,18 @@
 {
-  "versionCode": 26800,
-  "versionName": "10.151",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.151/MacworkTV-Live-v10.151.apk",
-  "apkSize": 90604446,
-  "notes": "v10.151: the new game slides added in v10.150 (win probability, drive chart, last plays, shot chart, shot map and the other new slides) now use the RedZone daily leaders style in the sidebar and the overlay. On the NFL RedZone channel, MacStats is now available at all times and shows the current NFL week, switching to the new week on Thursdays (CT). TV and mobile.",
+  "versionCode": 26900,
+  "versionName": "10.152",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.152/MacworkTV-Live-v10.152.apk",
+  "apkSize": 90612638,
+  "notes": "v10.152: shorter first-column headers on the stats cards (for example \"PIT Leaders\"), with SEASON STATS / LIVE STATS / INJURIES on their own title line above. Pregame INJURIES and LEADERS in the sidebar and overlay: full player names, injury notes on a small second line under the player, PASS/RUSH/REC/SACKS/TKL shown in full, stat lines wrapped or shrunk so nothing runs past the right edge, and the title in the same top-right spot for both teams. The new game slides use short section labels. TV and mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.151 - Current release",
-      "versionName": "10.151",
-      "versionCode": 26800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.151/MacworkTV-Live-v10.151.apk",
-      "apkSize": 90604446,
-      "notes": "v10.151: the new game slides added in v10.150 (win probability, drive chart, last plays, shot chart, shot map and the other new slides) now use the RedZone daily leaders style in the sidebar and the overlay. On the NFL RedZone channel, MacStats is now available at all times and shows the current NFL week, switching to the new week on Thursdays (CT). TV and mobile."
+      "label": "v10.152 - Current release",
+      "versionName": "10.152",
+      "versionCode": 26900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.152/MacworkTV-Live-v10.152.apk",
+      "apkSize": 90612638,
+      "notes": "v10.152: shorter first-column headers on the stats cards (for example \"PIT Leaders\"), with SEASON STATS / LIVE STATS / INJURIES on their own title line above. Pregame INJURIES and LEADERS in the sidebar and overlay: full player names, injury notes on a small second line under the player, PASS/RUSH/REC/SACKS/TKL shown in full, stat lines wrapped or shrunk so nothing runs past the right edge, and the title in the same top-right spot for both teams. The new game slides use short section labels. TV and mobile."
     }
   ]
 }

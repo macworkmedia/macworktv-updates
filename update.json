@@ -1,18 +1,18 @@
 {
-  "versionCode": 25600,
-  "versionName": "10.139",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.139/MacworkTV-Live-v10.139.apk",
+  "versionCode": 25700,
+  "versionName": "10.140",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.140/MacworkTV-Live-v10.140.apk",
   "apkSize": 90571678,
-  "notes": "v10.139: NFL/NCAAF MacStats sidebar (TV + mobile). Bigger team logos in the score header, and the score header now sits at the top of every NFL game slide (once, at the very top, on split slides), under the MacStats logo header. DEFENSE slide: team-name labels centred over their tables. Section titles (PASSING, RUSHING, RECEIVING, KICKING, PUNTING, DEFENSE, STANDINGS, BETTING ODDS, etc.) centred and about 18% larger. Shrink-to-fit accounts for the bigger header.",
+  "notes": "v10.140: NFL/NCAAF MacStats sidebar (TV + mobile). Fixed the DEFENSE card, which showed the home team's defense twice: it now uses the full sidebar height and shows home defense, then away defense. DEFENSE card: the separate INTERCEPTIONS section is gone; INT is now a column in each team's DEFENSE table (0 greyed), and players with only an interception are added to it. FUMBLES unchanged. Section titles are left-aligned again as in 10.138, keeping the larger 10.139 size. The quarter/game-clock line is removed from the sidebar score header. Bigger logos, the score header on every slide, and centred DEFENSE team-name labels stay.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.139 - Current release",
-      "versionName": "10.139",
-      "versionCode": 25600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.139/MacworkTV-Live-v10.139.apk",
+      "label": "v10.140 - Current release",
+      "versionName": "10.140",
+      "versionCode": 25700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.140/MacworkTV-Live-v10.140.apk",
       "apkSize": 90571678,
-      "notes": "v10.139: NFL/NCAAF MacStats sidebar (TV + mobile). Bigger team logos in the score header, and the score header now sits at the top of every NFL game slide (once, at the very top, on split slides), under the MacStats logo header. DEFENSE slide: team-name labels centred over their tables. Section titles (PASSING, RUSHING, RECEIVING, KICKING, PUNTING, DEFENSE, STANDINGS, BETTING ODDS, etc.) centred and about 18% larger. Shrink-to-fit accounts for the bigger header."
+      "notes": "v10.140: NFL/NCAAF MacStats sidebar (TV + mobile). Fixed the DEFENSE card, which showed the home team's defense twice: it now uses the full sidebar height and shows home defense, then away defense. DEFENSE card: the separate INTERCEPTIONS section is gone; INT is now a column in each team's DEFENSE table (0 greyed), and players with only an interception are added to it. FUMBLES unchanged. Section titles are left-aligned again as in 10.138, keeping the larger 10.139 size. The quarter/game-clock line is removed from the sidebar score header. Bigger logos, the score header on every slide, and centred DEFENSE team-name labels stay."
     }
   ]
 }

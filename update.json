@@ -1,18 +1,18 @@
 {
-  "versionCode": 27700,
-  "versionName": "10.160",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.160/MacworkTV-Live-v10.160.apk",
-  "apkSize": 90653598,
-  "notes": "v10.160: MacStats (TV and mobile). Player props use 2 lines per player (position + name, then the props) and the BETTING team bar matches the props section under it. Injury statuses are colored for all sports: OUT/PUP/IR/Inactive/Suspended red, Questionable/Doubtful orange, Active/Probable/good to go green. The overlay opacity slider now fades only the overlay background; text and logos stay 100%. Mobile: MacStats keeps the selected Sidebar/Overlay view after returning from PiP. NBA: Shot Chart slide removed; Win Probability fixed and shows the ESPN pregame projection when there are no live points.",
+  "versionCode": 27800,
+  "versionName": "10.161",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.161/MacworkTV-Live-v10.161.apk",
+  "apkSize": 90657694,
+  "notes": "v10.161: MacStats (TV and mobile). BETTING sidebar: fixed the blank gap in Anytime TD and added left padding so row text is not cut at the left edge. The MacStats opacity slider now changes the background of the overlay and sidebar panels. NBA sidebar: Game Leaders show team + PTS/REB/AST in the stat value color with aligned player names; Injuries show the team and player in aligned columns. NBA betting odds (sidebar and overlay) now show Kalshi spread and total lines with their %, falling back to ESPN odds.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.160 - Current release",
-      "versionName": "10.160",
-      "versionCode": 27700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.160/MacworkTV-Live-v10.160.apk",
-      "apkSize": 90653598,
-      "notes": "v10.160: MacStats (TV and mobile). Player props use 2 lines per player (position + name, then the props) and the BETTING team bar matches the props section under it. Injury statuses are colored for all sports: OUT/PUP/IR/Inactive/Suspended red, Questionable/Doubtful orange, Active/Probable/good to go green. The overlay opacity slider now fades only the overlay background; text and logos stay 100%. Mobile: MacStats keeps the selected Sidebar/Overlay view after returning from PiP. NBA: Shot Chart slide removed; Win Probability fixed and shows the ESPN pregame projection when there are no live points."
+      "label": "v10.161 - Current release",
+      "versionName": "10.161",
+      "versionCode": 27800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.161/MacworkTV-Live-v10.161.apk",
+      "apkSize": 90657694,
+      "notes": "v10.161: MacStats (TV and mobile). BETTING sidebar: fixed the blank gap in Anytime TD and added left padding so row text is not cut at the left edge. The MacStats opacity slider now changes the background of the overlay and sidebar panels. NBA sidebar: Game Leaders show team + PTS/REB/AST in the stat value color with aligned player names; Injuries show the team and player in aligned columns. NBA betting odds (sidebar and overlay) now show Kalshi spread and total lines with their %, falling back to ESPN odds."
     }
   ]
 }

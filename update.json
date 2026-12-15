@@ -1,18 +1,18 @@
 {
-  "versionCode": 27800,
-  "versionName": "10.161",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.161/MacworkTV-Live-v10.161.apk",
-  "apkSize": 90657694,
-  "notes": "v10.161: MacStats (TV and mobile). BETTING sidebar: fixed the blank gap in Anytime TD and added left padding so row text is not cut at the left edge. The MacStats opacity slider now changes the background of the overlay and sidebar panels. NBA sidebar: Game Leaders show team + PTS/REB/AST in the stat value color with aligned player names; Injuries show the team and player in aligned columns. NBA betting odds (sidebar and overlay) now show Kalshi spread and total lines with their %, falling back to ESPN odds.",
+  "versionCode": 27900,
+  "versionName": "10.162",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.162/MacworkTV-Live-v10.162.apk",
+  "apkSize": 90661790,
+  "notes": "v10.162: MacStats sidebar (TV and mobile). NFL and college football Game Leaders now show each leader on two lines: team + category on the first line, and the player's name in white followed by his stat line on the second, so names are no longer cut off or overlapped. NBA Game Leaders keep the 10.161 layout.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.161 - Current release",
-      "versionName": "10.161",
-      "versionCode": 27800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.161/MacworkTV-Live-v10.161.apk",
-      "apkSize": 90657694,
-      "notes": "v10.161: MacStats (TV and mobile). BETTING sidebar: fixed the blank gap in Anytime TD and added left padding so row text is not cut at the left edge. The MacStats opacity slider now changes the background of the overlay and sidebar panels. NBA sidebar: Game Leaders show team + PTS/REB/AST in the stat value color with aligned player names; Injuries show the team and player in aligned columns. NBA betting odds (sidebar and overlay) now show Kalshi spread and total lines with their %, falling back to ESPN odds."
+      "label": "v10.162 - Current release",
+      "versionName": "10.162",
+      "versionCode": 27900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.162/MacworkTV-Live-v10.162.apk",
+      "apkSize": 90661790,
+      "notes": "v10.162: MacStats sidebar (TV and mobile). NFL and college football Game Leaders now show each leader on two lines: team + category on the first line, and the player's name in white followed by his stat line on the second, so names are no longer cut off or overlapped. NBA Game Leaders keep the 10.161 layout."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 27500,
-  "versionName": "10.158",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.158/MacworkTV-Live-v10.158.apk",
-  "apkSize": 90645406,
-  "notes": "v10.158: MacStats sidebar (TV and mobile). Fixed Season Stats Defense Ranks (team Defense Ranks header, 9 rows with value and rank) and the leaders header overlap. Fixed BETTING opening spread and opening total, and player props now show the players with posted lines (1 QB, 2 RB, 3 WR, 1 TE). Team bars match the content beneath them on the combined BETTING slide. Team logos are shown left of the team name (college teams show the school name). RedZone sidebar leaders show all QBs, 25 RBs, 35 WRs and 15 TEs, and team 1's score sits next to team 1's name in the live scores rows.",
+  "versionCode": 27600,
+  "versionName": "10.159",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.159/MacworkTV-Live-v10.159.apk",
+  "apkSize": 90653598,
+  "notes": "v10.159: MacStats sidebar (TV and mobile). The BETTING slide now uses Kalshi for betting data: opening and current spread and total from Kalshi's ladders, moneylines from the Kalshi game-winner market, player props and Anytime TD from Kalshi, with Kalshi's percent shown. ESPN is used only where Kalshi has no market.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.158 - Current release",
-      "versionName": "10.158",
-      "versionCode": 27500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.158/MacworkTV-Live-v10.158.apk",
-      "apkSize": 90645406,
-      "notes": "v10.158: MacStats sidebar (TV and mobile). Fixed Season Stats Defense Ranks (team Defense Ranks header, 9 rows with value and rank) and the leaders header overlap. Fixed BETTING opening spread and opening total, and player props now show the players with posted lines (1 QB, 2 RB, 3 WR, 1 TE). Team bars match the content beneath them on the combined BETTING slide. Team logos are shown left of the team name (college teams show the school name). RedZone sidebar leaders show all QBs, 25 RBs, 35 WRs and 15 TEs, and team 1's score sits next to team 1's name in the live scores rows."
+      "label": "v10.159 - Current release",
+      "versionName": "10.159",
+      "versionCode": 27600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.159/MacworkTV-Live-v10.159.apk",
+      "apkSize": 90653598,
+      "notes": "v10.159: MacStats sidebar (TV and mobile). The BETTING slide now uses Kalshi for betting data: opening and current spread and total from Kalshi's ladders, moneylines from the Kalshi game-winner market, player props and Anytime TD from Kalshi, with Kalshi's percent shown. ESPN is used only where Kalshi has no market."
     }
   ]
 }

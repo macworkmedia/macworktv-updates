@@ -1,18 +1,18 @@
 {
-  "versionCode": 27600,
-  "versionName": "10.159",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.159/MacworkTV-Live-v10.159.apk",
+  "versionCode": 27700,
+  "versionName": "10.160",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.160/MacworkTV-Live-v10.160.apk",
   "apkSize": 90653598,
-  "notes": "v10.159: MacStats sidebar (TV and mobile). The BETTING slide now uses Kalshi for betting data: opening and current spread and total from Kalshi's ladders, moneylines from the Kalshi game-winner market, player props and Anytime TD from Kalshi, with Kalshi's percent shown. ESPN is used only where Kalshi has no market.",
+  "notes": "v10.160: MacStats (TV and mobile). Player props use 2 lines per player (position + name, then the props) and the BETTING team bar matches the props section under it. Injury statuses are colored for all sports: OUT/PUP/IR/Inactive/Suspended red, Questionable/Doubtful orange, Active/Probable/good to go green. The overlay opacity slider now fades only the overlay background; text and logos stay 100%. Mobile: MacStats keeps the selected Sidebar/Overlay view after returning from PiP. NBA: Shot Chart slide removed; Win Probability fixed and shows the ESPN pregame projection when there are no live points.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.159 - Current release",
-      "versionName": "10.159",
-      "versionCode": 27600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.159/MacworkTV-Live-v10.159.apk",
+      "label": "v10.160 - Current release",
+      "versionName": "10.160",
+      "versionCode": 27700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.160/MacworkTV-Live-v10.160.apk",
       "apkSize": 90653598,
-      "notes": "v10.159: MacStats sidebar (TV and mobile). The BETTING slide now uses Kalshi for betting data: opening and current spread and total from Kalshi's ladders, moneylines from the Kalshi game-winner market, player props and Anytime TD from Kalshi, with Kalshi's percent shown. ESPN is used only where Kalshi has no market."
+      "notes": "v10.160: MacStats (TV and mobile). Player props use 2 lines per player (position + name, then the props) and the BETTING team bar matches the props section under it. Injury statuses are colored for all sports: OUT/PUP/IR/Inactive/Suspended red, Questionable/Doubtful orange, Active/Probable/good to go green. The overlay opacity slider now fades only the overlay background; text and logos stay 100%. Mobile: MacStats keeps the selected Sidebar/Overlay view after returning from PiP. NBA: Shot Chart slide removed; Win Probability fixed and shows the ESPN pregame projection when there are no live points."
     }
   ]
 }

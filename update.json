@@ -1,18 +1,18 @@
 {
-  "versionCode": 27900,
-  "versionName": "10.162",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.162/MacworkTV-Live-v10.162.apk",
+  "versionCode": 28000,
+  "versionName": "10.163",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.163/MacworkTV-Live-v10.163.apk",
   "apkSize": 90661790,
-  "notes": "v10.162: MacStats sidebar (TV and mobile). NFL and college football Game Leaders now show each leader on two lines: team + category on the first line, and the player's name in white followed by his stat line on the second, so names are no longer cut off or overlapped. NBA Game Leaders keep the 10.161 layout.",
+  "notes": "v10.163: MacStats (sidebar and overlay, TV and mobile). NFL Defensive Stats sacks column header now says SAC. Last Plays (NFL/CFB) and Play-by-Play (NBA/CBB) use a smaller font and each play can wrap to two lines instead of being cut off. In all box scores for all sports, stat values that are exactly 0 are grayed out.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.162 - Current release",
-      "versionName": "10.162",
-      "versionCode": 27900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.162/MacworkTV-Live-v10.162.apk",
+      "label": "v10.163 - Current release",
+      "versionName": "10.163",
+      "versionCode": 28000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.163/MacworkTV-Live-v10.163.apk",
       "apkSize": 90661790,
-      "notes": "v10.162: MacStats sidebar (TV and mobile). NFL and college football Game Leaders now show each leader on two lines: team + category on the first line, and the player's name in white followed by his stat line on the second, so names are no longer cut off or overlapped. NBA Game Leaders keep the 10.161 layout."
+      "notes": "v10.163: MacStats (sidebar and overlay, TV and mobile). NFL Defensive Stats sacks column header now says SAC. Last Plays (NFL/CFB) and Play-by-Play (NBA/CBB) use a smaller font and each play can wrap to two lines instead of being cut off. In all box scores for all sports, stat values that are exactly 0 are grayed out."
     }
   ]
 }

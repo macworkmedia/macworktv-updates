@@ -1,18 +1,18 @@
 {
-  "versionCode": 30300,
-  "versionName": "10.186",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.186/MacworkTV-Live-v10.186.apk",
+  "versionCode": 30400,
+  "versionName": "10.187",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.187/MacworkTV-Live-v10.187.apk",
   "apkSize": 93781044,
-  "notes": "v10.186: Team logos and full-conference auto-fit on all pro sports standings (NFL, MLB, NHL, NBA) in TV & mobile modes; fixed NFL Betting Player Props & Anytime TD loading from ESPN.",
+  "notes": "v10.187: Anytime TD on the NFL Betting slide now shows each player's American odds (from the Kalshi 1+ touchdowns market, since ESPN's props feed lists the players without odds) and sorts players from most likely to least likely, with players that have no odds at the bottom; works in TV and mobile modes.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.186 - Current release",
-      "versionName": "10.186",
-      "versionCode": 30300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.186/MacworkTV-Live-v10.186.apk",
+      "label": "v10.187 - Current release",
+      "versionName": "10.187",
+      "versionCode": 30400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.187/MacworkTV-Live-v10.187.apk",
       "apkSize": 93781044,
-      "notes": "v10.186: Team logos and full-conference auto-fit on all pro sports standings (NFL, MLB, NHL, NBA) in TV & mobile modes; fixed NFL Betting Player Props & Anytime TD loading from ESPN."
+      "notes": "v10.187: Anytime TD on the NFL Betting slide now shows each player's American odds (from the Kalshi 1+ touchdowns market, since ESPN's props feed lists the players without odds) and sorts players from most likely to least likely, with players that have no odds at the bottom; works in TV and mobile modes."
     }
   ]
 }

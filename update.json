@@ -1,18 +1,18 @@
 {
-  "versionCode": 29800,
-  "versionName": "10.181",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.181/MacworkTV-Live-v10.181.apk",
+  "versionCode": 29900,
+  "versionName": "10.182",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.182/MacworkTV-Live-v10.182.apk",
   "apkSize": 91068203,
-  "notes": "v10.181 (TV): pro team logos (NFL, NBA, MLB, NHL) bundled for instant MacStats logos, saved logo cache for other leagues, bundled team info, and background prefetch of scoreboards and standings at startup.",
+  "notes": "v10.182 (TV): fixed bundled team logos so every NFL, NBA, MLB and NHL team logo shows on standings, injuries, last 10 games and team bars, not only the two teams playing.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.181 - Current release",
-      "versionName": "10.181",
-      "versionCode": 29800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.181/MacworkTV-Live-v10.181.apk",
+      "label": "v10.182 - Current release",
+      "versionName": "10.182",
+      "versionCode": 29900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.182/MacworkTV-Live-v10.182.apk",
       "apkSize": 91068203,
-      "notes": "v10.181 (TV): pro team logos (NFL, NBA, MLB, NHL) bundled for instant MacStats logos, saved logo cache for other leagues, bundled team info, and background prefetch of scoreboards and standings at startup."
+      "notes": "v10.182 (TV): fixed bundled team logos so every NFL, NBA, MLB and NHL team logo shows on standings, injuries, last 10 games and team bars, not only the two teams playing."
     }
   ]
 }

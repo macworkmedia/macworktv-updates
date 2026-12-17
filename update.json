@@ -1,18 +1,18 @@
 {
-  "versionCode": 30400,
-  "versionName": "10.187",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.187/MacworkTV-Live-v10.187.apk",
-  "apkSize": 93781044,
-  "notes": "v10.187: Anytime TD on the NFL Betting slide now shows each player's American odds (from the Kalshi 1+ touchdowns market, since ESPN's props feed lists the players without odds) and sorts players from most likely to least likely, with players that have no odds at the bottom; works in TV and mobile modes.",
+  "versionCode": 30500,
+  "versionName": "10.188",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.188/MacworkTV-Live-v10.188.apk",
+  "apkSize": 93789236,
+  "notes": "v10.188: NFL RedZone upgrades (TV & mobile) \u2014 dynamic WEEK __ last week's stats leaders followed by grouped Upcoming Games (THU, SAT, SUN (noon), SUN (late), SNF, MNF) with bundled logos, live team colors, TV networks, records, betting lines, and clean spacing; added Season Leaders by Position (QB/RB/WR/TE) on non-Sundays only so Sundays stay focused on live RedZone data.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.187 - Current release",
-      "versionName": "10.187",
-      "versionCode": 30400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.187/MacworkTV-Live-v10.187.apk",
-      "apkSize": 93781044,
-      "notes": "v10.187: Anytime TD on the NFL Betting slide now shows each player's American odds (from the Kalshi 1+ touchdowns market, since ESPN's props feed lists the players without odds) and sorts players from most likely to least likely, with players that have no odds at the bottom; works in TV and mobile modes."
+      "label": "v10.188 - Current release",
+      "versionName": "10.188",
+      "versionCode": 30500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.188/MacworkTV-Live-v10.188.apk",
+      "apkSize": 93789236,
+      "notes": "v10.188: NFL RedZone upgrades (TV & mobile) \u2014 dynamic WEEK __ last week's stats leaders followed by grouped Upcoming Games (THU, SAT, SUN (noon), SUN (late), SNF, MNF) with bundled logos, live team colors, TV networks, records, betting lines, and clean spacing; added Season Leaders by Position (QB/RB/WR/TE) on non-Sundays only so Sundays stay focused on live RedZone data."
     }
   ]
 }

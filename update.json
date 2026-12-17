@@ -1,18 +1,18 @@
 {
-  "versionCode": 29300,
-  "versionName": "10.176",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.176/MacworkTV-Live-v10.176.apk",
+  "versionCode": 29400,
+  "versionName": "10.177",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.177/MacworkTV-Live-v10.177.apk",
   "apkSize": 90694558,
-  "notes": "v10.176 (Android TV): pregame INJURIES no longer shows the same player list twice; fixed the brief flash on INJURIES where the matchup banner, slide title and dots disappeared and the old injury layout was drawn.",
+  "notes": "v10.177 (TV): sidebar slides keep a fixed order. Fixes INJURIES showing twice and the flash of the plain injury list after changing slides.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.176 - Current release",
-      "versionName": "10.176",
-      "versionCode": 29300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.176/MacworkTV-Live-v10.176.apk",
+      "label": "v10.177 - Current release",
+      "versionName": "10.177",
+      "versionCode": 29400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.177/MacworkTV-Live-v10.177.apk",
       "apkSize": 90694558,
-      "notes": "v10.176 (Android TV): pregame INJURIES no longer shows the same player list twice; fixed the brief flash on INJURIES where the matchup banner, slide title and dots disappeared and the old injury layout was drawn."
+      "notes": "v10.177 (TV): sidebar slides keep a fixed order. Fixes INJURIES showing twice and the flash of the plain injury list after changing slides."
     }
   ]
 }

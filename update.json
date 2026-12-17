@@ -1,18 +1,18 @@
 {
-  "versionCode": 29100,
-  "versionName": "10.174",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.174/MacworkTV-Live-v10.174.apk",
+  "versionCode": 29200,
+  "versionName": "10.175",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.175/MacworkTV-Live-v10.175.apk",
   "apkSize": 90694558,
-  "notes": "v10.174 (Android TV): pregame INJURIES and BETTING now use one full-height slide with both teams and no team score banners; the top half of split slides no longer reserves the old title-row space, so SEASON STATS and other split slides use their full height; live game slides in every sport now use the full sidebar height.",
+  "notes": "v10.175 (Android TV): fixed the duplicate pregame SEASON STATS slide with an empty other-team half, so both teams' leaders and defense ranks stay paired; SEASON STATS slides no longer stretch to full height because of the other half's full-height slide, which stops the banner/slide flicker; defense rank numbers like (23) are no longer clipped at the right edge.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.174 - Current release",
-      "versionName": "10.174",
-      "versionCode": 29100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.174/MacworkTV-Live-v10.174.apk",
+      "label": "v10.175 - Current release",
+      "versionName": "10.175",
+      "versionCode": 29200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.175/MacworkTV-Live-v10.175.apk",
       "apkSize": 90694558,
-      "notes": "v10.174 (Android TV): pregame INJURIES and BETTING now use one full-height slide with both teams and no team score banners; the top half of split slides no longer reserves the old title-row space, so SEASON STATS and other split slides use their full height; live game slides in every sport now use the full sidebar height."
+      "notes": "v10.175 (Android TV): fixed the duplicate pregame SEASON STATS slide with an empty other-team half, so both teams' leaders and defense ranks stay paired; SEASON STATS slides no longer stretch to full height because of the other half's full-height slide, which stops the banner/slide flicker; defense rank numbers like (23) are no longer clipped at the right edge."
     }
   ]
 }

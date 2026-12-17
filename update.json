@@ -1,18 +1,18 @@
 {
-  "versionCode": 29600,
-  "versionName": "10.179",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.179/MacworkTV-Live-v10.179.apk",
+  "versionCode": 29700,
+  "versionName": "10.180",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.180/MacworkTV-Live-v10.180.apk",
   "apkSize": 90702750,
-  "notes": "v10.179 (TV): NBA pregame sidebar - all 7 slides full height (bottom half no longer shown) and the BETTING and BETTING 2/2 slides restored.",
+  "notes": "v10.180 (TV): NBA pregame standings - each row shows its own team, and the Conference table is filled in.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.179 - Current release",
-      "versionName": "10.179",
-      "versionCode": 29600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.179/MacworkTV-Live-v10.179.apk",
+      "label": "v10.180 - Current release",
+      "versionName": "10.180",
+      "versionCode": 29700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.180/MacworkTV-Live-v10.180.apk",
       "apkSize": 90702750,
-      "notes": "v10.179 (TV): NBA pregame sidebar - all 7 slides full height (bottom half no longer shown) and the BETTING and BETTING 2/2 slides restored."
+      "notes": "v10.180 (TV): NBA pregame standings - each row shows its own team, and the Conference table is filled in."
     }
   ]
 }

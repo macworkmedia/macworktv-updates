@@ -1,18 +1,18 @@
 {
-  "versionCode": 29200,
-  "versionName": "10.175",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.175/MacworkTV-Live-v10.175.apk",
+  "versionCode": 29300,
+  "versionName": "10.176",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.176/MacworkTV-Live-v10.176.apk",
   "apkSize": 90694558,
-  "notes": "v10.175 (Android TV): fixed the duplicate pregame SEASON STATS slide with an empty other-team half, so both teams' leaders and defense ranks stay paired; SEASON STATS slides no longer stretch to full height because of the other half's full-height slide, which stops the banner/slide flicker; defense rank numbers like (23) are no longer clipped at the right edge.",
+  "notes": "v10.176 (Android TV): pregame INJURIES no longer shows the same player list twice; fixed the brief flash on INJURIES where the matchup banner, slide title and dots disappeared and the old injury layout was drawn.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.175 - Current release",
-      "versionName": "10.175",
-      "versionCode": 29200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.175/MacworkTV-Live-v10.175.apk",
+      "label": "v10.176 - Current release",
+      "versionName": "10.176",
+      "versionCode": 29300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.176/MacworkTV-Live-v10.176.apk",
       "apkSize": 90694558,
-      "notes": "v10.175 (Android TV): fixed the duplicate pregame SEASON STATS slide with an empty other-team half, so both teams' leaders and defense ranks stay paired; SEASON STATS slides no longer stretch to full height because of the other half's full-height slide, which stops the banner/slide flicker; defense rank numbers like (23) are no longer clipped at the right edge."
+      "notes": "v10.176 (Android TV): pregame INJURIES no longer shows the same player list twice; fixed the brief flash on INJURIES where the matchup banner, slide title and dots disappeared and the old injury layout was drawn."
     }
   ]
 }

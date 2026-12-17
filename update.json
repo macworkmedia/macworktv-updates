@@ -1,18 +1,18 @@
 {
-  "versionCode": 28300,
-  "versionName": "10.166",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.166/MacworkTV-Live-v10.166.apk",
-  "apkSize": 90686366,
-  "notes": "v10.166 (TV): NBA/CBB live box scores always show MIN, PTS, REB, AST, STL, BLK, 3PM (plus FPTS as before) in the TV sidebar and TV overlay, with the font scaled down only as needed to fit. NBA live/final team slides show the box score with TEAM STATS underneath; standings stay on their own STANDINGS slide and betting odds on BETTING. HOME and AWAY box scores use the same compact size.",
+  "versionCode": 28400,
+  "versionName": "10.167",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.167/MacworkTV-Live-v10.167.apk",
+  "apkSize": 90690462,
+  "notes": "v10.167 (Android TV): game slides use the full sidebar height; every TV slide header shows MACstats + [home logo] Home VS Away [away logo], with the slide title and dots underneath; team box score slides show that team's standings underneath (no odds, no separate standings slide); GAME LEADERS shows home and away side by side with both-teams TEAM STATS underneath (better value green); BETTING = quarter scoring, win probability, odds, play-by-play.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.166 - Current release",
-      "versionName": "10.166",
-      "versionCode": 28300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.166/MacworkTV-Live-v10.166.apk",
-      "apkSize": 90686366,
-      "notes": "v10.166 (TV): NBA/CBB live box scores always show MIN, PTS, REB, AST, STL, BLK, 3PM (plus FPTS as before) in the TV sidebar and TV overlay, with the font scaled down only as needed to fit. NBA live/final team slides show the box score with TEAM STATS underneath; standings stay on their own STANDINGS slide and betting odds on BETTING. HOME and AWAY box scores use the same compact size."
+      "label": "v10.167 - Current release",
+      "versionName": "10.167",
+      "versionCode": 28400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.167/MacworkTV-Live-v10.167.apk",
+      "apkSize": 90690462,
+      "notes": "v10.167 (Android TV): game slides use the full sidebar height; every TV slide header shows MACstats + [home logo] Home VS Away [away logo], with the slide title and dots underneath; team box score slides show that team's standings underneath (no odds, no separate standings slide); GAME LEADERS shows home and away side by side with both-teams TEAM STATS underneath (better value green); BETTING = quarter scoring, win probability, odds, play-by-play."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 28100,
-  "versionName": "10.164",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.164/MacworkTV-Live-v10.164.apk",
-  "apkSize": 90674078,
-  "notes": "v10.164: Kalshi Win % removed everywhere; play-by-play / last plays colour-coded (scoring green, negative red, other white) in sidebar and overlay; Android TV NBA pregame: Matchup Predictor as BETTING 1/2 with side-by-side Last 10 Games (opponent logos, W/L colours), BETTING 2/2 team stats with ranks + season record; TV sidebar/overlay MacStats parity updates.",
+  "versionCode": 28200,
+  "versionName": "10.165",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.165/MacworkTV-Live-v10.165.apk",
+  "apkSize": 90682270,
+  "notes": "v10.165 (Android TV MacStats parity): NBA pregame 7 web slides (HOME, HOME STANDINGS division+conference, AWAY, AWAY STANDINGS, INJURIES, BETTING 1/2 predictor+odds+last 10, BETTING 2/2 team stats+record); side-by-side GAME LEADERS (5 categories x top 3); NBA team stats under box score; combined BETTING (scoring + win probability + odds + play-by-play) and INJURIES + head-to-head slides in sidebar and overlay; win probability on top of BETTING for all sports; pregame injuries for both teams on one slide.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.164 - Current release",
-      "versionName": "10.164",
-      "versionCode": 28100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.164/MacworkTV-Live-v10.164.apk",
-      "apkSize": 90674078,
-      "notes": "v10.164: Kalshi Win % removed everywhere; play-by-play / last plays colour-coded (scoring green, negative red, other white) in sidebar and overlay; Android TV NBA pregame: Matchup Predictor as BETTING 1/2 with side-by-side Last 10 Games (opponent logos, W/L colours), BETTING 2/2 team stats with ranks + season record; TV sidebar/overlay MacStats parity updates."
+      "label": "v10.165 - Current release",
+      "versionName": "10.165",
+      "versionCode": 28200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.165/MacworkTV-Live-v10.165.apk",
+      "apkSize": 90682270,
+      "notes": "v10.165 (Android TV MacStats parity): NBA pregame 7 web slides (HOME, HOME STANDINGS division+conference, AWAY, AWAY STANDINGS, INJURIES, BETTING 1/2 predictor+odds+last 10, BETTING 2/2 team stats+record); side-by-side GAME LEADERS (5 categories x top 3); NBA team stats under box score; combined BETTING (scoring + win probability + odds + play-by-play) and INJURIES + head-to-head slides in sidebar and overlay; win probability on top of BETTING for all sports; pregame injuries for both teams on one slide."
     }
   ]
 }

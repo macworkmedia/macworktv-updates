@@ -1,18 +1,18 @@
 {
-  "versionCode": 29500,
-  "versionName": "10.178",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.178/MacworkTV-Live-v10.178.apk",
+  "versionCode": 29600,
+  "versionName": "10.179",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.179/MacworkTV-Live-v10.179.apk",
   "apkSize": 90702750,
-  "notes": "v10.178 (TV): NBA pregame sidebar matches the web app - 7 slides (Home/Away player averages, Home/Away standings, Injuries, Betting, Betting 2/2) with team bars, logos, web injuries, ESPN odds (no Kalshi), last 10 games and one dot per slide.",
+  "notes": "v10.179 (TV): NBA pregame sidebar - all 7 slides full height (bottom half no longer shown) and the BETTING and BETTING 2/2 slides restored.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.178 - Current release",
-      "versionName": "10.178",
-      "versionCode": 29500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.178/MacworkTV-Live-v10.178.apk",
+      "label": "v10.179 - Current release",
+      "versionName": "10.179",
+      "versionCode": 29600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.179/MacworkTV-Live-v10.179.apk",
       "apkSize": 90702750,
-      "notes": "v10.178 (TV): NBA pregame sidebar matches the web app - 7 slides (Home/Away player averages, Home/Away standings, Injuries, Betting, Betting 2/2) with team bars, logos, web injuries, ESPN odds (no Kalshi), last 10 games and one dot per slide."
+      "notes": "v10.179 (TV): NBA pregame sidebar - all 7 slides full height (bottom half no longer shown) and the BETTING and BETTING 2/2 slides restored."
     }
   ]
 }

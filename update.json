@@ -1,18 +1,18 @@
 {
-  "versionCode": 28500,
-  "versionName": "10.168",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.168/MacworkTV-Live-v10.168.apk",
+  "versionCode": 28600,
+  "versionName": "10.169",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.169/MacworkTV-Live-v10.169.apk",
   "apkSize": 90690462,
-  "notes": "v10.168 (Android TV): smaller, sleeker GAME LEADERS text; real ESPN team logos in the top matchup bar and the GAME LEADERS team bars; removed the stray LIVE STATS text from the top right of the box score slides; BETTING slide titled BETTING without the single-team banner, full QUARTER SCORING label, smaller odds rows without the empty bar, and smaller wrapping play-by-play.",
+  "notes": "v10.169 (Android TV): smaller, crisp GAME LEADERS with gold stat numbers and full player names; compact play-by-play that fills the BETTING slide (no BETTING (2)); new sidebar loading screen with the matchup on top and the MacStats logo + LOADING... in the middle; box score FPTS decimals drawn smaller so 42.5 is clearly a decimal.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.168 - Current release",
-      "versionName": "10.168",
-      "versionCode": 28500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.168/MacworkTV-Live-v10.168.apk",
+      "label": "v10.169 - Current release",
+      "versionName": "10.169",
+      "versionCode": 28600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.169/MacworkTV-Live-v10.169.apk",
       "apkSize": 90690462,
-      "notes": "v10.168 (Android TV): smaller, sleeker GAME LEADERS text; real ESPN team logos in the top matchup bar and the GAME LEADERS team bars; removed the stray LIVE STATS text from the top right of the box score slides; BETTING slide titled BETTING without the single-team banner, full QUARTER SCORING label, smaller odds rows without the empty bar, and smaller wrapping play-by-play."
+      "notes": "v10.169 (Android TV): smaller, crisp GAME LEADERS with gold stat numbers and full player names; compact play-by-play that fills the BETTING slide (no BETTING (2)); new sidebar loading screen with the matchup on top and the MacStats logo + LOADING... in the middle; box score FPTS decimals drawn smaller so 42.5 is clearly a decimal."
     }
   ]
 }

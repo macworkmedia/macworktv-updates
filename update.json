@@ -1,18 +1,18 @@
 {
-  "versionCode": 28800,
-  "versionName": "10.171",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.171/MacworkTV-Live-v10.171.apk",
+  "versionCode": 28900,
+  "versionName": "10.172",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.172/MacworkTV-Live-v10.172.apk",
   "apkSize": 90694558,
-  "notes": "v10.171 (Android TV): removed the faint LIVE STATS text from the top-right header on all sports; NHL now shows one team per full-height slide (skaters, goalie and standings), home then away, like NBA.",
+  "notes": "v10.172 (Android TV): the matchup with team logos now sits on the top row beside the MacStats wide logo, and the slide title + dots row and content move up into the reclaimed space; the loading screen shows the matchup at the top and the MacStats wide logo with LOADING... in the middle of the sidebar; NHL now shows one team per full-height slide (home, then away); slides use the full sidebar height and count each row at its real drawn height, and college standings show the whole conference, so slides fill down to the bottom and no longer spill onto a (2) slide when the content fits.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.171 - Current release",
-      "versionName": "10.171",
-      "versionCode": 28800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.171/MacworkTV-Live-v10.171.apk",
+      "label": "v10.172 - Current release",
+      "versionName": "10.172",
+      "versionCode": 28900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.172/MacworkTV-Live-v10.172.apk",
       "apkSize": 90694558,
-      "notes": "v10.171 (Android TV): removed the faint LIVE STATS text from the top-right header on all sports; NHL now shows one team per full-height slide (skaters, goalie and standings), home then away, like NBA."
+      "notes": "v10.172 (Android TV): the matchup with team logos now sits on the top row beside the MacStats wide logo, and the slide title + dots row and content move up into the reclaimed space; the loading screen shows the matchup at the top and the MacStats wide logo with LOADING... in the middle of the sidebar; NHL now shows one team per full-height slide (home, then away); slides use the full sidebar height and count each row at its real drawn height, and college standings show the whole conference, so slides fill down to the bottom and no longer spill onto a (2) slide when the content fits."
     }
   ]
 }

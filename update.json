@@ -1,18 +1,18 @@
 {
-  "versionCode": 28200,
-  "versionName": "10.165",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.165/MacworkTV-Live-v10.165.apk",
-  "apkSize": 90682270,
-  "notes": "v10.165 (Android TV MacStats parity): NBA pregame 7 web slides (HOME, HOME STANDINGS division+conference, AWAY, AWAY STANDINGS, INJURIES, BETTING 1/2 predictor+odds+last 10, BETTING 2/2 team stats+record); side-by-side GAME LEADERS (5 categories x top 3); NBA team stats under box score; combined BETTING (scoring + win probability + odds + play-by-play) and INJURIES + head-to-head slides in sidebar and overlay; win probability on top of BETTING for all sports; pregame injuries for both teams on one slide.",
+  "versionCode": 28300,
+  "versionName": "10.166",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.166/MacworkTV-Live-v10.166.apk",
+  "apkSize": 90686366,
+  "notes": "v10.166 (TV): NBA/CBB live box scores always show MIN, PTS, REB, AST, STL, BLK, 3PM (plus FPTS as before) in the TV sidebar and TV overlay, with the font scaled down only as needed to fit. NBA live/final team slides show the box score with TEAM STATS underneath; standings stay on their own STANDINGS slide and betting odds on BETTING. HOME and AWAY box scores use the same compact size.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.165 - Current release",
-      "versionName": "10.165",
-      "versionCode": 28200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.165/MacworkTV-Live-v10.165.apk",
-      "apkSize": 90682270,
-      "notes": "v10.165 (Android TV MacStats parity): NBA pregame 7 web slides (HOME, HOME STANDINGS division+conference, AWAY, AWAY STANDINGS, INJURIES, BETTING 1/2 predictor+odds+last 10, BETTING 2/2 team stats+record); side-by-side GAME LEADERS (5 categories x top 3); NBA team stats under box score; combined BETTING (scoring + win probability + odds + play-by-play) and INJURIES + head-to-head slides in sidebar and overlay; win probability on top of BETTING for all sports; pregame injuries for both teams on one slide."
+      "label": "v10.166 - Current release",
+      "versionName": "10.166",
+      "versionCode": 28300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.166/MacworkTV-Live-v10.166.apk",
+      "apkSize": 90686366,
+      "notes": "v10.166 (TV): NBA/CBB live box scores always show MIN, PTS, REB, AST, STL, BLK, 3PM (plus FPTS as before) in the TV sidebar and TV overlay, with the font scaled down only as needed to fit. NBA live/final team slides show the box score with TEAM STATS underneath; standings stay on their own STANDINGS slide and betting odds on BETTING. HOME and AWAY box scores use the same compact size."
     }
   ]
 }

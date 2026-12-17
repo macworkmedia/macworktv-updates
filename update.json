@@ -1,18 +1,18 @@
 {
-  "versionCode": 28400,
-  "versionName": "10.167",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.167/MacworkTV-Live-v10.167.apk",
+  "versionCode": 28500,
+  "versionName": "10.168",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.168/MacworkTV-Live-v10.168.apk",
   "apkSize": 90690462,
-  "notes": "v10.167 (Android TV): game slides use the full sidebar height; every TV slide header shows MACstats + [home logo] Home VS Away [away logo], with the slide title and dots underneath; team box score slides show that team's standings underneath (no odds, no separate standings slide); GAME LEADERS shows home and away side by side with both-teams TEAM STATS underneath (better value green); BETTING = quarter scoring, win probability, odds, play-by-play.",
+  "notes": "v10.168 (Android TV): smaller, sleeker GAME LEADERS text; real ESPN team logos in the top matchup bar and the GAME LEADERS team bars; removed the stray LIVE STATS text from the top right of the box score slides; BETTING slide titled BETTING without the single-team banner, full QUARTER SCORING label, smaller odds rows without the empty bar, and smaller wrapping play-by-play.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.167 - Current release",
-      "versionName": "10.167",
-      "versionCode": 28400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.167/MacworkTV-Live-v10.167.apk",
+      "label": "v10.168 - Current release",
+      "versionName": "10.168",
+      "versionCode": 28500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.168/MacworkTV-Live-v10.168.apk",
       "apkSize": 90690462,
-      "notes": "v10.167 (Android TV): game slides use the full sidebar height; every TV slide header shows MACstats + [home logo] Home VS Away [away logo], with the slide title and dots underneath; team box score slides show that team's standings underneath (no odds, no separate standings slide); GAME LEADERS shows home and away side by side with both-teams TEAM STATS underneath (better value green); BETTING = quarter scoring, win probability, odds, play-by-play."
+      "notes": "v10.168 (Android TV): smaller, sleeker GAME LEADERS text; real ESPN team logos in the top matchup bar and the GAME LEADERS team bars; removed the stray LIVE STATS text from the top right of the box score slides; BETTING slide titled BETTING without the single-team banner, full QUARTER SCORING label, smaller odds rows without the empty bar, and smaller wrapping play-by-play."
     }
   ]
 }

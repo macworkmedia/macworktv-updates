@@ -1,18 +1,18 @@
 {
-  "versionCode": 30200,
-  "versionName": "10.185",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.185/MacworkTV-Live-v10.185.apk",
+  "versionCode": 30300,
+  "versionName": "10.186",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.186/MacworkTV-Live-v10.186.apk",
   "apkSize": 93781044,
-  "notes": "v10.185: fixed pregame standings and MacStats slides to use built-in team logos immediately, fixed NBA pregame slides staying on '\u2013' until the next 60s poll by rebuilding cards as soon as async stats finish, and enabled the MACstats loading overlay in both TV and mobile modes.",
+  "notes": "v10.186: Team logos and full-conference auto-fit on all pro sports standings (NFL, MLB, NHL, NBA) in TV & mobile modes; fixed NFL Betting Player Props & Anytime TD loading from ESPN.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.185 - Current release",
-      "versionName": "10.185",
-      "versionCode": 30200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.185/MacworkTV-Live-v10.185.apk",
+      "label": "v10.186 - Current release",
+      "versionName": "10.186",
+      "versionCode": 30300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.186/MacworkTV-Live-v10.186.apk",
       "apkSize": 93781044,
-      "notes": "v10.185: fixed pregame standings and MacStats slides to use built-in team logos immediately, fixed NBA pregame slides staying on '\u2013' until the next 60s poll by rebuilding cards as soon as async stats finish, and enabled the MACstats loading overlay in both TV and mobile modes."
+      "notes": "v10.186: Team logos and full-conference auto-fit on all pro sports standings (NFL, MLB, NHL, NBA) in TV & mobile modes; fixed NFL Betting Player Props & Anytime TD loading from ESPN."
     }
   ]
 }

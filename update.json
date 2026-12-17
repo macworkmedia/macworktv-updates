@@ -1,18 +1,18 @@
 {
-  "versionCode": 28700,
-  "versionName": "10.170",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.170/MacworkTV-Live-v10.170.apk",
-  "apkSize": 90690462,
-  "notes": "v10.170 (Android TV): removed the faint LIVE STATS text from the top-right of the header on the team box score slides; the LIVE STATS title row under the matchup stays.",
+  "versionCode": 28800,
+  "versionName": "10.171",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.171/MacworkTV-Live-v10.171.apk",
+  "apkSize": 90694558,
+  "notes": "v10.171 (Android TV): removed the faint LIVE STATS text from the top-right header on all sports; NHL now shows one team per full-height slide (skaters, goalie and standings), home then away, like NBA.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.170 - Current release",
-      "versionName": "10.170",
-      "versionCode": 28700,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.170/MacworkTV-Live-v10.170.apk",
-      "apkSize": 90690462,
-      "notes": "v10.170 (Android TV): removed the faint LIVE STATS text from the top-right of the header on the team box score slides; the LIVE STATS title row under the matchup stays."
+      "label": "v10.171 - Current release",
+      "versionName": "10.171",
+      "versionCode": 28800,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.171/MacworkTV-Live-v10.171.apk",
+      "apkSize": 90694558,
+      "notes": "v10.171 (Android TV): removed the faint LIVE STATS text from the top-right header on all sports; NHL now shows one team per full-height slide (skaters, goalie and standings), home then away, like NBA."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 28600,
-  "versionName": "10.169",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.169/MacworkTV-Live-v10.169.apk",
+  "versionCode": 28700,
+  "versionName": "10.170",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.170/MacworkTV-Live-v10.170.apk",
   "apkSize": 90690462,
-  "notes": "v10.169 (Android TV): smaller, crisp GAME LEADERS with gold stat numbers and full player names; compact play-by-play that fills the BETTING slide (no BETTING (2)); new sidebar loading screen with the matchup on top and the MacStats logo + LOADING... in the middle; box score FPTS decimals drawn smaller so 42.5 is clearly a decimal.",
+  "notes": "v10.170 (Android TV): removed the faint LIVE STATS text from the top-right of the header on the team box score slides; the LIVE STATS title row under the matchup stays.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.169 - Current release",
-      "versionName": "10.169",
-      "versionCode": 28600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.169/MacworkTV-Live-v10.169.apk",
+      "label": "v10.170 - Current release",
+      "versionName": "10.170",
+      "versionCode": 28700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.170/MacworkTV-Live-v10.170.apk",
       "apkSize": 90690462,
-      "notes": "v10.169 (Android TV): smaller, crisp GAME LEADERS with gold stat numbers and full player names; compact play-by-play that fills the BETTING slide (no BETTING (2)); new sidebar loading screen with the matchup on top and the MacStats logo + LOADING... in the middle; box score FPTS decimals drawn smaller so 42.5 is clearly a decimal."
+      "notes": "v10.170 (Android TV): removed the faint LIVE STATS text from the top-right of the header on the team box score slides; the LIVE STATS title row under the matchup stays."
     }
   ]
 }

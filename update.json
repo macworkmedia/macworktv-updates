@@ -1,18 +1,18 @@
 {
-  "versionCode": 29000,
-  "versionName": "10.173",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.173/MacworkTV-Live-v10.173.apk",
+  "versionCode": 29100,
+  "versionName": "10.174",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.174/MacworkTV-Live-v10.174.apk",
   "apkSize": 90694558,
-  "notes": "v10.173 (Android TV): fantasy points values now show the digits after the decimal in a smaller size on every slide and overlay that shows FPTS.",
+  "notes": "v10.174 (Android TV): pregame INJURIES and BETTING now use one full-height slide with both teams and no team score banners; the top half of split slides no longer reserves the old title-row space, so SEASON STATS and other split slides use their full height; live game slides in every sport now use the full sidebar height.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.173 - Current release",
-      "versionName": "10.173",
-      "versionCode": 29000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.173/MacworkTV-Live-v10.173.apk",
+      "label": "v10.174 - Current release",
+      "versionName": "10.174",
+      "versionCode": 29100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.174/MacworkTV-Live-v10.174.apk",
       "apkSize": 90694558,
-      "notes": "v10.173 (Android TV): fantasy points values now show the digits after the decimal in a smaller size on every slide and overlay that shows FPTS."
+      "notes": "v10.174 (Android TV): pregame INJURIES and BETTING now use one full-height slide with both teams and no team score banners; the top half of split slides no longer reserves the old title-row space, so SEASON STATS and other split slides use their full height; live game slides in every sport now use the full sidebar height."
     }
   ]
 }

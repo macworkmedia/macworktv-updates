@@ -1,18 +1,18 @@
 {
-  "versionCode": 29900,
-  "versionName": "10.182",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.182/MacworkTV-Live-v10.182.apk",
-  "apkSize": 91068203,
-  "notes": "v10.182 (TV): fixed bundled team logos so every NFL, NBA, MLB and NHL team logo shows on standings, injuries, last 10 games and team bars, not only the two teams playing.",
+  "versionCode": 30000,
+  "versionName": "10.183",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.183/MacworkTV-Live-v10.183.apk",
+  "apkSize": 93776948,
+  "notes": "v10.183 (TV): built-in channel logos (724 XUI channel icons load instantly, with network fallback for new icons) and 138 built-in NCAA logos; last standings and scoreboards are restored from disk on cold start; flipping back to a game within 30 s reuses its stats.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.182 - Current release",
-      "versionName": "10.182",
-      "versionCode": 29900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.182/MacworkTV-Live-v10.182.apk",
-      "apkSize": 91068203,
-      "notes": "v10.182 (TV): fixed bundled team logos so every NFL, NBA, MLB and NHL team logo shows on standings, injuries, last 10 games and team bars, not only the two teams playing."
+      "label": "v10.183 - Current release",
+      "versionName": "10.183",
+      "versionCode": 30000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.183/MacworkTV-Live-v10.183.apk",
+      "apkSize": 93776948,
+      "notes": "v10.183 (TV): built-in channel logos (724 XUI channel icons load instantly, with network fallback for new icons) and 138 built-in NCAA logos; last standings and scoreboards are restored from disk on cold start; flipping back to a game within 30 s reuses its stats."
     }
   ]
 }

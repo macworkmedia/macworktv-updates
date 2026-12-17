@@ -1,18 +1,18 @@
 {
-  "versionCode": 30100,
-  "versionName": "10.184",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.184/MacworkTV-Live-v10.184.apk",
+  "versionCode": 30200,
+  "versionName": "10.185",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.185/MacworkTV-Live-v10.185.apk",
   "apkSize": 93781044,
-  "notes": "v10.184 (TV): a see-through MACstats logo with 'Loading...' under it shows on a sidebar slide while that slide's initial data is still loading, and disappears as soon as the load finishes.",
+  "notes": "v10.185: fixed pregame standings and MacStats slides to use built-in team logos immediately, fixed NBA pregame slides staying on '\u2013' until the next 60s poll by rebuilding cards as soon as async stats finish, and enabled the MACstats loading overlay in both TV and mobile modes.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.184 - Current release",
-      "versionName": "10.184",
-      "versionCode": 30100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.184/MacworkTV-Live-v10.184.apk",
+      "label": "v10.185 - Current release",
+      "versionName": "10.185",
+      "versionCode": 30200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.185/MacworkTV-Live-v10.185.apk",
       "apkSize": 93781044,
-      "notes": "v10.184 (TV): a see-through MACstats logo with 'Loading...' under it shows on a sidebar slide while that slide's initial data is still loading, and disappears as soon as the load finishes."
+      "notes": "v10.185: fixed pregame standings and MacStats slides to use built-in team logos immediately, fixed NBA pregame slides staying on '\u2013' until the next 60s poll by rebuilding cards as soon as async stats finish, and enabled the MACstats loading overlay in both TV and mobile modes."
     }
   ]
 }

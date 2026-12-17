@@ -1,18 +1,18 @@
 {
-  "versionCode": 28000,
-  "versionName": "10.163",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.163/MacworkTV-Live-v10.163.apk",
-  "apkSize": 90661790,
-  "notes": "v10.163: MacStats (sidebar and overlay, TV and mobile). NFL Defensive Stats sacks column header now says SAC. Last Plays (NFL/CFB) and Play-by-Play (NBA/CBB) use a smaller font and each play can wrap to two lines instead of being cut off. In all box scores for all sports, stat values that are exactly 0 are grayed out.",
+  "versionCode": 28100,
+  "versionName": "10.164",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.164/MacworkTV-Live-v10.164.apk",
+  "apkSize": 90674078,
+  "notes": "v10.164: Kalshi Win % removed everywhere; play-by-play / last plays colour-coded (scoring green, negative red, other white) in sidebar and overlay; Android TV NBA pregame: Matchup Predictor as BETTING 1/2 with side-by-side Last 10 Games (opponent logos, W/L colours), BETTING 2/2 team stats with ranks + season record; TV sidebar/overlay MacStats parity updates.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.163 - Current release",
-      "versionName": "10.163",
-      "versionCode": 28000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.163/MacworkTV-Live-v10.163.apk",
-      "apkSize": 90661790,
-      "notes": "v10.163: MacStats (sidebar and overlay, TV and mobile). NFL Defensive Stats sacks column header now says SAC. Last Plays (NFL/CFB) and Play-by-Play (NBA/CBB) use a smaller font and each play can wrap to two lines instead of being cut off. In all box scores for all sports, stat values that are exactly 0 are grayed out."
+      "label": "v10.164 - Current release",
+      "versionName": "10.164",
+      "versionCode": 28100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.164/MacworkTV-Live-v10.164.apk",
+      "apkSize": 90674078,
+      "notes": "v10.164: Kalshi Win % removed everywhere; play-by-play / last plays colour-coded (scoring green, negative red, other white) in sidebar and overlay; Android TV NBA pregame: Matchup Predictor as BETTING 1/2 with side-by-side Last 10 Games (opponent logos, W/L colours), BETTING 2/2 team stats with ranks + season record; TV sidebar/overlay MacStats parity updates."
     }
   ]
 }

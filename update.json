@@ -1,18 +1,18 @@
 {
-  "versionCode": 30600,
-  "versionName": "10.189",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.189/MacworkTV-Live-v10.189.apk",
+  "versionCode": 30700,
+  "versionName": "10.190",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.190/MacworkTV-Live-v10.190.apk",
   "apkSize": 93793332,
-  "notes": "v10.189: NFL RedZone Season Leaders by Position (TV & mobile, non-Sundays only) now has one slide per position with more players (QB 20, RB 25, WR 30, TE 15), multi-stat columns (QB YDS/TD/INT, RB CAR/YDS/TD/REC, WR/TE REC/YDS/TD) and FPTS as the last column, sorted by FPTS, with team logos and team-color accents.",
+  "notes": "v10.190: NFL RedZone injury statuses (TV & mobile) are color-coded - OUT/IR/PUP/NFI/SUSPENDED in red, QUESTIONABLE/DOUBTFUL/DAY-TO-DAY in orange, PROBABLE/ACTIVE in green - and players who were on this week's injury report but have since been cleared (ESPN 'Active' or dropped off the report) stay listed as green ACTIVE, using a weekly injury cache.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.189 - Current release",
-      "versionName": "10.189",
-      "versionCode": 30600,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.189/MacworkTV-Live-v10.189.apk",
+      "label": "v10.190 - Current release",
+      "versionName": "10.190",
+      "versionCode": 30700,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.190/MacworkTV-Live-v10.190.apk",
       "apkSize": 93793332,
-      "notes": "v10.189: NFL RedZone Season Leaders by Position (TV & mobile, non-Sundays only) now has one slide per position with more players (QB 20, RB 25, WR 30, TE 15), multi-stat columns (QB YDS/TD/INT, RB CAR/YDS/TD/REC, WR/TE REC/YDS/TD) and FPTS as the last column, sorted by FPTS, with team logos and team-color accents."
+      "notes": "v10.190: NFL RedZone injury statuses (TV & mobile) are color-coded - OUT/IR/PUP/NFI/SUSPENDED in red, QUESTIONABLE/DOUBTFUL/DAY-TO-DAY in orange, PROBABLE/ACTIVE in green - and players who were on this week's injury report but have since been cleared (ESPN 'Active' or dropped off the report) stay listed as green ACTIVE, using a weekly injury cache."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 30800,
-  "versionName": "10.191",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.191/MacworkTV-Live-v10.191.apk",
-  "apkSize": 93793332,
-  "notes": "v10.191: The TV guide channel bar now shows the wide MacStats logo instead of the square MacStats badge, aligned to the right of the channel bar (TV guide and mobile guide).",
+  "versionCode": 30900,
+  "versionName": "10.192",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.192/MacworkTV-Live-v10.192.apk",
+  "apkSize": 93797428,
+  "notes": "v10.192: Live NFL sidebar fixes (TV & mobile) \u2014 Game Leaders now show player names cleanly on 2-line entries (line 1: team/category + player name, line 2: stat line), Last Play pulls fresher live scoreboard plays and never skips drives.current, and NFL Standings removes the Win% (PCT) column. TV guide channel bar: wide MacStats logo is 25% smaller and aligned to the top-right corner, with a smaller favorites icon aligned to the bottom-right corner.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.191 - Current release",
-      "versionName": "10.191",
-      "versionCode": 30800,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.191/MacworkTV-Live-v10.191.apk",
-      "apkSize": 93793332,
-      "notes": "v10.191: The TV guide channel bar now shows the wide MacStats logo instead of the square MacStats badge, aligned to the right of the channel bar (TV guide and mobile guide)."
+      "label": "v10.192 - Current release",
+      "versionName": "10.192",
+      "versionCode": 30900,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.192/MacworkTV-Live-v10.192.apk",
+      "apkSize": 93797428,
+      "notes": "v10.192: Live NFL sidebar fixes (TV & mobile) \u2014 Game Leaders now show player names cleanly on 2-line entries (line 1: team/category + player name, line 2: stat line), Last Play pulls fresher live scoreboard plays and never skips drives.current, and NFL Standings removes the Win% (PCT) column. TV guide channel bar: wide MacStats logo is 25% smaller and aligned to the top-right corner, with a smaller favorites icon aligned to the bottom-right corner."
     }
   ]
 }

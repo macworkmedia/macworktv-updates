@@ -1,18 +1,18 @@
 {
-  "versionCode": 31100,
-  "versionName": "10.194",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.194/MacworkTV-Live-v10.194.apk",
+  "versionCode": 31200,
+  "versionName": "10.195",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.195/MacworkTV-Live-v10.195.apk",
   "apkSize": 93801524,
-  "notes": "v10.194: Scoring Summary now appears directly under Last Plays on the same slide (TV & mobile), and the Injuries slide is shown only before the game starts (pregame) - it is hidden once the game is live or finished.",
+  "notes": "v10.195: Drive Charts now show each drive's start quarter + game clock and list every play with its own quarter + game clock (e.g. Q4 13:51), colored like Play-by-Play, with smaller, tighter mini-field visuals so drives stack cleaner; the Win Probability chart is about 33% shorter. All changes apply to TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.194 - Current release",
-      "versionName": "10.194",
-      "versionCode": 31100,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.194/MacworkTV-Live-v10.194.apk",
+      "label": "v10.195 - Current release",
+      "versionName": "10.195",
+      "versionCode": 31200,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.195/MacworkTV-Live-v10.195.apk",
       "apkSize": 93801524,
-      "notes": "v10.194: Scoring Summary now appears directly under Last Plays on the same slide (TV & mobile), and the Injuries slide is shown only before the game starts (pregame) - it is hidden once the game is live or finished."
+      "notes": "v10.195: Drive Charts now show each drive's start quarter + game clock and list every play with its own quarter + game clock (e.g. Q4 13:51), colored like Play-by-Play, with smaller, tighter mini-field visuals so drives stack cleaner; the Win Probability chart is about 33% shorter. All changes apply to TV & mobile."
     }
   ]
 }

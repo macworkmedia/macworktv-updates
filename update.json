@@ -1,18 +1,18 @@
 {
-  "versionCode": 31400,
-  "versionName": "10.197",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.197/MacworkTV-Live-v10.197.apk",
-  "apkSize": 93801524,
-  "notes": "v10.197: Channel A-Z sorting now orders channels that start with a game time by the actual time: AM listings (e.g. 06:00AM, 10:00AM) come first, then PM listings in time order, so 10:00 (PM) comes after 9:00 instead of before it. Z-A is the exact reverse. Non-time channels stay strictly A-Z, and default, channel-number and recently-added sorts are unchanged. Applies to Live TV, the EPG guide, catch-up/archive, favourites and the Multiview channel picker, in TV & mobile.",
+  "versionCode": 31500,
+  "versionName": "10.198",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.198/MacworkTV-Live-v10.198.apk",
+  "apkSize": 93805620,
+  "notes": "v10.198: On the team standings slides (e.g. \"Rockets - AWAY STANDINGS\"), the slide's own team row is now highlighted in every standings table on that slide (Division and Conference) with a translucent fill of your theme accent color, so you can easily see where the team stands. Matching works by team abbreviation or name across sports. TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.197 - Current release",
-      "versionName": "10.197",
-      "versionCode": 31400,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.197/MacworkTV-Live-v10.197.apk",
-      "apkSize": 93801524,
-      "notes": "v10.197: Channel A-Z sorting now orders channels that start with a game time by the actual time: AM listings (e.g. 06:00AM, 10:00AM) come first, then PM listings in time order, so 10:00 (PM) comes after 9:00 instead of before it. Z-A is the exact reverse. Non-time channels stay strictly A-Z, and default, channel-number and recently-added sorts are unchanged. Applies to Live TV, the EPG guide, catch-up/archive, favourites and the Multiview channel picker, in TV & mobile."
+      "label": "v10.198 - Current release",
+      "versionName": "10.198",
+      "versionCode": 31500,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.198/MacworkTV-Live-v10.198.apk",
+      "apkSize": 93805620,
+      "notes": "v10.198: On the team standings slides (e.g. \"Rockets - AWAY STANDINGS\"), the slide's own team row is now highlighted in every standings table on that slide (Division and Conference) with a translucent fill of your theme accent color, so you can easily see where the team stands. Matching works by team abbreviation or name across sports. TV & mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31300,
-  "versionName": "10.196",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.196/MacworkTV-Live-v10.196.apk",
+  "versionCode": 31400,
+  "versionName": "10.197",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.197/MacworkTV-Live-v10.197.apk",
   "apkSize": 93801524,
-  "notes": "v10.196: Drive Charts are back to the original one-row-per-drive layout with the same data as before (team, field graphic, result/plays/yards), now with each drive's quarter + game clock under the team abbreviation. The field graphic keeps its full width and look and is about 22% shorter in height so drives stack cleaner. TV & mobile.",
+  "notes": "v10.197: Channel A-Z sorting now orders channels that start with a game time by the actual time: AM listings (e.g. 06:00AM, 10:00AM) come first, then PM listings in time order, so 10:00 (PM) comes after 9:00 instead of before it. Z-A is the exact reverse. Non-time channels stay strictly A-Z, and default, channel-number and recently-added sorts are unchanged. Applies to Live TV, the EPG guide, catch-up/archive, favourites and the Multiview channel picker, in TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.196 - Current release",
-      "versionName": "10.196",
-      "versionCode": 31300,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.196/MacworkTV-Live-v10.196.apk",
+      "label": "v10.197 - Current release",
+      "versionName": "10.197",
+      "versionCode": 31400,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.197/MacworkTV-Live-v10.197.apk",
       "apkSize": 93801524,
-      "notes": "v10.196: Drive Charts are back to the original one-row-per-drive layout with the same data as before (team, field graphic, result/plays/yards), now with each drive's quarter + game clock under the team abbreviation. The field graphic keeps its full width and look and is about 22% shorter in height so drives stack cleaner. TV & mobile."
+      "notes": "v10.197: Channel A-Z sorting now orders channels that start with a game time by the actual time: AM listings (e.g. 06:00AM, 10:00AM) come first, then PM listings in time order, so 10:00 (PM) comes after 9:00 instead of before it. Z-A is the exact reverse. Non-time channels stay strictly A-Z, and default, channel-number and recently-added sorts are unchanged. Applies to Live TV, the EPG guide, catch-up/archive, favourites and the Multiview channel picker, in TV & mobile."
     }
   ]
 }

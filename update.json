@@ -1,18 +1,18 @@
 {
-  "versionCode": 30900,
-  "versionName": "10.192",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.192/MacworkTV-Live-v10.192.apk",
-  "apkSize": 93797428,
-  "notes": "v10.192: Live NFL sidebar fixes (TV & mobile) \u2014 Game Leaders now show player names cleanly on 2-line entries (line 1: team/category + player name, line 2: stat line), Last Play pulls fresher live scoreboard plays and never skips drives.current, and NFL Standings removes the Win% (PCT) column. TV guide channel bar: wide MacStats logo is 25% smaller and aligned to the top-right corner, with a smaller favorites icon aligned to the bottom-right corner.",
+  "versionCode": 31000,
+  "versionName": "10.193",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.193/MacworkTV-Live-v10.193.apk",
+  "apkSize": 93801524,
+  "notes": "v10.193: NFL Game Leaders is now its own slide (TV & mobile) showing 1 passing, 2 rushing and 4 receiving leaders pooled from both teams, each with the team logo next to the player's name on the 2-line entry. Betting slide: Quarter Scoring now sits right below Win Probability. TV sidebar: a theme-accent outline shows when the sidebar is active for D-pad slide navigation, and pressing RIGHT again on the last slide leaves the sidebar and moves to the player window controls.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.192 - Current release",
-      "versionName": "10.192",
-      "versionCode": 30900,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.192/MacworkTV-Live-v10.192.apk",
-      "apkSize": 93797428,
-      "notes": "v10.192: Live NFL sidebar fixes (TV & mobile) \u2014 Game Leaders now show player names cleanly on 2-line entries (line 1: team/category + player name, line 2: stat line), Last Play pulls fresher live scoreboard plays and never skips drives.current, and NFL Standings removes the Win% (PCT) column. TV guide channel bar: wide MacStats logo is 25% smaller and aligned to the top-right corner, with a smaller favorites icon aligned to the bottom-right corner."
+      "label": "v10.193 - Current release",
+      "versionName": "10.193",
+      "versionCode": 31000,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.193/MacworkTV-Live-v10.193.apk",
+      "apkSize": 93801524,
+      "notes": "v10.193: NFL Game Leaders is now its own slide (TV & mobile) showing 1 passing, 2 rushing and 4 receiving leaders pooled from both teams, each with the team logo next to the player's name on the 2-line entry. Betting slide: Quarter Scoring now sits right below Win Probability. TV sidebar: a theme-accent outline shows when the sidebar is active for D-pad slide navigation, and pressing RIGHT again on the last slide leaves the sidebar and moves to the player window controls."
     }
   ]
 }

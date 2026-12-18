@@ -1,18 +1,18 @@
 {
-  "versionCode": 31200,
-  "versionName": "10.195",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.195/MacworkTV-Live-v10.195.apk",
+  "versionCode": 31300,
+  "versionName": "10.196",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.196/MacworkTV-Live-v10.196.apk",
   "apkSize": 93801524,
-  "notes": "v10.195: Drive Charts now show each drive's start quarter + game clock and list every play with its own quarter + game clock (e.g. Q4 13:51), colored like Play-by-Play, with smaller, tighter mini-field visuals so drives stack cleaner; the Win Probability chart is about 33% shorter. All changes apply to TV & mobile.",
+  "notes": "v10.196: Drive Charts are back to the original one-row-per-drive layout with the same data as before (team, field graphic, result/plays/yards), now with each drive's quarter + game clock under the team abbreviation. The field graphic keeps its full width and look and is about 22% shorter in height so drives stack cleaner. TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.195 - Current release",
-      "versionName": "10.195",
-      "versionCode": 31200,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.195/MacworkTV-Live-v10.195.apk",
+      "label": "v10.196 - Current release",
+      "versionName": "10.196",
+      "versionCode": 31300,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.196/MacworkTV-Live-v10.196.apk",
       "apkSize": 93801524,
-      "notes": "v10.195: Drive Charts now show each drive's start quarter + game clock and list every play with its own quarter + game clock (e.g. Q4 13:51), colored like Play-by-Play, with smaller, tighter mini-field visuals so drives stack cleaner; the Win Probability chart is about 33% shorter. All changes apply to TV & mobile."
+      "notes": "v10.196: Drive Charts are back to the original one-row-per-drive layout with the same data as before (team, field graphic, result/plays/yards), now with each drive's quarter + game clock under the team abbreviation. The field graphic keeps its full width and look and is about 22% shorter in height so drives stack cleaner. TV & mobile."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31000,
-  "versionName": "10.193",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.193/MacworkTV-Live-v10.193.apk",
+  "versionCode": 31100,
+  "versionName": "10.194",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.194/MacworkTV-Live-v10.194.apk",
   "apkSize": 93801524,
-  "notes": "v10.193: NFL Game Leaders is now its own slide (TV & mobile) showing 1 passing, 2 rushing and 4 receiving leaders pooled from both teams, each with the team logo next to the player's name on the 2-line entry. Betting slide: Quarter Scoring now sits right below Win Probability. TV sidebar: a theme-accent outline shows when the sidebar is active for D-pad slide navigation, and pressing RIGHT again on the last slide leaves the sidebar and moves to the player window controls.",
+  "notes": "v10.194: Scoring Summary now appears directly under Last Plays on the same slide (TV & mobile), and the Injuries slide is shown only before the game starts (pregame) - it is hidden once the game is live or finished.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.193 - Current release",
-      "versionName": "10.193",
-      "versionCode": 31000,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.193/MacworkTV-Live-v10.193.apk",
+      "label": "v10.194 - Current release",
+      "versionName": "10.194",
+      "versionCode": 31100,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.194/MacworkTV-Live-v10.194.apk",
       "apkSize": 93801524,
-      "notes": "v10.193: NFL Game Leaders is now its own slide (TV & mobile) showing 1 passing, 2 rushing and 4 receiving leaders pooled from both teams, each with the team logo next to the player's name on the 2-line entry. Betting slide: Quarter Scoring now sits right below Win Probability. TV sidebar: a theme-accent outline shows when the sidebar is active for D-pad slide navigation, and pressing RIGHT again on the last slide leaves the sidebar and moves to the player window controls."
+      "notes": "v10.194: Scoring Summary now appears directly under Last Plays on the same slide (TV & mobile), and the Injuries slide is shown only before the game starts (pregame) - it is hidden once the game is live or finished."
     }
   ]
 }

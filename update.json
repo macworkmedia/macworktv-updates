@@ -1,18 +1,18 @@
 {
-  "versionCode": 30500,
-  "versionName": "10.188",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.188/MacworkTV-Live-v10.188.apk",
-  "apkSize": 93789236,
-  "notes": "v10.188: NFL RedZone upgrades (TV & mobile) \u2014 dynamic WEEK __ last week's stats leaders followed by grouped Upcoming Games (THU, SAT, SUN (noon), SUN (late), SNF, MNF) with bundled logos, live team colors, TV networks, records, betting lines, and clean spacing; added Season Leaders by Position (QB/RB/WR/TE) on non-Sundays only so Sundays stay focused on live RedZone data.",
+  "versionCode": 30600,
+  "versionName": "10.189",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.189/MacworkTV-Live-v10.189.apk",
+  "apkSize": 93793332,
+  "notes": "v10.189: NFL RedZone Season Leaders by Position (TV & mobile, non-Sundays only) now has one slide per position with more players (QB 20, RB 25, WR 30, TE 15), multi-stat columns (QB YDS/TD/INT, RB CAR/YDS/TD/REC, WR/TE REC/YDS/TD) and FPTS as the last column, sorted by FPTS, with team logos and team-color accents.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.188 - Current release",
-      "versionName": "10.188",
-      "versionCode": 30500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.188/MacworkTV-Live-v10.188.apk",
-      "apkSize": 93789236,
-      "notes": "v10.188: NFL RedZone upgrades (TV & mobile) \u2014 dynamic WEEK __ last week's stats leaders followed by grouped Upcoming Games (THU, SAT, SUN (noon), SUN (late), SNF, MNF) with bundled logos, live team colors, TV networks, records, betting lines, and clean spacing; added Season Leaders by Position (QB/RB/WR/TE) on non-Sundays only so Sundays stay focused on live RedZone data."
+      "label": "v10.189 - Current release",
+      "versionName": "10.189",
+      "versionCode": 30600,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.189/MacworkTV-Live-v10.189.apk",
+      "apkSize": 93793332,
+      "notes": "v10.189: NFL RedZone Season Leaders by Position (TV & mobile, non-Sundays only) now has one slide per position with more players (QB 20, RB 25, WR 30, TE 15), multi-stat columns (QB YDS/TD/INT, RB CAR/YDS/TD/REC, WR/TE REC/YDS/TD) and FPTS as the last column, sorted by FPTS, with team logos and team-color accents."
     }
   ]
 }

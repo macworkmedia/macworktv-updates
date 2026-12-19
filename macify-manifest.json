@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "selfUpdate": {
-    "versionCode": 110,
-    "versionName": "1.1.0",
-    "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/macify-v1.1.0/BlackBoxForge-v1.1.0.apk",
-    "apkSize": 370055,
-    "sha256": "8f1d62efbbf293e27b6a7cdb9e30765f769460b750d715c850565562b3e92e9e",
-    "package": "com.blackboxforge.app",
-    "notes": "BlackBox Forge v1.1.0: rebrand of MAC-ify with the official BlackBox Forge icon and TV banner, obsidian forge theme with molten-amber D-pad focus and Google TV quad-color accent bar, header with device model / Android version / IP and local ADB status. Customer Mode: Quick Clean RAM, Install/Update MacworkTV Live, Play Store companion apps. Bench / Admin Mode (PIN): Core Google TV Optimizer (ADB helper, Device Renamer incl. custom name, System Tweaks, Smart Debloater with Netflix protected, Launcher Switcher) and Profile #1: MacworkTV (MacworkTV Live, companion apps, Wolf Launcher & Backup slot). New package ID com.blackboxforge.app, so it installs alongside MAC-ify v1.0.0 rather than updating it."
+    "versionCode": 1001,
+    "versionName": "1.001",
+    "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/forgelauncher-v1.001/ForgeLauncher-v1.001.apk",
+    "apkSize": 427398,
+    "sha256": "2621219308990f93655ecd31eb39d0566d290ea9fbdf043195adf8c30fe4d502",
+    "package": "com.forgelauncher.app",
+    "notes": "Forge Launcher v1.001 (com.forgelauncher.app, versionCode 1001): Native Google TV / Android TV HOME launcher, universal ADB launcher takeover (Onn/Chromecast/Shield/Sony/TCL/Hisense/Fire TV), customizable top toolbar (date/clock formats + focusable Wi-Fi & Bluetooth buttons), wallpaper & logo branding studio with on-device JPG background remover, drop shadow & outline FX, post-layout logo placement, cold-boot animated splash screen, categorized app deployment builder, Profile Code save/load with Google Drive & Dropbox share-link normalization, and pre-wired MACWORK profile."
   },
   "macworkTvLive": {
     "package": "com.macworkmedia.macworktvlive",

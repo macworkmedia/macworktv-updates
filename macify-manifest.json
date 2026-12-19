@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "selfUpdate": {
+    "versionCode": 100,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/macify-v1.0.0/MAC-ify-v1.0.0.apk",
+    "notes": "MAC-ify v1.0.0: first release. Customer Mode + PIN-protected Admin / Bench Mode, local ADB engine, MacworkTV Live installer, recommended apps, debloater (Netflix protected), device renamer, launcher switcher."
+  },
+  "macworkTvLive": {
+    "package": "com.macworkmedia.macworktvlive",
+    "updateJson": "https://app.macwork.tv/update.json"
+  },
+  "launcher": {
+    "name": "Macwork Launcher",
+    "package": "com.wolf.firelauncher",
+    "apkUrl": ""
+  },
+  "wolfBackup": {
+    "zipUrl": "",
+    "targetPath": "/sdcard/WOLF BACKUP"
+  },
+  "apps": [
+    { "id": "plex", "name": "Plex", "package": "com.plexapp.android", "playId": "com.plexapp.android", "apkUrl": "" },
+    { "id": "ipvanish", "name": "IPVanish", "package": "com.ixolit.ipvanish", "playId": "com.ixolit.ipvanish", "apkUrl": "" },
+    { "id": "speedtest", "name": "Analiti Speed Test", "package": "com.analiti.fastest.android", "playId": "com.analiti.fastest.android", "apkUrl": "" },
+    { "id": "browser", "name": "TV Bro Browser", "package": "com.phlox.tvwebbrowser", "playId": "com.phlox.tvwebbrowser", "apkUrl": "" },
+    { "id": "downloader", "name": "Downloader", "package": "com.esaba.downloader", "playId": "com.esaba.downloader", "apkUrl": "" },
+    { "id": "xplore", "name": "X-Plore File Manager", "package": "com.lonelycatgames.Xplore", "playId": "com.lonelycatgames.Xplore", "apkUrl": "" }
+  ]
+}

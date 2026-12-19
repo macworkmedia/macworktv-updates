@@ -1,10 +1,13 @@
 {
   "schema": 1,
   "selfUpdate": {
-    "versionCode": 100,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/macify-v1.0.0/MAC-ify-v1.0.0.apk",
-    "notes": "MAC-ify v1.0.0: first release. Customer Mode + PIN-protected Admin / Bench Mode, local ADB engine, MacworkTV Live installer, recommended apps, debloater (Netflix protected), device renamer, launcher switcher."
+    "versionCode": 110,
+    "versionName": "1.1.0",
+    "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/macify-v1.1.0/BlackBoxForge-v1.1.0.apk",
+    "apkSize": 370055,
+    "sha256": "8f1d62efbbf293e27b6a7cdb9e30765f769460b750d715c850565562b3e92e9e",
+    "package": "com.blackboxforge.app",
+    "notes": "BlackBox Forge v1.1.0: rebrand of MAC-ify with the official BlackBox Forge icon and TV banner, obsidian forge theme with molten-amber D-pad focus and Google TV quad-color accent bar, header with device model / Android version / IP and local ADB status. Customer Mode: Quick Clean RAM, Install/Update MacworkTV Live, Play Store companion apps. Bench / Admin Mode (PIN): Core Google TV Optimizer (ADB helper, Device Renamer incl. custom name, System Tweaks, Smart Debloater with Netflix protected, Launcher Switcher) and Profile #1: MacworkTV (MacworkTV Live, companion apps, Wolf Launcher & Backup slot). New package ID com.blackboxforge.app, so it installs alongside MAC-ify v1.0.0 rather than updating it."
   },
   "macworkTvLive": {
     "package": "com.macworkmedia.macworktvlive",
@@ -20,11 +23,47 @@
     "targetPath": "/sdcard/WOLF BACKUP"
   },
   "apps": [
-    { "id": "plex", "name": "Plex", "package": "com.plexapp.android", "playId": "com.plexapp.android", "apkUrl": "" },
-    { "id": "ipvanish", "name": "IPVanish", "package": "com.ixolit.ipvanish", "playId": "com.ixolit.ipvanish", "apkUrl": "" },
-    { "id": "speedtest", "name": "Analiti Speed Test", "package": "com.analiti.fastest.android", "playId": "com.analiti.fastest.android", "apkUrl": "" },
-    { "id": "browser", "name": "TV Bro Browser", "package": "com.phlox.tvwebbrowser", "playId": "com.phlox.tvwebbrowser", "apkUrl": "" },
-    { "id": "downloader", "name": "Downloader", "package": "com.esaba.downloader", "playId": "com.esaba.downloader", "apkUrl": "" },
-    { "id": "xplore", "name": "X-Plore File Manager", "package": "com.lonelycatgames.Xplore", "playId": "com.lonelycatgames.Xplore", "apkUrl": "" }
+    {
+      "id": "plex",
+      "name": "Plex",
+      "package": "com.plexapp.android",
+      "playId": "com.plexapp.android",
+      "apkUrl": ""
+    },
+    {
+      "id": "ipvanish",
+      "name": "IPVanish",
+      "package": "com.ixolit.ipvanish",
+      "playId": "com.ixolit.ipvanish",
+      "apkUrl": ""
+    },
+    {
+      "id": "speedtest",
+      "name": "Analiti Speed Test",
+      "package": "com.analiti.fastest.android",
+      "playId": "com.analiti.fastest.android",
+      "apkUrl": ""
+    },
+    {
+      "id": "browser",
+      "name": "TV Bro Browser",
+      "package": "com.phlox.tvwebbrowser",
+      "playId": "com.phlox.tvwebbrowser",
+      "apkUrl": ""
+    },
+    {
+      "id": "downloader",
+      "name": "Downloader",
+      "package": "com.esaba.downloader",
+      "playId": "com.esaba.downloader",
+      "apkUrl": ""
+    },
+    {
+      "id": "xplore",
+      "name": "X-Plore File Manager",
+      "package": "com.lonelycatgames.Xplore",
+      "playId": "com.lonelycatgames.Xplore",
+      "apkUrl": ""
+    }
   ]
 }

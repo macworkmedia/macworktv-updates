@@ -1,18 +1,18 @@
 {
-  "versionCode": 31501,
-  "versionName": "10.199",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.199/MacworkTV-Live-v10.199.apk",
+  "versionCode": 31502,
+  "versionName": "10.200",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.200/MacworkTV-Live-v10.200.apk",
   "apkSize": 93809716,
-  "notes": "v10.199: MacStats sidebar now supports Left or Right screen placement (in Sidebar settings, TV & mobile), with D-pad slide scrolling & focus outline matched to the docked side (infinitely scroll away from player, exit to player controls after last slide toward player), and D-pad Up from the sidebar jumps to the Ticker when ON or shows a quick Ticker ON pill toggle when OFF. Fixed Playlist & EPG auto-updater reliably firing on app launch, and added top-of-screen 'UPDATING PLAYLIST...' / 'UPDATING EPG...' status in the exact same spot & font as 'UPDATE AVAILABLE'. TV & mobile.",
+  "notes": "v10.200: The SIDEBAR: LEFT | RIGHT option in MacStats Sidebar settings now sits directly above the SIDEBAR | OVERLAY | OFF row so it is visible and easy to tap in mobile mode (portrait & landscape) and reachable by D-pad on TV. The FONT: label now uses the same Bebas font and 20sp size as OPACITY, WIDTH, FONT SIZE and COLORS. TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.199 - Current release",
-      "versionName": "10.199",
-      "versionCode": 31501,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.199/MacworkTV-Live-v10.199.apk",
+      "label": "v10.200 - Current release",
+      "versionName": "10.200",
+      "versionCode": 31502,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.200/MacworkTV-Live-v10.200.apk",
       "apkSize": 93809716,
-      "notes": "v10.199: MacStats sidebar now supports Left or Right screen placement (in Sidebar settings, TV & mobile), with D-pad slide scrolling & focus outline matched to the docked side (infinitely scroll away from player, exit to player controls after last slide toward player), and D-pad Up from the sidebar jumps to the Ticker when ON or shows a quick Ticker ON pill toggle when OFF. Fixed Playlist & EPG auto-updater reliably firing on app launch, and added top-of-screen 'UPDATING PLAYLIST...' / 'UPDATING EPG...' status in the exact same spot & font as 'UPDATE AVAILABLE'. TV & mobile."
+      "notes": "v10.200: The SIDEBAR: LEFT | RIGHT option in MacStats Sidebar settings now sits directly above the SIDEBAR | OVERLAY | OFF row so it is visible and easy to tap in mobile mode (portrait & landscape) and reachable by D-pad on TV. The FONT: label now uses the same Bebas font and 20sp size as OPACITY, WIDTH, FONT SIZE and COLORS. TV & mobile."
     }
   ]
 }

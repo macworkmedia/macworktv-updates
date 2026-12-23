@@ -1,18 +1,18 @@
 {
-  "versionCode": 31500,
-  "versionName": "10.198",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.198/MacworkTV-Live-v10.198.apk",
-  "apkSize": 93805620,
-  "notes": "v10.198: On the team standings slides (e.g. \"Rockets - AWAY STANDINGS\"), the slide's own team row is now highlighted in every standings table on that slide (Division and Conference) with a translucent fill of your theme accent color, so you can easily see where the team stands. Matching works by team abbreviation or name across sports. TV & mobile.",
+  "versionCode": 31501,
+  "versionName": "10.199",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.199/MacworkTV-Live-v10.199.apk",
+  "apkSize": 93809716,
+  "notes": "v10.199: MacStats sidebar now supports Left or Right screen placement (in Sidebar settings, TV & mobile), with D-pad slide scrolling & focus outline matched to the docked side (infinitely scroll away from player, exit to player controls after last slide toward player), and D-pad Up from the sidebar jumps to the Ticker when ON or shows a quick Ticker ON pill toggle when OFF. Fixed Playlist & EPG auto-updater reliably firing on app launch, and added top-of-screen 'UPDATING PLAYLIST...' / 'UPDATING EPG...' status in the exact same spot & font as 'UPDATE AVAILABLE'. TV & mobile.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.198 - Current release",
-      "versionName": "10.198",
-      "versionCode": 31500,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.198/MacworkTV-Live-v10.198.apk",
-      "apkSize": 93805620,
-      "notes": "v10.198: On the team standings slides (e.g. \"Rockets - AWAY STANDINGS\"), the slide's own team row is now highlighted in every standings table on that slide (Division and Conference) with a translucent fill of your theme accent color, so you can easily see where the team stands. Matching works by team abbreviation or name across sports. TV & mobile."
+      "label": "v10.199 - Current release",
+      "versionName": "10.199",
+      "versionCode": 31501,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.199/MacworkTV-Live-v10.199.apk",
+      "apkSize": 93809716,
+      "notes": "v10.199: MacStats sidebar now supports Left or Right screen placement (in Sidebar settings, TV & mobile), with D-pad slide scrolling & focus outline matched to the docked side (infinitely scroll away from player, exit to player controls after last slide toward player), and D-pad Up from the sidebar jumps to the Ticker when ON or shows a quick Ticker ON pill toggle when OFF. Fixed Playlist & EPG auto-updater reliably firing on app launch, and added top-of-screen 'UPDATING PLAYLIST...' / 'UPDATING EPG...' status in the exact same spot & font as 'UPDATE AVAILABLE'. TV & mobile."
     }
   ]
 }

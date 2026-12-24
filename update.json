@@ -1,18 +1,18 @@
 {
-  "versionCode": 31509,
-  "versionName": "10.207",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.207/MacworkTV-Live-v10.207.apk",
-  "apkSize": 93813812,
-  "notes": "v10.207 (mobile mode only): Fixes v10.206 so the Live TV categories screen with channel tiles actually shows category names 10% smaller and channel names 20% smaller. Live TV player channel list names stay 10% larger. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
+  "versionCode": 31510,
+  "versionName": "10.208",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.208/MacworkTV-Live-v10.208.apk",
+  "apkSize": 93809716,
+  "notes": "v10.208 (mobile mode only): On the Live TV player channel list, channel names are 15% larger than the size shown before v10.206. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.207 - Current release",
-      "versionName": "10.207",
-      "versionCode": 31509,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.207/MacworkTV-Live-v10.207.apk",
-      "apkSize": 93813812,
-      "notes": "v10.207 (mobile mode only): Fixes v10.206 so the Live TV categories screen with channel tiles actually shows category names 10% smaller and channel names 20% smaller. Live TV player channel list names stay 10% larger. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
+      "label": "v10.208 - Current release",
+      "versionName": "10.208",
+      "versionCode": 31510,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.208/MacworkTV-Live-v10.208.apk",
+      "apkSize": 93809716,
+      "notes": "v10.208 (mobile mode only): On the Live TV player channel list, channel names are 15% larger than the size shown before v10.206. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
     }
   ]
 }

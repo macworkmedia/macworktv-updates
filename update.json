@@ -1,18 +1,18 @@
 {
-  "versionCode": 31507,
-  "versionName": "10.205",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.205/MacworkTV-Live-v10.205.apk",
+  "versionCode": 31508,
+  "versionName": "10.206",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.206/MacworkTV-Live-v10.206.apk",
   "apkSize": 93809716,
-  "notes": "v10.205: The channel name default font is now Michroma in both TV and mobile mode. In TV mode only, the default channel name (channel guide) font size is 95% and the default TV guide font size is 90%; mobile font sizes are unchanged. Category and TV guide fonts were already Michroma by default. Not device-tested on physical hardware or emulator.",
+  "notes": "v10.206 (mobile mode only): On the Live TV player channel list, channel names are 10% larger. On the Live TV categories screen with channel tiles, category names are 10% smaller and channel names are 20% smaller. These apply on top of your CUSTOMIZE font size settings, which still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.205 - Current release",
-      "versionName": "10.205",
-      "versionCode": 31507,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.205/MacworkTV-Live-v10.205.apk",
+      "label": "v10.206 - Current release",
+      "versionName": "10.206",
+      "versionCode": 31508,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.206/MacworkTV-Live-v10.206.apk",
       "apkSize": 93809716,
-      "notes": "v10.205: The channel name default font is now Michroma in both TV and mobile mode. In TV mode only, the default channel name (channel guide) font size is 95% and the default TV guide font size is 90%; mobile font sizes are unchanged. Category and TV guide fonts were already Michroma by default. Not device-tested on physical hardware or emulator."
+      "notes": "v10.206 (mobile mode only): On the Live TV player channel list, channel names are 10% larger. On the Live TV categories screen with channel tiles, category names are 10% smaller and channel names are 20% smaller. These apply on top of your CUSTOMIZE font size settings, which still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
     }
   ]
 }

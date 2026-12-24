@@ -1,18 +1,18 @@
 {
-  "versionCode": 31504,
-  "versionName": "10.202",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.202/MacworkTV-Live-v10.202.apk",
+  "versionCode": 31505,
+  "versionName": "10.203",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.203/MacworkTV-Live-v10.203.apk",
   "apkSize": 93809716,
-  "notes": "v10.202: The mobile channel guide now shows the official wide MacStats logo instead of the letters \"MS\", the same as the TV guide. TV & mobile. Not device-tested on physical hardware.",
+  "notes": "v10.203: Movies and Series are removed from the screens you can reach. The top UPDATE AVAILABLE / UPDATING PLAYLIST / EPG notices now show only on the dashboard and Live TV players (TV and mobile), no longer on the Movies/Series player. The refresh menu item now reads \"Refresh Channels\" and the playlist import progress text reads \"Inserting Channels\". Not device-tested on physical hardware.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.202 - Current release",
-      "versionName": "10.202",
-      "versionCode": 31504,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.202/MacworkTV-Live-v10.202.apk",
+      "label": "v10.203 - Current release",
+      "versionName": "10.203",
+      "versionCode": 31505,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.203/MacworkTV-Live-v10.203.apk",
       "apkSize": 93809716,
-      "notes": "v10.202: The mobile channel guide now shows the official wide MacStats logo instead of the letters \"MS\", the same as the TV guide. TV & mobile. Not device-tested on physical hardware."
+      "notes": "v10.203: Movies and Series are removed from the screens you can reach. The top UPDATE AVAILABLE / UPDATING PLAYLIST / EPG notices now show only on the dashboard and Live TV players (TV and mobile), no longer on the Movies/Series player. The refresh menu item now reads \"Refresh Channels\" and the playlist import progress text reads \"Inserting Channels\". Not device-tested on physical hardware."
     }
   ]
 }

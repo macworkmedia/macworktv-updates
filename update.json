@@ -1,18 +1,18 @@
 {
-  "versionCode": 31503,
-  "versionName": "10.201",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.201/MacworkTV-Live-v10.201.apk",
+  "versionCode": 31504,
+  "versionName": "10.202",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.202/MacworkTV-Live-v10.202.apk",
   "apkSize": 93809716,
-  "notes": "v10.201: Mobile mode now gets the MacStats TV features: full-height slides and pagination, top matchup header with team logos, NBA/CBB pregame 7-slide deck, combined live slides, NHL one team per slide, full-height pregame INJURIES and BETTING, the LOADING screen with matchup and wide logo, and smaller FPTS decimals. The UPDATE AVAILABLE notice and the UPDATING PLAYLIST / EPG status now also show at the top of the mobile Live TV player. TV Guide program text on mobile now uses the larger TV size (your guide font-size setting still applies). The MacStats overlay, offer popup, sidebar text and settings panel spacing on mobile now use the TV sizing (long-press to drag the overlay on phones is unchanged). New TICKER: ON | OFF row in the MacStats Sidebar and Overlay settings, and the settings panel scrolls so no row is cut off on short phone screens. TV & mobile. Not device-tested on physical hardware.",
+  "notes": "v10.202: The mobile channel guide now shows the official wide MacStats logo instead of the letters \"MS\", the same as the TV guide. TV & mobile. Not device-tested on physical hardware.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.201 - Current release",
-      "versionName": "10.201",
-      "versionCode": 31503,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.201/MacworkTV-Live-v10.201.apk",
+      "label": "v10.202 - Current release",
+      "versionName": "10.202",
+      "versionCode": 31504,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.202/MacworkTV-Live-v10.202.apk",
       "apkSize": 93809716,
-      "notes": "v10.201: Mobile mode now gets the MacStats TV features: full-height slides and pagination, top matchup header with team logos, NBA/CBB pregame 7-slide deck, combined live slides, NHL one team per slide, full-height pregame INJURIES and BETTING, the LOADING screen with matchup and wide logo, and smaller FPTS decimals. The UPDATE AVAILABLE notice and the UPDATING PLAYLIST / EPG status now also show at the top of the mobile Live TV player. TV Guide program text on mobile now uses the larger TV size (your guide font-size setting still applies). The MacStats overlay, offer popup, sidebar text and settings panel spacing on mobile now use the TV sizing (long-press to drag the overlay on phones is unchanged). New TICKER: ON | OFF row in the MacStats Sidebar and Overlay settings, and the settings panel scrolls so no row is cut off on short phone screens. TV & mobile. Not device-tested on physical hardware."
+      "notes": "v10.202: The mobile channel guide now shows the official wide MacStats logo instead of the letters \"MS\", the same as the TV guide. TV & mobile. Not device-tested on physical hardware."
     }
   ]
 }

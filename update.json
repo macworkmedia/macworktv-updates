@@ -1,18 +1,18 @@
 {
-  "versionCode": 31510,
-  "versionName": "10.208",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.208/MacworkTV-Live-v10.208.apk",
+  "versionCode": 31511,
+  "versionName": "10.209",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.209/MacworkTV-Live-v10.209.apk",
   "apkSize": 93809716,
-  "notes": "v10.208 (mobile mode only): On the Live TV player channel list, channel names are 15% larger than the size shown before v10.206. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
+  "notes": "v10.209 (mobile mode only): On the Live TV player channel list, channel names are another 10% larger than in v10.208. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.208 - Current release",
-      "versionName": "10.208",
-      "versionCode": 31510,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.208/MacworkTV-Live-v10.208.apk",
+      "label": "v10.209 - Current release",
+      "versionName": "10.209",
+      "versionCode": 31511,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.209/MacworkTV-Live-v10.209.apk",
       "apkSize": 93809716,
-      "notes": "v10.208 (mobile mode only): On the Live TV player channel list, channel names are 15% larger than the size shown before v10.206. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
+      "notes": "v10.209 (mobile mode only): On the Live TV player channel list, channel names are another 10% larger than in v10.208. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
     }
   ]
 }

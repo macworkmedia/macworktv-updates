@@ -1,18 +1,18 @@
 {
-  "versionCode": 31506,
-  "versionName": "10.204",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.204/MacworkTV-Live-v10.204.apk",
+  "versionCode": 31507,
+  "versionName": "10.205",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.205/MacworkTV-Live-v10.205.apk",
   "apkSize": 93809716,
-  "notes": "v10.204: The MacStats ticker no longer falsely says NO GAMES SELECTED after games are picked; while scores are loading it shows the wide MacStats logo + \"Loading Games\". Tapping the \"TICKER OFF - TURN ON\" pill now opens the game picker. NBA/CBB live box scores give the PLAYER column more width by tightening the stat columns and their gaps. Not device-tested on physical hardware.",
+  "notes": "v10.205: The channel name default font is now Michroma in both TV and mobile mode. In TV mode only, the default channel name (channel guide) font size is 95% and the default TV guide font size is 90%; mobile font sizes are unchanged. Category and TV guide fonts were already Michroma by default. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.204 - Current release",
-      "versionName": "10.204",
-      "versionCode": 31506,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.204/MacworkTV-Live-v10.204.apk",
+      "label": "v10.205 - Current release",
+      "versionName": "10.205",
+      "versionCode": 31507,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.205/MacworkTV-Live-v10.205.apk",
       "apkSize": 93809716,
-      "notes": "v10.204: The MacStats ticker no longer falsely says NO GAMES SELECTED after games are picked; while scores are loading it shows the wide MacStats logo + \"Loading Games\". Tapping the \"TICKER OFF - TURN ON\" pill now opens the game picker. NBA/CBB live box scores give the PLAYER column more width by tightening the stat columns and their gaps. Not device-tested on physical hardware."
+      "notes": "v10.205: The channel name default font is now Michroma in both TV and mobile mode. In TV mode only, the default channel name (channel guide) font size is 95% and the default TV guide font size is 90%; mobile font sizes are unchanged. Category and TV guide fonts were already Michroma by default. Not device-tested on physical hardware or emulator."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31505,
-  "versionName": "10.203",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.203/MacworkTV-Live-v10.203.apk",
+  "versionCode": 31506,
+  "versionName": "10.204",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.204/MacworkTV-Live-v10.204.apk",
   "apkSize": 93809716,
-  "notes": "v10.203: Movies and Series are removed from the screens you can reach. The top UPDATE AVAILABLE / UPDATING PLAYLIST / EPG notices now show only on the dashboard and Live TV players (TV and mobile), no longer on the Movies/Series player. The refresh menu item now reads \"Refresh Channels\" and the playlist import progress text reads \"Inserting Channels\". Not device-tested on physical hardware.",
+  "notes": "v10.204: The MacStats ticker no longer falsely says NO GAMES SELECTED after games are picked; while scores are loading it shows the wide MacStats logo + \"Loading Games\". Tapping the \"TICKER OFF - TURN ON\" pill now opens the game picker. NBA/CBB live box scores give the PLAYER column more width by tightening the stat columns and their gaps. Not device-tested on physical hardware.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.203 - Current release",
-      "versionName": "10.203",
-      "versionCode": 31505,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.203/MacworkTV-Live-v10.203.apk",
+      "label": "v10.204 - Current release",
+      "versionName": "10.204",
+      "versionCode": 31506,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.204/MacworkTV-Live-v10.204.apk",
       "apkSize": 93809716,
-      "notes": "v10.203: Movies and Series are removed from the screens you can reach. The top UPDATE AVAILABLE / UPDATING PLAYLIST / EPG notices now show only on the dashboard and Live TV players (TV and mobile), no longer on the Movies/Series player. The refresh menu item now reads \"Refresh Channels\" and the playlist import progress text reads \"Inserting Channels\". Not device-tested on physical hardware."
+      "notes": "v10.204: The MacStats ticker no longer falsely says NO GAMES SELECTED after games are picked; while scores are loading it shows the wide MacStats logo + \"Loading Games\". Tapping the \"TICKER OFF - TURN ON\" pill now opens the game picker. NBA/CBB live box scores give the PLAYER column more width by tightening the stat columns and their gaps. Not device-tested on physical hardware."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31511,
-  "versionName": "10.209",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.209/MacworkTV-Live-v10.209.apk",
-  "apkSize": 93809716,
-  "notes": "v10.209 (mobile mode only): On the Live TV player channel list, channel names are another 10% larger than in v10.208. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator.",
+  "versionCode": 31512,
+  "versionName": "10.210",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.210/MacworkTV-Live-v10.210.apk",
+  "apkSize": 93813812,
+  "notes": "v10.210 (TV and mobile): NFL MacStats standings use the full sidebar height, with larger text. The scoreboard and both team names are hidden on that NFL standings slide so the tables can start higher; the MACstats and LIVE STATS header stays. NFL Efficiency is drawn at the bottom of the Last Plays slide, and the separate Efficiency slide is removed. On a team-stats slide, only the team whose stats are shown is named, on a bar in that team's colors. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.209 - Current release",
-      "versionName": "10.209",
-      "versionCode": 31511,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.209/MacworkTV-Live-v10.209.apk",
-      "apkSize": 93809716,
-      "notes": "v10.209 (mobile mode only): On the Live TV player channel list, channel names are another 10% larger than in v10.208. The categories screen changes from v10.207 are kept. CUSTOMIZE font size settings still work. TV mode is unchanged. Not device-tested on physical hardware or emulator."
+      "label": "v10.210 - Current release",
+      "versionName": "10.210",
+      "versionCode": 31512,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.210/MacworkTV-Live-v10.210.apk",
+      "apkSize": 93813812,
+      "notes": "v10.210 (TV and mobile): NFL MacStats standings use the full sidebar height, with larger text. The scoreboard and both team names are hidden on that NFL standings slide so the tables can start higher; the MACstats and LIVE STATS header stays. NFL Efficiency is drawn at the bottom of the Last Plays slide, and the separate Efficiency slide is removed. On a team-stats slide, only the team whose stats are shown is named, on a bar in that team's colors. Not device-tested on physical hardware or emulator."
     }
   ]
 }

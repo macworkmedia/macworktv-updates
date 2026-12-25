@@ -1,18 +1,18 @@
 {
-  "versionCode": 31512,
-  "versionName": "10.210",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.210/MacworkTV-Live-v10.210.apk",
+  "versionCode": 31513,
+  "versionName": "10.211",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.211/MacworkTV-Live-v10.211.apk",
   "apkSize": 93813812,
-  "notes": "v10.210 (TV and mobile): NFL MacStats standings use the full sidebar height, with larger text. The scoreboard and both team names are hidden on that NFL standings slide so the tables can start higher; the MACstats and LIVE STATS header stays. NFL Efficiency is drawn at the bottom of the Last Plays slide, and the separate Efficiency slide is removed. On a team-stats slide, only the team whose stats are shown is named, on a bar in that team's colors. Not device-tested on physical hardware or emulator.",
+  "notes": "v10.211 (TV and mobile): While the ticker is loading, \"Loading Games\" uses Michroma, the same font as the rest of the app, and its bottom lines up with the bottom of the MACstats logo letters. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.210 - Current release",
-      "versionName": "10.210",
-      "versionCode": 31512,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.210/MacworkTV-Live-v10.210.apk",
+      "label": "v10.211 - Current release",
+      "versionName": "10.211",
+      "versionCode": 31513,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.211/MacworkTV-Live-v10.211.apk",
       "apkSize": 93813812,
-      "notes": "v10.210 (TV and mobile): NFL MacStats standings use the full sidebar height, with larger text. The scoreboard and both team names are hidden on that NFL standings slide so the tables can start higher; the MACstats and LIVE STATS header stays. NFL Efficiency is drawn at the bottom of the Last Plays slide, and the separate Efficiency slide is removed. On a team-stats slide, only the team whose stats are shown is named, on a bar in that team's colors. Not device-tested on physical hardware or emulator."
+      "notes": "v10.211 (TV and mobile): While the ticker is loading, \"Loading Games\" uses Michroma, the same font as the rest of the app, and its bottom lines up with the bottom of the MACstats logo letters. Not device-tested on physical hardware or emulator."
     }
   ]
 }

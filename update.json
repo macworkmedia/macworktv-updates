@@ -1,18 +1,18 @@
 {
-  "versionCode": 31513,
-  "versionName": "10.211",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.211/MacworkTV-Live-v10.211.apk",
+  "versionCode": 31514,
+  "versionName": "10.212",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.212/MacworkTV-Live-v10.212.apk",
   "apkSize": 93813812,
-  "notes": "v10.211 (TV and mobile): While the ticker is loading, \"Loading Games\" uses Michroma, the same font as the rest of the app, and its bottom lines up with the bottom of the MACstats logo letters. Not device-tested on physical hardware or emulator.",
+  "notes": "v10.212 (TV and mobile): Fixes the NFL MacStats sidebar regression from v10.210. The sidebar no longer falls into the top/bottom split, and the standings full-height scaling no longer applies to other slides that share the STDHDR marker. The single-team color bar stays limited to team-specific stats slides. NFL Efficiency stays at the bottom of Last Plays. The v10.211 Michroma Loading Games ticker change is kept. Not device-tested on physical hardware or emulator.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.211 - Current release",
-      "versionName": "10.211",
-      "versionCode": 31513,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.211/MacworkTV-Live-v10.211.apk",
+      "label": "v10.212 - Current release",
+      "versionName": "10.212",
+      "versionCode": 31514,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.212/MacworkTV-Live-v10.212.apk",
       "apkSize": 93813812,
-      "notes": "v10.211 (TV and mobile): While the ticker is loading, \"Loading Games\" uses Michroma, the same font as the rest of the app, and its bottom lines up with the bottom of the MACstats logo letters. Not device-tested on physical hardware or emulator."
+      "notes": "v10.212 (TV and mobile): Fixes the NFL MacStats sidebar regression from v10.210. The sidebar no longer falls into the top/bottom split, and the standings full-height scaling no longer applies to other slides that share the STDHDR marker. The single-team color bar stays limited to team-specific stats slides. NFL Efficiency stays at the bottom of Last Plays. The v10.211 Michroma Loading Games ticker change is kept. Not device-tested on physical hardware or emulator."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31515,
-  "versionName": "10.213",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.213/MacworkTV-Live-v10.213.apk",
+  "versionCode": 31516,
+  "versionName": "10.214",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.214/MacworkTV-Live-v10.214.apk",
   "apkSize": 93813812,
-  "notes": "v10.213 (TV and mobile): MacStats sidebar header is a centered MACstats logo, then the matchup score row with team logos, then the slide title and dots. The Broncos VS Bills text beside the logo is removed. The extra two-team name row is removed on shared slides; team-stats slides keep a single-team bar. Team bars center the name inside the bar and use the team primary fill with a secondary-color outline. Defense team headers use the same bar. Game Leaders logos are larger, about the player-name height. Last Plays, Scoring Summary, and Efficiency have extra spacing between sections. The NFL split-screen guard, Efficiency merge, and Michroma Loading Games ticker are kept. Not device-tested.",
+  "notes": "v10.214 (TV and mobile): The matchup score row on Mv151 slides such as Betting now uses the sidebar width, so it matches the team-stats slide: same size, centered, with both team logos. Other v10.213 sidebar header changes are kept. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.213 - Current release",
-      "versionName": "10.213",
-      "versionCode": 31515,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.213/MacworkTV-Live-v10.213.apk",
+      "label": "v10.214 - Current release",
+      "versionName": "10.214",
+      "versionCode": 31516,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.214/MacworkTV-Live-v10.214.apk",
       "apkSize": 93813812,
-      "notes": "v10.213 (TV and mobile): MacStats sidebar header is a centered MACstats logo, then the matchup score row with team logos, then the slide title and dots. The Broncos VS Bills text beside the logo is removed. The extra two-team name row is removed on shared slides; team-stats slides keep a single-team bar. Team bars center the name inside the bar and use the team primary fill with a secondary-color outline. Defense team headers use the same bar. Game Leaders logos are larger, about the player-name height. Last Plays, Scoring Summary, and Efficiency have extra spacing between sections. The NFL split-screen guard, Efficiency merge, and Michroma Loading Games ticker are kept. Not device-tested."
+      "notes": "v10.214 (TV and mobile): The matchup score row on Mv151 slides such as Betting now uses the sidebar width, so it matches the team-stats slide: same size, centered, with both team logos. Other v10.213 sidebar header changes are kept. Not device-tested."
     }
   ]
 }

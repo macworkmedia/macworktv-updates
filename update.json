@@ -1,18 +1,18 @@
 {
-  "versionCode": 31514,
-  "versionName": "10.212",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.212/MacworkTV-Live-v10.212.apk",
+  "versionCode": 31515,
+  "versionName": "10.213",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.213/MacworkTV-Live-v10.213.apk",
   "apkSize": 93813812,
-  "notes": "v10.212 (TV and mobile): Fixes the NFL MacStats sidebar regression from v10.210. The sidebar no longer falls into the top/bottom split, and the standings full-height scaling no longer applies to other slides that share the STDHDR marker. The single-team color bar stays limited to team-specific stats slides. NFL Efficiency stays at the bottom of Last Plays. The v10.211 Michroma Loading Games ticker change is kept. Not device-tested on physical hardware or emulator.",
+  "notes": "v10.213 (TV and mobile): MacStats sidebar header is a centered MACstats logo, then the matchup score row with team logos, then the slide title and dots. The Broncos VS Bills text beside the logo is removed. The extra two-team name row is removed on shared slides; team-stats slides keep a single-team bar. Team bars center the name inside the bar and use the team primary fill with a secondary-color outline. Defense team headers use the same bar. Game Leaders logos are larger, about the player-name height. Last Plays, Scoring Summary, and Efficiency have extra spacing between sections. The NFL split-screen guard, Efficiency merge, and Michroma Loading Games ticker are kept. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.212 - Current release",
-      "versionName": "10.212",
-      "versionCode": 31514,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.212/MacworkTV-Live-v10.212.apk",
+      "label": "v10.213 - Current release",
+      "versionName": "10.213",
+      "versionCode": 31515,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.213/MacworkTV-Live-v10.213.apk",
       "apkSize": 93813812,
-      "notes": "v10.212 (TV and mobile): Fixes the NFL MacStats sidebar regression from v10.210. The sidebar no longer falls into the top/bottom split, and the standings full-height scaling no longer applies to other slides that share the STDHDR marker. The single-team color bar stays limited to team-specific stats slides. NFL Efficiency stays at the bottom of Last Plays. The v10.211 Michroma Loading Games ticker change is kept. Not device-tested on physical hardware or emulator."
+      "notes": "v10.213 (TV and mobile): MacStats sidebar header is a centered MACstats logo, then the matchup score row with team logos, then the slide title and dots. The Broncos VS Bills text beside the logo is removed. The extra two-team name row is removed on shared slides; team-stats slides keep a single-team bar. Team bars center the name inside the bar and use the team primary fill with a secondary-color outline. Defense team headers use the same bar. Game Leaders logos are larger, about the player-name height. Last Plays, Scoring Summary, and Efficiency have extra spacing between sections. The NFL split-screen guard, Efficiency merge, and Michroma Loading Games ticker are kept. Not device-tested."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31516,
-  "versionName": "10.214",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.214/MacworkTV-Live-v10.214.apk",
+  "versionCode": 31517,
+  "versionName": "10.215",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.215/MacworkTV-Live-v10.215.apk",
   "apkSize": 93813812,
-  "notes": "v10.214 (TV and mobile): The matchup score row on Mv151 slides such as Betting now uses the sidebar width, so it matches the team-stats slide: same size, centered, with both team logos. Other v10.213 sidebar header changes are kept. Not device-tested.",
+  "notes": "v10.215 (TV and mobile): Game Leaders team logos next to each player are larger and vertically centered on the player-name line. Passing, Rushing, and Receiving groups are separated by extra vertical space. Other v10.214 behavior is unchanged. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.214 - Current release",
-      "versionName": "10.214",
-      "versionCode": 31516,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.214/MacworkTV-Live-v10.214.apk",
+      "label": "v10.215 - Current release",
+      "versionName": "10.215",
+      "versionCode": 31517,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.215/MacworkTV-Live-v10.215.apk",
       "apkSize": 93813812,
-      "notes": "v10.214 (TV and mobile): The matchup score row on Mv151 slides such as Betting now uses the sidebar width, so it matches the team-stats slide: same size, centered, with both team logos. Other v10.213 sidebar header changes are kept. Not device-tested."
+      "notes": "v10.215 (TV and mobile): Game Leaders team logos next to each player are larger and vertically centered on the player-name line. Passing, Rushing, and Receiving groups are separated by extra vertical space. Other v10.214 behavior is unchanged. Not device-tested."
     }
   ]
 }

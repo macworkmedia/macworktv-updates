@@ -1,18 +1,18 @@
 {
-  "versionCode": 31518,
-  "versionName": "10.216",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.216/MacworkTV-Live-v10.216.apk",
+  "versionCode": 31519,
+  "versionName": "10.217",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.217/MacworkTV-Live-v10.217.apk",
   "apkSize": 93813812,
-  "notes": "v10.216 (TV and mobile): Last Plays combo slide now has a full-row gap before Scoring Summary and before Efficiency. The earlier gap was added into the section header bar, so it did not show as space between sections. Other v10.215 behavior is unchanged. Not device-tested.",
+  "notes": "v10.217 (TV and mobile): The ticker loading state now shows the wide MACstats logo followed by \"Ticker Loading Games\", still in Michroma and bottom-aligned with the logo. On narrow screens the text shrinks only if the logo, gap, and text would not fit. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.216 - Current release",
-      "versionName": "10.216",
-      "versionCode": 31518,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.216/MacworkTV-Live-v10.216.apk",
+      "label": "v10.217 - Current release",
+      "versionName": "10.217",
+      "versionCode": 31519,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.217/MacworkTV-Live-v10.217.apk",
       "apkSize": 93813812,
-      "notes": "v10.216 (TV and mobile): Last Plays combo slide now has a full-row gap before Scoring Summary and before Efficiency. The earlier gap was added into the section header bar, so it did not show as space between sections. Other v10.215 behavior is unchanged. Not device-tested."
+      "notes": "v10.217 (TV and mobile): The ticker loading state now shows the wide MACstats logo followed by \"Ticker Loading Games\", still in Michroma and bottom-aligned with the logo. On narrow screens the text shrinks only if the logo, gap, and text would not fit. Not device-tested."
     }
   ]
 }

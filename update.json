@@ -1,18 +1,18 @@
 {
-  "versionCode": 31522,
-  "versionName": "10.220",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.220/MacworkTV-Live-v10.220.apk",
-  "apkSize": 93817908,
-  "notes": "v10.220 (TV and mobile): Drive Chart team logos are larger, about 1.55 times the field height and capped so rows do not overlap, and each logo sits in a dark rounded badge with a team-color outline. Ticker background and text colors now follow the MacStats sidebar color swatch, including the ticker color picker, which uses the same 26 sidebar swatches and writes the same sidebar color choice. Not device-tested.",
+  "versionCode": 31523,
+  "versionName": "10.221",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.221/MacworkTV-Live-v10.221.apk",
+  "apkSize": 93822004,
+  "notes": "v10.221 (TV and mobile): Drive Chart team logos no longer use the rounded box. The logo is drawn directly, centered in the left column on the field bar, and scaled from the visible logo pixels so transparent padding does not shrink it. A logo-shaped team-color drop shadow is drawn behind each logo. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.220 - Current release",
-      "versionName": "10.220",
-      "versionCode": 31522,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.220/MacworkTV-Live-v10.220.apk",
-      "apkSize": 93817908,
-      "notes": "v10.220 (TV and mobile): Drive Chart team logos are larger, about 1.55 times the field height and capped so rows do not overlap, and each logo sits in a dark rounded badge with a team-color outline. Ticker background and text colors now follow the MacStats sidebar color swatch, including the ticker color picker, which uses the same 26 sidebar swatches and writes the same sidebar color choice. Not device-tested."
+      "label": "v10.221 - Current release",
+      "versionName": "10.221",
+      "versionCode": 31523,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.221/MacworkTV-Live-v10.221.apk",
+      "apkSize": 93822004,
+      "notes": "v10.221 (TV and mobile): Drive Chart team logos no longer use the rounded box. The logo is drawn directly, centered in the left column on the field bar, and scaled from the visible logo pixels so transparent padding does not shrink it. A logo-shaped team-color drop shadow is drawn behind each logo. Not device-tested."
     }
   ]
 }

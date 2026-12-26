@@ -1,18 +1,18 @@
 {
-  "versionCode": 31533,
-  "versionName": "10.231",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.231/MacworkTV-Live-v10.231.apk",
-  "apkSize": 93826100,
-  "notes": "v10.231 (TV and mobile): Basketball MacStats team box score slides show players currently on the court with their names in the other color of the team swatch during live games. Not device-tested.",
+  "versionCode": 31534,
+  "versionName": "10.232",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.232/MacworkTV-Live-v10.232.apk",
+  "apkSize": 93830196,
+  "notes": "v10.232 (TV and mobile): Fixes basketball MacStats team box score on-court player name color. v10.231 set the color on a fallback draw path that normal slides never reach, so the names stayed the normal color. On-court players now use the other color of the team swatch during live games. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.231 - Current release",
-      "versionName": "10.231",
-      "versionCode": 31533,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.231/MacworkTV-Live-v10.231.apk",
-      "apkSize": 93826100,
-      "notes": "v10.231 (TV and mobile): Basketball MacStats team box score slides show players currently on the court with their names in the other color of the team swatch during live games. Not device-tested."
+      "label": "v10.232 - Current release",
+      "versionName": "10.232",
+      "versionCode": 31534,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.232/MacworkTV-Live-v10.232.apk",
+      "apkSize": 93830196,
+      "notes": "v10.232 (TV and mobile): Fixes basketball MacStats team box score on-court player name color. v10.231 set the color on a fallback draw path that normal slides never reach, so the names stayed the normal color. On-court players now use the other color of the team swatch during live games. Not device-tested."
     }
   ]
 }

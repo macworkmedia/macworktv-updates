@@ -1,18 +1,18 @@
 {
-  "versionCode": 31530,
-  "versionName": "10.228",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.228/MacworkTV-Live-v10.228.apk",
+  "versionCode": 31531,
+  "versionName": "10.229",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.229/MacworkTV-Live-v10.229.apk",
   "apkSize": 93826100,
-  "notes": "v10.228 (TV and mobile): RedZone Season Leaders TE rows show REC, YD, TD inline. Season Leaders column headers are removed except FPTS. RB stats are split onto two lines. Not device-tested.",
+  "notes": "v10.229 (TV and mobile): Restores RedZone MacStats after v10.228. Keeps Season Leaders TE inline REC, YD, TD, FPTS-only headers, and RB two-line stats. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.228 - Current release",
-      "versionName": "10.228",
-      "versionCode": 31530,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.228/MacworkTV-Live-v10.228.apk",
+      "label": "v10.229 - Current release",
+      "versionName": "10.229",
+      "versionCode": 31531,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.229/MacworkTV-Live-v10.229.apk",
       "apkSize": 93826100,
-      "notes": "v10.228 (TV and mobile): RedZone Season Leaders TE rows show REC, YD, TD inline. Season Leaders column headers are removed except FPTS. RB stats are split onto two lines. Not device-tested."
+      "notes": "v10.229 (TV and mobile): Restores RedZone MacStats after v10.228. Keeps Season Leaders TE inline REC, YD, TD, FPTS-only headers, and RB two-line stats. Not device-tested."
     }
   ]
 }

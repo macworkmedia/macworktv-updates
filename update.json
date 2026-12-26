@@ -1,18 +1,18 @@
 {
-  "versionCode": 31529,
-  "versionName": "10.227",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.227/MacworkTV-Live-v10.227.apk",
-  "apkSize": 93822004,
-  "notes": "v10.227 (TV and mobile): RedZone Season Leaders no longer scale up or stretch to fill the slide. The font stays at its normal size unless the rows or the left-to-right columns would not fit, and then it only shrinks. Not device-tested.",
+  "versionCode": 31530,
+  "versionName": "10.228",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.228/MacworkTV-Live-v10.228.apk",
+  "apkSize": 93826100,
+  "notes": "v10.228 (TV and mobile): RedZone Season Leaders TE rows show REC, YD, TD inline. Season Leaders column headers are removed except FPTS. RB stats are split onto two lines. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.227 - Current release",
-      "versionName": "10.227",
-      "versionCode": 31529,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.227/MacworkTV-Live-v10.227.apk",
-      "apkSize": 93822004,
-      "notes": "v10.227 (TV and mobile): RedZone Season Leaders no longer scale up or stretch to fill the slide. The font stays at its normal size unless the rows or the left-to-right columns would not fit, and then it only shrinks. Not device-tested."
+      "label": "v10.228 - Current release",
+      "versionName": "10.228",
+      "versionCode": 31530,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.228/MacworkTV-Live-v10.228.apk",
+      "apkSize": 93826100,
+      "notes": "v10.228 (TV and mobile): RedZone Season Leaders TE rows show REC, YD, TD inline. Season Leaders column headers are removed except FPTS. RB stats are split onto two lines. Not device-tested."
     }
   ]
 }

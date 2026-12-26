@@ -1,18 +1,18 @@
 {
-  "versionCode": 31519,
-  "versionName": "10.217",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.217/MacworkTV-Live-v10.217.apk",
-  "apkSize": 93813812,
-  "notes": "v10.217 (TV and mobile): The ticker loading state now shows the wide MACstats logo followed by \"Ticker Loading Games\", still in Michroma and bottom-aligned with the logo. On narrow screens the text shrinks only if the logo, gap, and text would not fit. Not device-tested.",
+  "versionCode": 31520,
+  "versionName": "10.218",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.218/MacworkTV-Live-v10.218.apk",
+  "apkSize": 93817908,
+  "notes": "v10.218 (TV and mobile): MacStats Drive Chart redesign. The play outcome (TOUCHDOWN, 41 YD FG, PUNT, INTERCEPTION, and similar) is drawn over the field bar, with interceptions, fumbles, punts, and other negative results in red. The left team abbreviation is replaced by the team logo, with the quarter and clock underneath. Drive text and the field progress bar use that drive team's colors, lifted when the color is too dark. The right side shows plays and yards only. A short key-play detail sits above the field bar. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.217 - Current release",
-      "versionName": "10.217",
-      "versionCode": 31519,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.217/MacworkTV-Live-v10.217.apk",
-      "apkSize": 93813812,
-      "notes": "v10.217 (TV and mobile): The ticker loading state now shows the wide MACstats logo followed by \"Ticker Loading Games\", still in Michroma and bottom-aligned with the logo. On narrow screens the text shrinks only if the logo, gap, and text would not fit. Not device-tested."
+      "label": "v10.218 - Current release",
+      "versionName": "10.218",
+      "versionCode": 31520,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.218/MacworkTV-Live-v10.218.apk",
+      "apkSize": 93817908,
+      "notes": "v10.218 (TV and mobile): MacStats Drive Chart redesign. The play outcome (TOUCHDOWN, 41 YD FG, PUNT, INTERCEPTION, and similar) is drawn over the field bar, with interceptions, fumbles, punts, and other negative results in red. The left team abbreviation is replaced by the team logo, with the quarter and clock underneath. Drive text and the field progress bar use that drive team's colors, lifted when the color is too dark. The right side shows plays and yards only. A short key-play detail sits above the field bar. Not device-tested."
     }
   ]
 }

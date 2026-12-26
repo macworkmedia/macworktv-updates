@@ -1,18 +1,18 @@
 {
-  "versionCode": 31525,
-  "versionName": "10.223",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.223/MacworkTV-Live-v10.223.apk",
+  "versionCode": 31526,
+  "versionName": "10.224",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.224/MacworkTV-Live-v10.224.apk",
   "apkSize": 93822004,
-  "notes": "v10.223 (TV and mobile): team logos across the app get the same logo-shaped team-color drop shadow as the Drive Chart. Existing logo sizes are unchanged. The Drive Chart keeps its v10.222 logo sizing and shadow. Not device-tested.",
+  "notes": "v10.224 (TV and mobile): restores team logos that disappeared in v10.223 outside the Drive Chart, and keeps the logo-shaped team-color drop shadow. Existing logo sizes are unchanged. The Drive Chart is unchanged. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.223 - Current release",
-      "versionName": "10.223",
-      "versionCode": 31525,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.223/MacworkTV-Live-v10.223.apk",
+      "label": "v10.224 - Current release",
+      "versionName": "10.224",
+      "versionCode": 31526,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.224/MacworkTV-Live-v10.224.apk",
       "apkSize": 93822004,
-      "notes": "v10.223 (TV and mobile): team logos across the app get the same logo-shaped team-color drop shadow as the Drive Chart. Existing logo sizes are unchanged. The Drive Chart keeps its v10.222 logo sizing and shadow. Not device-tested."
+      "notes": "v10.224 (TV and mobile): restores team logos that disappeared in v10.223 outside the Drive Chart, and keeps the logo-shaped team-color drop shadow. Existing logo sizes are unchanged. The Drive Chart is unchanged. Not device-tested."
     }
   ]
 }

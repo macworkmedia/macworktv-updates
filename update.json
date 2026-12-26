@@ -1,18 +1,18 @@
 {
-  "versionCode": 31520,
-  "versionName": "10.218",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.218/MacworkTV-Live-v10.218.apk",
+  "versionCode": 31521,
+  "versionName": "10.219",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.219/MacworkTV-Live-v10.219.apk",
   "apkSize": 93817908,
-  "notes": "v10.218 (TV and mobile): MacStats Drive Chart redesign. The play outcome (TOUCHDOWN, 41 YD FG, PUNT, INTERCEPTION, and similar) is drawn over the field bar, with interceptions, fumbles, punts, and other negative results in red. The left team abbreviation is replaced by the team logo, with the quarter and clock underneath. Drive text and the field progress bar use that drive team's colors, lifted when the color is too dark. The right side shows plays and yards only. A short key-play detail sits above the field bar. Not device-tested.",
+  "notes": "v10.219 (TV and mobile): Drive Chart layout. The field visual is centered between the team logo and the plays/yards text, with equal gaps on both sides. The field bar is about 2.3 times taller, and the outcome text inside it scales with the taller bar. The quarter and clock moved from under the logo to directly under the field, centered on the field. The left team logo is the same height as the field bar and is vertically centered with it. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.218 - Current release",
-      "versionName": "10.218",
-      "versionCode": 31520,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.218/MacworkTV-Live-v10.218.apk",
+      "label": "v10.219 - Current release",
+      "versionName": "10.219",
+      "versionCode": 31521,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.219/MacworkTV-Live-v10.219.apk",
       "apkSize": 93817908,
-      "notes": "v10.218 (TV and mobile): MacStats Drive Chart redesign. The play outcome (TOUCHDOWN, 41 YD FG, PUNT, INTERCEPTION, and similar) is drawn over the field bar, with interceptions, fumbles, punts, and other negative results in red. The left team abbreviation is replaced by the team logo, with the quarter and clock underneath. Drive text and the field progress bar use that drive team's colors, lifted when the color is too dark. The right side shows plays and yards only. A short key-play detail sits above the field bar. Not device-tested."
+      "notes": "v10.219 (TV and mobile): Drive Chart layout. The field visual is centered between the team logo and the plays/yards text, with equal gaps on both sides. The field bar is about 2.3 times taller, and the outcome text inside it scales with the taller bar. The quarter and clock moved from under the logo to directly under the field, centered on the field. The left team logo is the same height as the field bar and is vertically centered with it. Not device-tested."
     }
   ]
 }

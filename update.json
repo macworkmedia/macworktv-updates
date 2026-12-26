@@ -1,18 +1,18 @@
 {
-  "versionCode": 31532,
-  "versionName": "10.230",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.230/MacworkTV-Live-v10.230.apk",
+  "versionCode": 31533,
+  "versionName": "10.231",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.231/MacworkTV-Live-v10.231.apk",
   "apkSize": 93826100,
-  "notes": "v10.230 (TV and mobile): Touchdown ticker notification shows TOUCHDOWN (team) centered, then scrolls right-to-left like the ticker with the scoring team logo just left of the play details, followed by the score with each team logo beside its team. Not device-tested.",
+  "notes": "v10.231 (TV and mobile): Basketball MacStats team box score slides show players currently on the court with their names in the other color of the team swatch during live games. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.230 - Current release",
-      "versionName": "10.230",
-      "versionCode": 31532,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.230/MacworkTV-Live-v10.230.apk",
+      "label": "v10.231 - Current release",
+      "versionName": "10.231",
+      "versionCode": 31533,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.231/MacworkTV-Live-v10.231.apk",
       "apkSize": 93826100,
-      "notes": "v10.230 (TV and mobile): Touchdown ticker notification shows TOUCHDOWN (team) centered, then scrolls right-to-left like the ticker with the scoring team logo just left of the play details, followed by the score with each team logo beside its team. Not device-tested."
+      "notes": "v10.231 (TV and mobile): Basketball MacStats team box score slides show players currently on the court with their names in the other color of the team swatch during live games. Not device-tested."
     }
   ]
 }

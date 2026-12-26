@@ -1,18 +1,18 @@
 {
-  "versionCode": 31527,
-  "versionName": "10.225",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.225/MacworkTV-Live-v10.225.apk",
+  "versionCode": 31528,
+  "versionName": "10.226",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.226/MacworkTV-Live-v10.226.apk",
   "apkSize": 93822004,
-  "notes": "v10.225 (TV and mobile): RedZone Season Leaders by Position player names are left-aligned beside the team logo, and each of those slides scales so the rows fit the slide. Not device-tested.",
+  "notes": "v10.226 (TV and mobile): RedZone Week Leaders and Season Leaders put a comma between stats, for example 7 REC, 51 YD, 1 TD. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.225 - Current release",
-      "versionName": "10.225",
-      "versionCode": 31527,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.225/MacworkTV-Live-v10.225.apk",
+      "label": "v10.226 - Current release",
+      "versionName": "10.226",
+      "versionCode": 31528,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.226/MacworkTV-Live-v10.226.apk",
       "apkSize": 93822004,
-      "notes": "v10.225 (TV and mobile): RedZone Season Leaders by Position player names are left-aligned beside the team logo, and each of those slides scales so the rows fit the slide. Not device-tested."
+      "notes": "v10.226 (TV and mobile): RedZone Week Leaders and Season Leaders put a comma between stats, for example 7 REC, 51 YD, 1 TD. Not device-tested."
     }
   ]
 }

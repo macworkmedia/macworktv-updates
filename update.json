@@ -1,18 +1,18 @@
 {
-  "versionCode": 31524,
-  "versionName": "10.222",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.222/MacworkTV-Live-v10.222.apk",
+  "versionCode": 31525,
+  "versionName": "10.223",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.223/MacworkTV-Live-v10.223.apk",
   "apkSize": 93822004,
-  "notes": "v10.222 (TV and mobile): Drive Chart team logos are restored and keep the logo-shaped team-color drop shadow. All text on the Drive Chart uses Michroma in all caps, and the outcome over the field has a dark outline so it stays readable. Field progress uses each team's real primary color with a secondary-color outline. Not device-tested.",
+  "notes": "v10.223 (TV and mobile): team logos across the app get the same logo-shaped team-color drop shadow as the Drive Chart. Existing logo sizes are unchanged. The Drive Chart keeps its v10.222 logo sizing and shadow. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.222 - Current release",
-      "versionName": "10.222",
-      "versionCode": 31524,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.222/MacworkTV-Live-v10.222.apk",
+      "label": "v10.223 - Current release",
+      "versionName": "10.223",
+      "versionCode": 31525,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.223/MacworkTV-Live-v10.223.apk",
       "apkSize": 93822004,
-      "notes": "v10.222 (TV and mobile): Drive Chart team logos are restored and keep the logo-shaped team-color drop shadow. All text on the Drive Chart uses Michroma in all caps, and the outcome over the field has a dark outline so it stays readable. Field progress uses each team's real primary color with a secondary-color outline. Not device-tested."
+      "notes": "v10.223 (TV and mobile): team logos across the app get the same logo-shaped team-color drop shadow as the Drive Chart. Existing logo sizes are unchanged. The Drive Chart keeps its v10.222 logo sizing and shadow. Not device-tested."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31526,
-  "versionName": "10.224",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.224/MacworkTV-Live-v10.224.apk",
+  "versionCode": 31527,
+  "versionName": "10.225",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.225/MacworkTV-Live-v10.225.apk",
   "apkSize": 93822004,
-  "notes": "v10.224 (TV and mobile): restores team logos that disappeared in v10.223 outside the Drive Chart, and keeps the logo-shaped team-color drop shadow. Existing logo sizes are unchanged. The Drive Chart is unchanged. Not device-tested.",
+  "notes": "v10.225 (TV and mobile): RedZone Season Leaders by Position player names are left-aligned beside the team logo, and each of those slides scales so the rows fit the slide. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.224 - Current release",
-      "versionName": "10.224",
-      "versionCode": 31526,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.224/MacworkTV-Live-v10.224.apk",
+      "label": "v10.225 - Current release",
+      "versionName": "10.225",
+      "versionCode": 31527,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.225/MacworkTV-Live-v10.225.apk",
       "apkSize": 93822004,
-      "notes": "v10.224 (TV and mobile): restores team logos that disappeared in v10.223 outside the Drive Chart, and keeps the logo-shaped team-color drop shadow. Existing logo sizes are unchanged. The Drive Chart is unchanged. Not device-tested."
+      "notes": "v10.225 (TV and mobile): RedZone Season Leaders by Position player names are left-aligned beside the team logo, and each of those slides scales so the rows fit the slide. Not device-tested."
     }
   ]
 }

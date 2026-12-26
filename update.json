@@ -1,18 +1,18 @@
 {
-  "versionCode": 31528,
-  "versionName": "10.226",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.226/MacworkTV-Live-v10.226.apk",
+  "versionCode": 31529,
+  "versionName": "10.227",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.227/MacworkTV-Live-v10.227.apk",
   "apkSize": 93822004,
-  "notes": "v10.226 (TV and mobile): RedZone Week Leaders and Season Leaders put a comma between stats, for example 7 REC, 51 YD, 1 TD. Not device-tested.",
+  "notes": "v10.227 (TV and mobile): RedZone Season Leaders no longer scale up or stretch to fill the slide. The font stays at its normal size unless the rows or the left-to-right columns would not fit, and then it only shrinks. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.226 - Current release",
-      "versionName": "10.226",
-      "versionCode": 31528,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.226/MacworkTV-Live-v10.226.apk",
+      "label": "v10.227 - Current release",
+      "versionName": "10.227",
+      "versionCode": 31529,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.227/MacworkTV-Live-v10.227.apk",
       "apkSize": 93822004,
-      "notes": "v10.226 (TV and mobile): RedZone Week Leaders and Season Leaders put a comma between stats, for example 7 REC, 51 YD, 1 TD. Not device-tested."
+      "notes": "v10.227 (TV and mobile): RedZone Season Leaders no longer scale up or stretch to fill the slide. The font stays at its normal size unless the rows or the left-to-right columns would not fit, and then it only shrinks. Not device-tested."
     }
   ]
 }

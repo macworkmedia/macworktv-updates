@@ -1,18 +1,18 @@
 {
-  "versionCode": 31534,
-  "versionName": "10.232",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.232/MacworkTV-Live-v10.232.apk",
-  "apkSize": 93830196,
-  "notes": "v10.232 (TV and mobile): Fixes basketball MacStats team box score on-court player name color. v10.231 set the color on a fallback draw path that normal slides never reach, so the names stayed the normal color. On-court players now use the other color of the team swatch during live games. Not device-tested.",
+  "versionCode": 31535,
+  "versionName": "10.233",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.233/MacworkTV-Live-v10.233.apk",
+  "apkSize": 92875828,
+  "notes": "v10.233 (TV and mobile): Skips the first-run Mobile/TV chooser and starts in TV mode on a fresh install; a later General Settings choice is kept. Login username, password, and name use Michroma without all caps, on the carbon hex background, with the crimson ruby-rim logo and a slow liquid-metal wave under the logo. Main screen uses the carbon hex background, the gunmetal glass LIVE TV image, and the clean MULTI-VIEW image. LIVE TV and MULTI-VIEW tiles animate with the liquid-metal wave only while focused. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.232 - Current release",
-      "versionName": "10.232",
-      "versionCode": 31534,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.232/MacworkTV-Live-v10.232.apk",
-      "apkSize": 93830196,
-      "notes": "v10.232 (TV and mobile): Fixes basketball MacStats team box score on-court player name color. v10.231 set the color on a fallback draw path that normal slides never reach, so the names stayed the normal color. On-court players now use the other color of the team swatch during live games. Not device-tested."
+      "label": "v10.233 - Current release",
+      "versionName": "10.233",
+      "versionCode": 31535,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.233/MacworkTV-Live-v10.233.apk",
+      "apkSize": 92875828,
+      "notes": "v10.233 (TV and mobile): Skips the first-run Mobile/TV chooser and starts in TV mode on a fresh install; a later General Settings choice is kept. Login username, password, and name use Michroma without all caps, on the carbon hex background, with the crimson ruby-rim logo and a slow liquid-metal wave under the logo. Main screen uses the carbon hex background, the gunmetal glass LIVE TV image, and the clean MULTI-VIEW image. LIVE TV and MULTI-VIEW tiles animate with the liquid-metal wave only while focused. Not device-tested."
     }
   ]
 }

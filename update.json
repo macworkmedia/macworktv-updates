@@ -1,18 +1,18 @@
 {
-  "versionCode": 31537,
-  "versionName": "10.235",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.235/MacworkTV-Live-v10.235.apk",
+  "versionCode": 31538,
+  "versionName": "10.236",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.236/MacworkTV-Live-v10.236.apk",
   "apkSize": 94731316,
-  "notes": "v10.235 (TV and mobile): Fixes the black screen after splash in v10.234. The dashboard card shadow used two helper classes that were left out of that build, so the main screen crashed when it opened. Those classes are included now. Keeps the restored animated background and the other v10.234 fixes. Not device-tested.",
+  "notes": "v10.236 (TV and mobile): Removes the faint white rectangular overlay on the liquid metal of LIVE TV, MULTI-VIEW, and the login logo, and keeps the slow wave. Login username and password fields and their hints use Michroma, not italic and not forced uppercase. The LAST UPDATED label next to the refresh button uses Michroma. Card sizes are unchanged. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.235 - Current release",
-      "versionName": "10.235",
-      "versionCode": 31537,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.235/MacworkTV-Live-v10.235.apk",
+      "label": "v10.236 - Current release",
+      "versionName": "10.236",
+      "versionCode": 31538,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.236/MacworkTV-Live-v10.236.apk",
       "apkSize": 94731316,
-      "notes": "v10.235 (TV and mobile): Fixes the black screen after splash in v10.234. The dashboard card shadow used two helper classes that were left out of that build, so the main screen crashed when it opened. Those classes are included now. Keeps the restored animated background and the other v10.234 fixes. Not device-tested."
+      "notes": "v10.236 (TV and mobile): Removes the faint white rectangular overlay on the liquid metal of LIVE TV, MULTI-VIEW, and the login logo, and keeps the slow wave. Login username and password fields and their hints use Michroma, not italic and not forced uppercase. The LAST UPDATED label next to the refresh button uses Michroma. Card sizes are unchanged. Not device-tested."
     }
   ]
 }

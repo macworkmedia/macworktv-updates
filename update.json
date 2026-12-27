@@ -1,18 +1,18 @@
 {
-  "versionCode": 31549,
-  "versionName": "10.247",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.247/MacworkTV-Live-v10.247.apk",
+  "versionCode": 31550,
+  "versionName": "10.248",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.248/MacworkTV-Live-v10.248.apk",
   "apkSize": 95792331,
-  "notes": "v10.247 (TV and mobile): Sets top toolbar UPDATE AVAILABLE and sync status messages (UPDATING EPG..., UPDATING PLAYLIST..., etc.) to Michroma once at view creation while keeping their green color and layout untouched. Not device-tested.",
+  "notes": "v10.248 (TV and mobile): Unifies top date/time font size across all non-dashboard screens to match the main dashboard (9sp TV / 7.5sp mobile), hides the LIVE header on Live TV channel screens and moves green Michroma UPDATE AVAILABLE / EPG-playlist status next to the MacworkTV logo so it never overlaps date/time, and sets player screen channel name and resolution text to Michroma once at creation. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.247 - Current release",
-      "versionName": "10.247",
-      "versionCode": 31549,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.247/MacworkTV-Live-v10.247.apk",
+      "label": "v10.248 - Current release",
+      "versionName": "10.248",
+      "versionCode": 31550,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.248/MacworkTV-Live-v10.248.apk",
       "apkSize": 95792331,
-      "notes": "v10.247 (TV and mobile): Sets top toolbar UPDATE AVAILABLE and sync status messages (UPDATING EPG..., UPDATING PLAYLIST..., etc.) to Michroma once at view creation while keeping their green color and layout untouched. Not device-tested."
+      "notes": "v10.248 (TV and mobile): Unifies top date/time font size across all non-dashboard screens to match the main dashboard (9sp TV / 7.5sp mobile), hides the LIVE header on Live TV channel screens and moves green Michroma UPDATE AVAILABLE / EPG-playlist status next to the MacworkTV logo so it never overlaps date/time, and sets player screen channel name and resolution text to Michroma once at creation. Not device-tested."
     }
   ]
 }

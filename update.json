@@ -1,18 +1,18 @@
 {
-  "versionCode": 31541,
-  "versionName": "10.239",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.239/MacworkTV-Live-v10.239.apk",
+  "versionCode": 31542,
+  "versionName": "10.240",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.240/MacworkTV-Live-v10.240.apk",
   "apkSize": 95788235,
-  "notes": "v10.239 (TV and mobile): The animated crimson logo and liquid-metal background now fill the entire left login panel edge to edge, with square corners and no inner borders or seams. Includes all previous v10.238 changes. Not device-tested.",
+  "notes": "v10.240 (TV and mobile): Login fields use Michroma without resetting the font on every keystroke. The login wave animation runs at a lower frame rate and caches static drawing for smoother typing. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.239 - Current release",
-      "versionName": "10.239",
-      "versionCode": 31541,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.239/MacworkTV-Live-v10.239.apk",
+      "label": "v10.240 - Current release",
+      "versionName": "10.240",
+      "versionCode": 31542,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.240/MacworkTV-Live-v10.240.apk",
       "apkSize": 95788235,
-      "notes": "v10.239 (TV and mobile): The animated crimson logo and liquid-metal background now fill the entire left login panel edge to edge, with square corners and no inner borders or seams. Includes all previous v10.238 changes. Not device-tested."
+      "notes": "v10.240 (TV and mobile): Login fields use Michroma without resetting the font on every keystroke. The login wave animation runs at a lower frame rate and caches static drawing for smoother typing. Not device-tested."
     }
   ]
 }

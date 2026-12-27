@@ -1,18 +1,18 @@
 {
-  "versionCode": 31540,
-  "versionName": "10.238",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.238/MacworkTV-Live-v10.238.apk",
-  "apkSize": 94735412,
-  "notes": "v10.238 (TV and mobile): The crimson login logo and liquid-metal animation fill the entire left login panel. Username and password fields stay visible, keep Michroma after typing, and use white icons. Time, date, Master Search, expiration, LIVE TV, and MULTI-VIEW use Michroma. LIVE TV and MULTI-VIEW text has a drop shadow that is stronger when selected, and still turns green when selected. Not device-tested.",
+  "versionCode": 31541,
+  "versionName": "10.239",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.239/MacworkTV-Live-v10.239.apk",
+  "apkSize": 95788235,
+  "notes": "v10.239 (TV and mobile): The animated crimson logo and liquid-metal background now fill the entire left login panel edge to edge, with square corners and no inner borders or seams. Includes all previous v10.238 changes. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.238 - Current release",
-      "versionName": "10.238",
-      "versionCode": 31540,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.238/MacworkTV-Live-v10.238.apk",
-      "apkSize": 94735412,
-      "notes": "v10.238 (TV and mobile): The crimson login logo and liquid-metal animation fill the entire left login panel. Username and password fields stay visible, keep Michroma after typing, and use white icons. Time, date, Master Search, expiration, LIVE TV, and MULTI-VIEW use Michroma. LIVE TV and MULTI-VIEW text has a drop shadow that is stronger when selected, and still turns green when selected. Not device-tested."
+      "label": "v10.239 - Current release",
+      "versionName": "10.239",
+      "versionCode": 31541,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.239/MacworkTV-Live-v10.239.apk",
+      "apkSize": 95788235,
+      "notes": "v10.239 (TV and mobile): The animated crimson logo and liquid-metal background now fill the entire left login panel edge to edge, with square corners and no inner borders or seams. Includes all previous v10.238 changes. Not device-tested."
     }
   ]
 }

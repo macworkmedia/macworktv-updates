@@ -1,18 +1,18 @@
 {
-  "versionCode": 31538,
-  "versionName": "10.236",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.236/MacworkTV-Live-v10.236.apk",
+  "versionCode": 31539,
+  "versionName": "10.237",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.237/MacworkTV-Live-v10.237.apk",
   "apkSize": 94731316,
-  "notes": "v10.236 (TV and mobile): Removes the faint white rectangular overlay on the liquid metal of LIVE TV, MULTI-VIEW, and the login logo, and keeps the slow wave. Login username and password fields and their hints use Michroma, not italic and not forced uppercase. The LAST UPDATED label next to the refresh button uses Michroma. Card sizes are unchanged. Not device-tested.",
+  "notes": "v10.237 (TV and mobile): Fixes the crash on the main screen in v10.236. The LAST UPDATED font method was not public, so the dashboard could not call it. Keeps the v10.236 changes: no faint white overlay on the liquid metal, Michroma login fields, and Michroma LAST UPDATED. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.236 - Current release",
-      "versionName": "10.236",
-      "versionCode": 31538,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.236/MacworkTV-Live-v10.236.apk",
+      "label": "v10.237 - Current release",
+      "versionName": "10.237",
+      "versionCode": 31539,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.237/MacworkTV-Live-v10.237.apk",
       "apkSize": 94731316,
-      "notes": "v10.236 (TV and mobile): Removes the faint white rectangular overlay on the liquid metal of LIVE TV, MULTI-VIEW, and the login logo, and keeps the slow wave. Login username and password fields and their hints use Michroma, not italic and not forced uppercase. The LAST UPDATED label next to the refresh button uses Michroma. Card sizes are unchanged. Not device-tested."
+      "notes": "v10.237 (TV and mobile): Fixes the crash on the main screen in v10.236. The LAST UPDATED font method was not public, so the dashboard could not call it. Keeps the v10.236 changes: no faint white overlay on the liquid metal, Michroma login fields, and Michroma LAST UPDATED. Not device-tested."
     }
   ]
 }

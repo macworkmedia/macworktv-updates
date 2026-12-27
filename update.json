@@ -1,18 +1,18 @@
 {
-  "versionCode": 31535,
-  "versionName": "10.233",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.233/MacworkTV-Live-v10.233.apk",
-  "apkSize": 92875828,
-  "notes": "v10.233 (TV and mobile): Skips the first-run Mobile/TV chooser and starts in TV mode on a fresh install; a later General Settings choice is kept. Login username, password, and name use Michroma without all caps, on the carbon hex background, with the crimson ruby-rim logo and a slow liquid-metal wave under the logo. Main screen uses the carbon hex background, the gunmetal glass LIVE TV image, and the clean MULTI-VIEW image. LIVE TV and MULTI-VIEW tiles animate with the liquid-metal wave only while focused. Not device-tested.",
+  "versionCode": 31536,
+  "versionName": "10.234",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.234/MacworkTV-Live-v10.234.apk",
+  "apkSize": 94731316,
+  "notes": "v10.234 (TV and mobile): Restores the previous animated app background on the main screen and login. LIVE TV animates only while the LIVE TV card is selected, and MULTI-VIEW animates only while the MULTI-VIEW card is selected. Adds a soft drop shadow behind both cards, makes the two cards the same size, and removes the remaining stadium lights from the MULTI-VIEW image. Keeps the v10.233 TV default, Michroma login fields, and crimson login logo animation. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.233 - Current release",
-      "versionName": "10.233",
-      "versionCode": 31535,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.233/MacworkTV-Live-v10.233.apk",
-      "apkSize": 92875828,
-      "notes": "v10.233 (TV and mobile): Skips the first-run Mobile/TV chooser and starts in TV mode on a fresh install; a later General Settings choice is kept. Login username, password, and name use Michroma without all caps, on the carbon hex background, with the crimson ruby-rim logo and a slow liquid-metal wave under the logo. Main screen uses the carbon hex background, the gunmetal glass LIVE TV image, and the clean MULTI-VIEW image. LIVE TV and MULTI-VIEW tiles animate with the liquid-metal wave only while focused. Not device-tested."
+      "label": "v10.234 - Current release",
+      "versionName": "10.234",
+      "versionCode": 31536,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.234/MacworkTV-Live-v10.234.apk",
+      "apkSize": 94731316,
+      "notes": "v10.234 (TV and mobile): Restores the previous animated app background on the main screen and login. LIVE TV animates only while the LIVE TV card is selected, and MULTI-VIEW animates only while the MULTI-VIEW card is selected. Adds a soft drop shadow behind both cards, makes the two cards the same size, and removes the remaining stadium lights from the MULTI-VIEW image. Keeps the v10.233 TV default, Michroma login fields, and crimson login logo animation. Not device-tested."
     }
   ]
 }

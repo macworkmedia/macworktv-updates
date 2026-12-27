@@ -1,18 +1,18 @@
 {
-  "versionCode": 31545,
-  "versionName": "10.243",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.243/MacworkTV-Live-v10.243.apk",
-  "apkSize": 95788235,
-  "notes": "v10.243 (TV and mobile): Restores the v10.241 app. Not device-tested.",
+  "versionCode": 31546,
+  "versionName": "10.244",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.244/MacworkTV-Live-v10.244.apk",
+  "apkSize": 95792331,
+  "notes": "v10.244 (TV and mobile): Icon-only Master Search, same-line UPDATE AVAILABLE / UPDATING EPG with smaller Michroma time/date on raised toolbar, single-source cached Michroma font, faster LIVE TV/MULTI-VIEW switching with cached card shadows, auto-relaunch after in-app updates, and readable login username/password with eye icon removed. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.243 - Current release",
-      "versionName": "10.243",
-      "versionCode": 31545,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.243/MacworkTV-Live-v10.243.apk",
-      "apkSize": 95788235,
-      "notes": "v10.243 (TV and mobile): Restores the v10.241 app. Not device-tested."
+      "label": "v10.244 - Current release",
+      "versionName": "10.244",
+      "versionCode": 31546,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.244/MacworkTV-Live-v10.244.apk",
+      "apkSize": 95792331,
+      "notes": "v10.244 (TV and mobile): Icon-only Master Search, same-line UPDATE AVAILABLE / UPDATING EPG with smaller Michroma time/date on raised toolbar, single-source cached Michroma font, faster LIVE TV/MULTI-VIEW switching with cached card shadows, auto-relaunch after in-app updates, and readable login username/password with eye icon removed. Not device-tested."
     }
   ]
 }

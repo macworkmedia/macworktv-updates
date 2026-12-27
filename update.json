@@ -3,17 +3,16 @@
   "versionName": "10.246",
   "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.246/MacworkTV-Live-v10.246.apk",
   "apkSize": 95792331,
-  "notes": "v10.245 (TV and mobile): Assigns every app font at view creation/inflation time (eliminating channel guide category fast-scroll font flash across all fonts while preserving user-selected fonts and sizes), removes 60fps per-frame font re-enforcement and redundant global layout/focus view-tree scans, and caches VPN-hide lookups per activity. Not device-tested.",
+  "notes": "v10.246 (TV and mobile): Assigns the exact app font at creation time to MacStats buttons and settings controls (MacStats.button, MacStats.delayRow, MacStats.rowLike, and MsButton.build fallback), preserving size, style, and final appearance. MacStats slides, drawing, text measurements, and resizing untouched. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.245 - Current release",
-      "versionName": "10.245",
-      "versionCode": 31547,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.245/MacworkTV-Live-v10.245.apk",
+      "label": "v10.246 - Current release",
+      "versionName": "10.246",
+      "versionCode": 31548,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.246/MacworkTV-Live-v10.246.apk",
       "apkSize": 95792331,
-      "notes": "v10.245 (TV and mobile): Assigns every app font at view creation/inflation time (eliminating channel guide category fast-scroll font flash across all fonts while preserving user-selected fonts and sizes), removes 60fps per-frame font re-enforcement and redundant global layout/focus view-tree scans, and caches VPN-hide lookups per activity. Not device-tested."
+      "notes": "v10.246 (TV and mobile): Assigns the exact app font at creation time to MacStats buttons and settings controls (MacStats.button, MacStats.delayRow, MacStats.rowLike, and MsButton.build fallback), preserving size, style, and final appearance. MacStats slides, drawing, text measurements, and resizing untouched. Not device-tested."
     }
-  ],
-  "changelog": "v10.246: Set initial app font at creation on MacStats buttons and settings controls."
+  ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 31539,
-  "versionName": "10.237",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.237/MacworkTV-Live-v10.237.apk",
-  "apkSize": 94731316,
-  "notes": "v10.237 (TV and mobile): Fixes the crash on the main screen in v10.236. The LAST UPDATED font method was not public, so the dashboard could not call it. Keeps the v10.236 changes: no faint white overlay on the liquid metal, Michroma login fields, and Michroma LAST UPDATED. Not device-tested.",
+  "versionCode": 31540,
+  "versionName": "10.238",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.238/MacworkTV-Live-v10.238.apk",
+  "apkSize": 94735412,
+  "notes": "v10.238 (TV and mobile): The crimson login logo and liquid-metal animation fill the entire left login panel. Username and password fields stay visible, keep Michroma after typing, and use white icons. Time, date, Master Search, expiration, LIVE TV, and MULTI-VIEW use Michroma. LIVE TV and MULTI-VIEW text has a drop shadow that is stronger when selected, and still turns green when selected. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.237 - Current release",
-      "versionName": "10.237",
-      "versionCode": 31539,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.237/MacworkTV-Live-v10.237.apk",
-      "apkSize": 94731316,
-      "notes": "v10.237 (TV and mobile): Fixes the crash on the main screen in v10.236. The LAST UPDATED font method was not public, so the dashboard could not call it. Keeps the v10.236 changes: no faint white overlay on the liquid metal, Michroma login fields, and Michroma LAST UPDATED. Not device-tested."
+      "label": "v10.238 - Current release",
+      "versionName": "10.238",
+      "versionCode": 31540,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.238/MacworkTV-Live-v10.238.apk",
+      "apkSize": 94735412,
+      "notes": "v10.238 (TV and mobile): The crimson login logo and liquid-metal animation fill the entire left login panel. Username and password fields stay visible, keep Michroma after typing, and use white icons. Time, date, Master Search, expiration, LIVE TV, and MULTI-VIEW use Michroma. LIVE TV and MULTI-VIEW text has a drop shadow that is stronger when selected, and still turns green when selected. Not device-tested."
     }
   ]
 }

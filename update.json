@@ -1,18 +1,18 @@
 {
-  "versionCode": 31542,
-  "versionName": "10.240",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.240/MacworkTV-Live-v10.240.apk",
+  "versionCode": 31543,
+  "versionName": "10.241",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.241/MacworkTV-Live-v10.241.apk",
   "apkSize": 95788235,
-  "notes": "v10.240 (TV and mobile): Login fields use Michroma without resetting the font on every keystroke. The login wave animation runs at a lower frame rate and caches static drawing for smoother typing. Not device-tested.",
+  "notes": "v10.241 (TV and mobile): Smaller Michroma text for Master Search, time, and date on the home screen. The top toolbar is higher, and update and EPG status messages appear on a separate line below it. Includes the v10.240 login typing performance fixes. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.240 - Current release",
-      "versionName": "10.240",
-      "versionCode": 31542,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.240/MacworkTV-Live-v10.240.apk",
+      "label": "v10.241 - Current release",
+      "versionName": "10.241",
+      "versionCode": 31543,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.241/MacworkTV-Live-v10.241.apk",
       "apkSize": 95788235,
-      "notes": "v10.240 (TV and mobile): Login fields use Michroma without resetting the font on every keystroke. The login wave animation runs at a lower frame rate and caches static drawing for smoother typing. Not device-tested."
+      "notes": "v10.241 (TV and mobile): Smaller Michroma text for Master Search, time, and date on the home screen. The top toolbar is higher, and update and EPG status messages appear on a separate line below it. Includes the v10.240 login typing performance fixes. Not device-tested."
     }
   ]
 }

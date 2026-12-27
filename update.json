@@ -1,18 +1,18 @@
 {
-  "versionCode": 31548,
-  "versionName": "10.246",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.246/MacworkTV-Live-v10.246.apk",
+  "versionCode": 31549,
+  "versionName": "10.247",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.247/MacworkTV-Live-v10.247.apk",
   "apkSize": 95792331,
-  "notes": "v10.246 (TV and mobile): Assigns the exact app font at creation time to MacStats buttons and settings controls (MacStats.button, MacStats.delayRow, MacStats.rowLike, and MsButton.build fallback), preserving size, style, and final appearance. MacStats slides, drawing, text measurements, and resizing untouched. Not device-tested.",
+  "notes": "v10.247 (TV and mobile): Sets top toolbar UPDATE AVAILABLE and sync status messages (UPDATING EPG..., UPDATING PLAYLIST..., etc.) to Michroma once at view creation while keeping their green color and layout untouched. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.246 - Current release",
-      "versionName": "10.246",
-      "versionCode": 31548,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.246/MacworkTV-Live-v10.246.apk",
+      "label": "v10.247 - Current release",
+      "versionName": "10.247",
+      "versionCode": 31549,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.247/MacworkTV-Live-v10.247.apk",
       "apkSize": 95792331,
-      "notes": "v10.246 (TV and mobile): Assigns the exact app font at creation time to MacStats buttons and settings controls (MacStats.button, MacStats.delayRow, MacStats.rowLike, and MsButton.build fallback), preserving size, style, and final appearance. MacStats slides, drawing, text measurements, and resizing untouched. Not device-tested."
+      "notes": "v10.247 (TV and mobile): Sets top toolbar UPDATE AVAILABLE and sync status messages (UPDATING EPG..., UPDATING PLAYLIST..., etc.) to Michroma once at view creation while keeping their green color and layout untouched. Not device-tested."
     }
   ]
 }

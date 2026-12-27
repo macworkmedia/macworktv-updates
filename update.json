@@ -1,18 +1,18 @@
 {
-  "versionCode": 31536,
-  "versionName": "10.234",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.234/MacworkTV-Live-v10.234.apk",
+  "versionCode": 31537,
+  "versionName": "10.235",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.235/MacworkTV-Live-v10.235.apk",
   "apkSize": 94731316,
-  "notes": "v10.234 (TV and mobile): Restores the previous animated app background on the main screen and login. LIVE TV animates only while the LIVE TV card is selected, and MULTI-VIEW animates only while the MULTI-VIEW card is selected. Adds a soft drop shadow behind both cards, makes the two cards the same size, and removes the remaining stadium lights from the MULTI-VIEW image. Keeps the v10.233 TV default, Michroma login fields, and crimson login logo animation. Not device-tested.",
+  "notes": "v10.235 (TV and mobile): Fixes the black screen after splash in v10.234. The dashboard card shadow used two helper classes that were left out of that build, so the main screen crashed when it opened. Those classes are included now. Keeps the restored animated background and the other v10.234 fixes. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.234 - Current release",
-      "versionName": "10.234",
-      "versionCode": 31536,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.234/MacworkTV-Live-v10.234.apk",
+      "label": "v10.235 - Current release",
+      "versionName": "10.235",
+      "versionCode": 31537,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.235/MacworkTV-Live-v10.235.apk",
       "apkSize": 94731316,
-      "notes": "v10.234 (TV and mobile): Restores the previous animated app background on the main screen and login. LIVE TV animates only while the LIVE TV card is selected, and MULTI-VIEW animates only while the MULTI-VIEW card is selected. Adds a soft drop shadow behind both cards, makes the two cards the same size, and removes the remaining stadium lights from the MULTI-VIEW image. Keeps the v10.233 TV default, Michroma login fields, and crimson login logo animation. Not device-tested."
+      "notes": "v10.235 (TV and mobile): Fixes the black screen after splash in v10.234. The dashboard card shadow used two helper classes that were left out of that build, so the main screen crashed when it opened. Those classes are included now. Keeps the restored animated background and the other v10.234 fixes. Not device-tested."
     }
   ]
 }

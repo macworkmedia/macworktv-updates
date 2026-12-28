@@ -1,18 +1,18 @@
 {
-  "versionCode": 31551,
-  "versionName": "10.249",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.249/MacworkTV-Live-v10.249.apk",
-  "apkSize": 95792331,
-  "notes": "v10.249 (TV and mobile): Sets the default MacStats sidebar font size to 70% for fresh installs. Saved font size choices are preserved. Not device-tested.",
+  "versionCode": 31552,
+  "versionName": "10.250",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250/MacworkTV-Live-v10.250.apk",
+  "apkSize": 95796427,
+  "notes": "v10.250 (TV and mobile): Football MacStats LAST PLAYS Scoring Summary now shows the full play text and reduces the font size only when needed to fit the available width. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.249 - Current release",
-      "versionName": "10.249",
-      "versionCode": 31551,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.249/MacworkTV-Live-v10.249.apk",
-      "apkSize": 95792331,
-      "notes": "v10.249 (TV and mobile): Sets the default MacStats sidebar font size to 70% for fresh installs. Saved font size choices are preserved. Not device-tested."
+      "label": "v10.250 - Current release",
+      "versionName": "10.250",
+      "versionCode": 31552,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250/MacworkTV-Live-v10.250.apk",
+      "apkSize": 95796427,
+      "notes": "v10.250 (TV and mobile): Football MacStats LAST PLAYS Scoring Summary now shows the full play text and reduces the font size only when needed to fit the available width. Not device-tested."
     }
   ]
 }

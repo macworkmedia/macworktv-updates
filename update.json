@@ -16,13 +16,13 @@
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {
-      "label": "BETA v10.250-beta1 - Media3 + FFmpeg Audio (test)",
-      "versionName": "10.250-beta1",
-      "versionCode": 31553,
+      "label": "BETA v10.250-beta2 - Media3 1.9.0 + FFmpeg Audio (test)",
+      "versionName": "10.250-beta2",
+      "versionCode": 31554,
       "packageName": "com.macworkmedia.macworktvlive.beta",
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250-beta1/MacworkTV-Live-v10.250-beta1.apk",
-      "apkSize": 98143657,
-      "notes": "BETA v10.250-beta1 (TV and mobile, installs side-by-side as MacworkTV LIVE BETA): Upgrades default Live TV, Multi-View, and PiP player to AndroidX Media3 1.11.1 + Jellyfin FFmpeg Audio Decoder 1.9.0+1 (AAC, HE-AAC, AC3, E-AC3, MP2, MP3, Opus, Vorbis, FLAC, ALAC, DTS, TrueHD) with automatic audio recovery when audio stalls or changes format. libVLC, IJK (FFmpeg 3.4), and ExoPlayer 2.15 remain selectable fallbacks. Not device-tested."
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250-beta2/MacworkTV-Live-v10.250-beta2.apk",
+      "apkSize": 98094505,
+      "notes": "BETA v10.250-beta2 (TV and mobile, side-by-side): Fixes the Amlogic audio-clock stall from beta1 by matching Media3 1.9.0 to Jellyfin FFmpeg Audio Decoder 1.9.0+1 (FFmpeg 6.0 / lavc 60.3.100), preferring native MediaCodec audio first for AAC/HE-AAC with FFmpeg audio fallback for AC3/E-AC3/DTS/TrueHD/MP2, and adding audio-clock stall recovery with automatic libVLC fallback. Not device-tested."
     }
   ]
 }

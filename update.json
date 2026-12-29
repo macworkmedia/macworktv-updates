@@ -1,16 +1,16 @@
 {
-  "versionCode": 31560,
-  "versionName": "10.255",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.255/MacworkTV-Live-v10.255.apk",
+  "versionCode": 31561,
+  "versionName": "10.256",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.256/MacworkTV-Live-v10.256.apk",
   "apkSize": 95800523,
   "notes": "MacStats sidebar improvements",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.255 - Current release",
-      "versionName": "10.255",
-      "versionCode": 31560,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.255/MacworkTV-Live-v10.255.apk",
+      "label": "v10.256 - Current release",
+      "versionName": "10.256",
+      "versionCode": 31561,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.256/MacworkTV-Live-v10.256.apk",
       "apkSize": 95800523,
       "notes": "MacStats sidebar improvements",
       "packageName": "com.macworkmedia.macworktvlive"

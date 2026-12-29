@@ -1,18 +1,18 @@
 {
-  "versionCode": 31557,
-  "versionName": "10.252",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.252/MacworkTV-Live-v10.252.apk",
-  "apkSize": 99155369,
-  "notes": "v10.252 (TV and mobile): Fixes the MacStats layout issues from v10.251. Scoring Summary entries now wrap cleanly onto two lines, and other MacStats tables keep their previous formatting. Game Leaders shows each category once, centered on its own line, with the players and stats lined up underneath on the left, for every sport. Includes the new player with improved audio handling.",
+  "versionCode": 31559,
+  "versionName": "10.254",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.254/MacworkTV-Live-v10.254.apk",
+  "apkSize": 95800523,
+  "notes": "MacStats sidebar improvements",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.252 - Current release",
-      "versionName": "10.252",
-      "versionCode": 31557,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.252/MacworkTV-Live-v10.252.apk",
-      "apkSize": 99155369,
-      "notes": "v10.252 (TV and mobile): Fixes the MacStats layout issues from v10.251. Scoring Summary entries now wrap cleanly onto two lines, and other MacStats tables keep their previous formatting. Game Leaders shows each category once, centered on its own line, with the players and stats lined up underneath on the left, for every sport. Includes the new player with improved audio handling.",
+      "label": "v10.254 - Current release",
+      "versionName": "10.254",
+      "versionCode": 31559,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.254/MacworkTV-Live-v10.254.apk",
+      "apkSize": 95800523,
+      "notes": "MacStats sidebar improvements",
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {

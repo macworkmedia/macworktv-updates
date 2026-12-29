@@ -1,18 +1,18 @@
 {
-  "versionCode": 31552,
-  "versionName": "10.250",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250/MacworkTV-Live-v10.250.apk",
-  "apkSize": 95796427,
-  "notes": "v10.250 (TV and mobile): Football MacStats LAST PLAYS Scoring Summary now shows the full play text and reduces the font size only when needed to fit the available width. Not device-tested.",
+  "versionCode": 31556,
+  "versionName": "10.251",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.251/MacworkTV-Live-v10.251.apk",
+  "apkSize": 98037161,
+  "notes": "v10.251 (TV and mobile): Official app now uses the beta3 player by default (Media3 1.9.0 + FFmpeg audio), with the option to switch back to VLC. MacStats Scoring Summary entries can wrap onto two lines. Game Leaders shows each category centered on its own line, with players and stats underneath. Not device-tested.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.250 - Current release",
-      "versionName": "10.250",
-      "versionCode": 31552,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250/MacworkTV-Live-v10.250.apk",
-      "apkSize": 95796427,
-      "notes": "v10.250 (TV and mobile): Football MacStats LAST PLAYS Scoring Summary now shows the full play text and reduces the font size only when needed to fit the available width. Not device-tested.",
+      "label": "v10.251 - Current release",
+      "versionName": "10.251",
+      "versionCode": 31556,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.251/MacworkTV-Live-v10.251.apk",
+      "apkSize": 98037161,
+      "notes": "v10.251 (TV and mobile): Official app now uses the beta3 player by default (Media3 1.9.0 + FFmpeg audio), with the option to switch back to VLC. MacStats Scoring Summary entries can wrap onto two lines. Game Leaders shows each category centered on its own line, with players and stats underneath. Not device-tested.",
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {

@@ -16,13 +16,13 @@
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {
-      "label": "BETA v10.250-beta2 - Media3 1.9.0 + FFmpeg Audio (test)",
-      "versionName": "10.250-beta2",
-      "versionCode": 31554,
+      "label": "BETA v10.250-beta3 - Media3 1.9.0 + FFmpeg Audio (test)",
+      "versionName": "10.250-beta3",
+      "versionCode": 31555,
       "packageName": "com.macworkmedia.macworktvlive.beta",
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250-beta2/MacworkTV-Live-v10.250-beta2.apk",
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.250-beta3/MacworkTV-Live-v10.250-beta3.apk",
       "apkSize": 98094505,
-      "notes": "BETA v10.250-beta2 (TV and mobile, side-by-side): Fixes the Amlogic audio-clock stall from beta1 by matching Media3 1.9.0 to Jellyfin FFmpeg Audio Decoder 1.9.0+1 (FFmpeg 6.0 / lavc 60.3.100), preferring native MediaCodec audio first for AAC/HE-AAC with FFmpeg audio fallback for AC3/E-AC3/DTS/TrueHD/MP2, and adding audio-clock stall recovery with automatic libVLC fallback. Not device-tested."
+      "notes": "BETA v10.250-beta3 (TV and mobile, side-by-side): Fixes the beta2 'Doesn't start' BUFFERING 0ms bug (bundled missing androidx.core.util.Preconditions and androidx.collection.CircularIntArray needed by Media3 1.9.0), sets default TS parser to AUD (flags=0, exact 60 fps on XUI streams) with AU fallback, adds 10s startup timeout to libVLC fallback, and shows rx KB + load errors on the stats line. MediaCodec audio first + FFmpeg 6.0 audio fallback. Not device-tested."
     }
   ]
 }

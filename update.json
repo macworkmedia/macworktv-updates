@@ -1,18 +1,18 @@
 {
-  "versionCode": 31556,
-  "versionName": "10.251",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.251/MacworkTV-Live-v10.251.apk",
-  "apkSize": 98037161,
-  "notes": "v10.251 (TV and mobile): Official app now uses the beta3 player by default (Media3 1.9.0 + FFmpeg audio), with the option to switch back to VLC. MacStats Scoring Summary entries can wrap onto two lines. Game Leaders shows each category centered on its own line, with players and stats underneath. Not device-tested.",
+  "versionCode": 31557,
+  "versionName": "10.252",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.252/MacworkTV-Live-v10.252.apk",
+  "apkSize": 99155369,
+  "notes": "v10.252 (TV and mobile): Fixes the MacStats layout issues from v10.251. Scoring Summary entries now wrap cleanly onto two lines, and other MacStats tables keep their previous formatting. Game Leaders shows each category once, centered on its own line, with the players and stats lined up underneath on the left, for every sport. Includes the new player with improved audio handling.",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.251 - Current release",
-      "versionName": "10.251",
-      "versionCode": 31556,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.251/MacworkTV-Live-v10.251.apk",
-      "apkSize": 98037161,
-      "notes": "v10.251 (TV and mobile): Official app now uses the beta3 player by default (Media3 1.9.0 + FFmpeg audio), with the option to switch back to VLC. MacStats Scoring Summary entries can wrap onto two lines. Game Leaders shows each category centered on its own line, with players and stats underneath. Not device-tested.",
+      "label": "v10.252 - Current release",
+      "versionName": "10.252",
+      "versionCode": 31557,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.252/MacworkTV-Live-v10.252.apk",
+      "apkSize": 99155369,
+      "notes": "v10.252 (TV and mobile): Fixes the MacStats layout issues from v10.251. Scoring Summary entries now wrap cleanly onto two lines, and other MacStats tables keep their previous formatting. Game Leaders shows each category once, centered on its own line, with the players and stats lined up underneath on the left, for every sport. Includes the new player with improved audio handling.",
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {

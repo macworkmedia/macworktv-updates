@@ -1,18 +1,18 @@
 {
-  "versionCode": 31567,
-  "versionName": "10.262",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.262/MacworkTV-Live-v10.262.apk",
+  "versionCode": 31568,
+  "versionName": "10.263",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.263/MacworkTV-Live-v10.263.apk",
   "apkSize": 95804619,
-  "notes": "Header alignment fixes",
+  "notes": "Ticker improvements",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.262 - Current release",
-      "versionName": "10.262",
-      "versionCode": 31567,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.262/MacworkTV-Live-v10.262.apk",
+      "label": "v10.263 - Current release",
+      "versionName": "10.263",
+      "versionCode": 31568,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.263/MacworkTV-Live-v10.263.apk",
       "apkSize": 95804619,
-      "notes": "Header alignment fixes",
+      "notes": "Ticker improvements",
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {

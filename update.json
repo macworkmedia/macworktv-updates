@@ -1,18 +1,18 @@
 {
-  "versionCode": 31569,
-  "versionName": "10.264",
-  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.264/MacworkTV-Live-v10.264.apk",
-  "apkSize": 95808715,
-  "notes": "Multiview menu style improvements",
+  "versionCode": 31570,
+  "versionName": "10.265",
+  "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.265/MacworkTV-Live-v10.265.apk",
+  "apkSize": 95984843,
+  "notes": "Multiview menu and home screen style improvements",
   "macstats_delay_sec": 25,
   "choices": [
     {
-      "label": "v10.264 - Current release",
-      "versionName": "10.264",
-      "versionCode": 31569,
-      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.264/MacworkTV-Live-v10.264.apk",
-      "apkSize": 95808715,
-      "notes": "Multiview menu style improvements",
+      "label": "v10.265 - Current release",
+      "versionName": "10.265",
+      "versionCode": 31570,
+      "apkUrl": "https://github.com/macworkmedia/macworktv-updates/releases/download/v10.265/MacworkTV-Live-v10.265.apk",
+      "apkSize": 95984843,
+      "notes": "Multiview menu and home screen style improvements",
       "packageName": "com.macworkmedia.macworktvlive"
     },
     {
